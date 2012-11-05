@@ -1,0 +1,8 @@
+=Definição=
+''Geppetto is an integrated set of tools aimed to simplify the process of developing and consuming [[Puppet]] modules and manifests.''
+
+=Referências externas=
+Página oficial: http://cloudsmith.github.com/geppetto/
+
+Página de ''download'': https://github.com/cloudsmith/geppetto/downloads
+----
