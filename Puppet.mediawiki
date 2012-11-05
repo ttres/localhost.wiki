@@ -1,0 +1,165 @@
+[http://docs.puppetlabs.com/learning/ Aprendendo Puppet] (em inglês)
+
+== Referências externas  ==
+
+=== Livros  ===
+
+Puppet CookBook: http://www.puppetcookbook.com/ (A collection of task oriented solutions in Puppet) 
+
+Pro Puppet: http://www.apress.com/9781430230571 
+
+The Puppet 2.7 Cookbook: http://bitfieldconsulting.com/cookbook 
+
+=== Ferramentas  ===
+
+[[Geppetto]]: um plug-in para o Eclipse que facilita a escrita de módulos/classes/manifestos Puppet. 
+
+[https://github.com/rodjek/puppet-lint puppet-lint]: para verificar a aderência do código de um módulo ao [http://docs.puppetlabs.com/guides/style_guide.html estilo recomendado].
+
+[http://serverbishop.com/ ServerBishop]: ''site'' que serve de biblioteca para configurações de provisionamento de servidores. Apresenta visualmente código [[Puppet]].
+
+=== Cheat Sheets  ===
+
+Core Types: [http://docs.puppetlabs.com/puppet_core_types_cheatsheet.pdf PDF] ou [http://projects.puppetlabs.com/projects/puppet/wiki/Core_Types_Cheat_Sheet/ HTML] 
+
+Module: [http://docs.puppetlabs.com/module_cheat_sheet.pdf PDF] ou [http://docs.puppetlabs.com/module_cheat_sheet.html HTML] 
+
+=== Sites de referência  ===
+
+Página oficial: http://puppetlabs.com/ 
+
+Comunidade brasileira: http://puppet-br.org/
+
+Módulo da semana: http://puppetlabs.com/category/blog/module-of-the-week-blog/ 
+
+Planet Puppet: http://www.planetpuppet.org/ 
+
+Lista de ''links'': http://blog.andreas-haerter.com/2012/02/05/how-to-start-puppet-system-config-links-resources-tutorials
+
+==== AIX ====
+[[Puppet]] client on [[AIX]]: http://www.kermit.fr/documentation/puppet/aix_install.html
+
+Running [[Puppet]] on [[AIX]]: https://projects.puppetlabs.com/projects/puppet/wiki/PuppetAIX
+
+==== Solaris ====
+Running [[Puppet]] on [[Solaris]]: http://projects.puppetlabs.com/projects/puppet/wiki/Puppet_Solaris
+
+=== Repositórios de módulos  ===
+
+Puppet Forge: http://forge.puppetlabs.com/ 
+
+Example42@GitHub: https://github.com/example42/puppet-modules 
+
+=== Twitter  ===
+
+@puppetlabs: conta oficial da empresa 
+
+@puppetmasterd: Luke Kanies, fundador da [http://puppetlabs.com/ PuppetLabs], a empresa por trás do Puppet 
+
+=== Módulos  ===
+
+[http://puppetlabs.com/blog/module-of-the-week-puppetlabsstdlib-puppet-labs-standard-library/ puppetlabs/stdlib, parte 1]: gerenciando linhas individuais em arquivos de configuração; 
+
+[http://puppetlabs.com/blog/module-of-the-week-puppetlabs-stdlib-puppet-labs-standard-library-part-2/ puppetlabs/stdlib, parte 2]: validação de dados passados para as classes; 
+
+[http://puppetlabs.com/blog/module-of-the-week-puppetlabsstdlib-puppetlabs-standard-library-part-3/ puppetlabs/stdlib, parte 3]: explicação e uso do <tt>facter-dot-d</tt>, para externalizar fatos em arquivos texto; 
+
+[http://puppetlabs.com/blog/module-of-the-week-puppetlabs-stdlib-puppet-labs-standard-library-part-4/ puppetlabs/stdlib, parte 4]: explicação sobre as funções <tt>loadyaml</tt> e <tt>merge</tt>, para carregar informações externas; 
+
+[http://puppetlabs.com/blog/module-of-the-week-sazsudo-manage-sudo-configuration/ saz/sudo]: gerenciando a configuração do <tt>sudo</tt>; 
+
+[http://puppetlabs.com/blog/module-of-the-week-benoitcattienginx-basic-nginx-configuration/ BenoitCattie/nginx]: configurando o servidor web Nginx; 
+
+[http://projects.puppetlabs.com/projects/hiera/ Hiera]: ''A simple pluggable Hierarchical Database'' 
+
+=== Artigos  ===
+
+Introduction to Puppet: http://davidwinter.me/articles/2012/03/04/introduction-to-puppet/ 
+
+[[Entrega continua|CONTINUOUS DELIVERY]] – MANAGING THE MACHINES: http://element34.ca/blog/continuous-delivery-managing-the-machines 
+
+'''Puppet and policy - violator or enforcer?'''&nbsp;Artigo sobre como utilizar o [[Puppet]] como um segurança da infra, avisando quando mudanças inadvertidas ou indevidas são executadas. Disponível em:&nbsp;http://agilesysadmin.net/violator-or-enforcer 
+
+[[Git]] Workflow and [[Puppet]] Environments: http://puppetlabs.com/blog/git-workflow-and-puppet-environments/ 
+
+[[Puppet]] editing like a pro: http://jedi.be/blog/2011/12/05/puppet-editing-like-a-pro/ 
+
+[[Puppet]] versioning like a pro: http://jedi.be/blog/2011/12/05/puppet-versioning-like-a-pro/ 
+
+[[Puppet]] [[Testes Unitários|unit testing]] like a pro: http://jedi.be/blog/2011/12/05/puppet-unit-testing-like-a-pro/ 
+
+[[Puppet]], Parameterized classes .vs. Definitions: http://www.craigdunn.org/2011/09/puppet-parameterized-classes-vs-definitions/ 
+
+Inside [[Puppet]]: About Determinism: http://puppetlabs.com/blog/inside-puppet-about-determinism/ 
+
+Stop Writing [[Puppet]] Modules That Suck: http://bombasticmonkey.com/2011/12/27/stop-writing-puppet-modules-that-suck/ 
+
+[[Puppet]] on Microsoft Windows: https://projects.puppetlabs.com/projects/puppet/wiki/Puppet_Windows 
+
+8 reasons to implement Configuration Management using [[Puppet]]: http://tribily.com/blog/2011/12/07/8-reasons-implement-configuration-management-using-puppet 
+
+Verifying [[Puppet]]: Checking Syntax and Writing Automated Tests: http://puppetlabs.com/blog/verifying-puppet-checking-syntax-and-writing-automated-tests/ 
+
+The Problem with Separating Data from [[Puppet]] Code: http://puppetlabs.com/blog/the-problem-with-separating-data-from-puppet-code/ 
+
+Managing F5 BIG-IP Network Devices with [[Puppet]]: http://puppetlabs.com/blog/managing-f5-big-ip-network-devices-with-puppet/ 
+
+Server login considered harmful: http://me.andering.com/2011/02/03/server-login-considered-harmful/ 
+
+Reverse-engineer servers with [[Blueprint]]: http://sysadvent.blogspot.com/2011/12/day-12-reverse-engineer-servers-with.html 
+
+Host vs service: http://sysadvent.blogspot.com/2008/12/day-7-host-vs-service.html 
+
+Test Driven Infrastructure with [[Vagrant]], [[Puppet]] and [[Guard]]: http://www.jedi.be/blog/2011/12/13/testdriven-infrastructure-with-vagrant-puppet-guard/ 
+
+Setup your devops playground with [[Puppet]], [[Vagrant]] &amp; co: http://blog.aheritier.net/setup-your-devops-playground-with-puppet-vagrant-co/ 
+
+[[Trocla]] – get (hashed) passwords out of [[Puppet]] manifests: https://tech.immerda.ch/2011/12/trocla-get-hashed-passwords-out-of-puppet-manifests/ 
+
+Automated virtual test-environments with [[Vagrant]] and [[Puppet]]: http://blog.codecentric.de/en/2012/02/automated-virtual-test-environments-with-vagrant-and-puppet/ 
+
+Automatically Test Your [[Puppet]] Modules With [[Rspec-puppet]], [[Puppet-lint]] And Travis CI: http://bombasticmonkey.com/2012/03/02/automatically-test-your-puppet-modules-with-travis-ci/ 
+
+Testing [[Puppet]] runs with [[Puppi]]: http://www.example42.com/?q=node/27 
+
+Reusability in Configuration Management Systems: http://blog.nistu.de/2012/03/04/reusability-in-configuration-management-systems/ 
+
+Getting [[Puppet]] Stats into [[Graphite]]: http://blog.mague.com/?p=348 
+
+[[Puppet]] Internals: The Compiler: http://www.masterzen.fr/2012/03/17/puppet-internals-the-compiler/ 
+
+[[TDD|Test Driven Development]] with [[Puppet]]: http://puppetlabs.com/blog/test-driven-development-with-puppet/ 
+
+Advanced Firewall Manipulation Using [[Puppet]] ([[Iptables]]): http://alexcline.net/2012/03/16/advanced-firewall-manipulation-using-puppet/ 
+
+[[Puppet]] Without Masters: http://current.workingdirectory.net/posts/2011/puppet-without-masters/ 
+
+[[Puppet]] and [[Chef]] Rock. Doh. What about all these shell scripts&nbsp;?! http://dev2ops.org/blog/2011/9/26/puppet-and-chef-rock-doh-what-about-all-these-shell-scripts.html 
+
+[[Puppet]] vs. [[Chef]] – The [[DevOps]] Deathmatch: http://www.threedrunkensysadsonthe.net/2012/02/puppet-vs-chef-the-devops-deathmatch/ 
+
+Provisioning with ([[Jenkins]],) [[Vagrant]] &amp; [[Puppet]]: http://speakerdeck.com/u/jeroenr/p/provisioning-with-vagrant-puppet 
+
+Puppetmaster performance tuning with mod_mem_cache: http://paperairoplane.net/?p=380 
+
+Writing Great Modules: An Introduction: http://puppetlabs.com/blog/writing-great-modules-an-introduction/ 
+
+[[Skewer]] – a tool for provisioning cloud nodes with [[Puppet]]: http://www.build-doctor.com/2012/04/23/skewer/ 
+
+[[Vagrant]] Virtualised Dev Environments: http://nefariousdesigns.co.uk/vagrant-virtualised-dev-environments.html 
+
+Removing [[Puppet-lint|lint]] from the [[Puppet]]’s belly button of fluffy automation chaos, or: Using [[Puppet-lint]] to save yourself from style faux pas: http://puppetlabs.com/blog/using-puppet-lint-to-save-yourself-from-style-faux-pas/ 
+
+Introducing [[PuppetDB]]: Put Your Data to Work: http://puppetlabs.com/blog/introducing-puppetdb-put-your-data-to-work/ 
+
+When [[Puppet]] Reports: [http://puppetlabs.com/blog/when-puppet-reports-part-1/ Parte 1] e [http://puppetlabs.com/blog/when-puppet-reports-part-2/ Parte 2]
+
+Fault Tolerant [[Puppet]]: http://blog.ronvalente.net/blog/2012/05/19/puppet/ 
+
+librarian-puppet ('empacotador' de módulos do [[Puppet]]): http://librarian-puppet.com/
+
+Using Multiple Puppet Masters: http://docs.puppetlabs.com/guides/scaling_multiple_masters.html
+
+Mirroring Puppet Forge with [[Pulp]]: http://blog.pulpproject.org/2012/08/29/mirroring-puppet-forge-with-pulp/
+
+Don’t Do it Wrong: Put that [[Puppet]] in a Box and Use Nexus for [[DevOps]]: http://www.sonatype.com/people/2012/09/dont-do-it-wrong-put-that-puppet-in-a-box-and-use-nexus-for-devops/
