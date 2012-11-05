@@ -1,0 +1,43 @@
+= Definição  =
+
+Extraído da página oficial: 
+<pre>Blueprint is a simple configuration management tool that reverse-engineers servers. It figures out what you’ve done manually,
+stores it locally in a Git repository, generates code that’s able to recreate your efforts, and helps you deploy those changes to production.</pre> 
+
+= Instalação =
+A instalação deve seguir as orientação dispníveis na [https://github.com/devstructure/blueprint página oficial do projeto], e deve ser realizada na máquina de onde se deseja extrair a configuração. Os requisitos básicos para instalação são:
+* [[Linux]] baseado no Debian ou em pacotes RPM;
+* [[Python]] maior ou igual a 2.6;
+* [[Git]] maior ou igual a 1.7.
+
+= Uso =
+Com o [[Blueprint]] instalado, o uso básico passa pelos seguintes passos:
+* criar o diagrama de configuração da máquina local, usando o nome <tt>localhost</tt>: <pre>blueprint create localhost</pre>
+* exportar a configuração gerada para o formato do [[Puppet]] (repare o parâmetro <tt>-P</tt> para isso), na pasta local: <pre>blueprint show -P localhost</pre>
+
+O conteúdo gerado pela ferramenta será armanezado em um repositório [[Git]] em <tt>$HOME/.blueprints.git</tt> (não será necessário acessar/editar este repositório manualmente).
+
+A saída formatada para o [[Puppet]] será apenas um (grande) manifesto (<tt>init.pp</tt>) com a configuração do sistema operacional, incluíndo:
+* arquivos de configuração do <tt>/etc</tt> (com o conteúdo armazenado como ''template'');
+* pacotes instalados utilizando o gerenciador de pacotes (nomes e versões de cada pacote);
+* pacotes instalados utilizando <tt>gems</tt> (gerenciador de pacotes do [[Ruby]]), também com nome e versão;
+* serviços inicializados, com nomes e relacionamentos aos arquivos de configuração que são observados.
+
+'''ATENÇÃO: o arquivo gerado é um excelente ponto de partida para o uso e disseminação do [[Puppet]], mas não pode ser considerado útil para manutenção e futuras evoluções. Além de monolítico, a sintaxe utilizada não é a recomendada. Uma refatoração do mesmo deve ser providenciada para um uso efetivo.'''
+
+= Limitações =
+O [[Blueprint]] não gera configurações referentes aos usuários e grupos criados no sistema. Isto pode ser feito com o [[Puppet]], utilizando os seguintes comandos:
+* extraíndo a lista dos usuários: <pre>puppet resource user</pre>
+* extraíndo a lista dos grupos: <pre>puppet resource group</pre>
+
+A saída dos comandos acima pode ser redirecionada para um manifesto (arquivo <tt>.pp</tt>), que fará parte da configuração do servidor.
+
+= Referência externas  =
+
+== Sites de referência  ==
+
+Página oficial: http://devstructure.github.com/blueprint/ 
+
+== Artigos  ==
+
+Reverse-engineer servers with Blueprint: http://sysadvent.blogspot.com/2011/12/day-12-reverse-engineer-servers-with.html
