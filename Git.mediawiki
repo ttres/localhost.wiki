@@ -84,4 +84,6 @@ Moving from [[SVN]] to [[Git]] in 1,000 easy steps! http://codeascraft.etsy.com/
 [[Git]] Shortcuts Like You've Never Seen Before: http://madebynathan.com/2011/10/18/git-shortcuts-like-youve-never-seen-before/ 
 
 The [[Git]] Parable: http://tom.preston-werner.com/2009/05/19/the-git-parable.html
+
+GitHub [[Git]] workshop: http://teach.github.com/classnotes/2012-11-02-nfjs-git-workshop1
 ----
