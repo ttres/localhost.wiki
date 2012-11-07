@@ -86,4 +86,6 @@ Moving from [[SVN]] to [[Git]] in 1,000 easy steps! http://codeascraft.etsy.com/
 The [[Git]] Parable: http://tom.preston-werner.com/2009/05/19/the-git-parable.html
 
 GitHub [[Git]] workshop: http://teach.github.com/classnotes/2012-11-02-nfjs-git-workshop1
+
+Checkout GitHub pull requests: http://aniszczyk.org/2012/10/09/checkout-github-pull-requests-via-cli/
 ----
