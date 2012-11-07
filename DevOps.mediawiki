@@ -1,0 +1,71 @@
+== Definição  ==
+
+'''DevOps''' é um movimento iniciado na Europa por administradores de sistemas que acreditam que "é hora de parar de jogar dinheiro fora, é hora de começar a disponibilizar software de qualidade e de construir softwares que possam crescer decentemente". 
+
+'''DevOps''' não é um cargo, não é uma função, mas sim uma prática, uma atitude. '''DevOps''' prega que as equipes de desenvolvimento, testes e operações devem trabalhar em conjunto, unidas, com o mesmo objetivo (agregar valor aos clientes e entregar ''software'' que funciona bem). 
+
+'''DevOps''' prega que algumas práticas devem ser seguidas: 
+
+*rápido ''feedback'' 
+*colaboração entre as partes (desenvolvedores, testadores, operadores) 
+*[[Testes de Software|testes]] automatizados (todos os níveis) 
+*[[Entrega continua|Entrega contínua]]
+
+== Referências externas  ==
+
+Índice de referências: http://jedi.be/bookmarks/ 
+
+A [[DevOps]] Manifesto: http://theagileadmin.com/2010/10/15/a-devops-manifesto/ 
+
+''Post'' sobre a definição do termo:&nbsp;[http://dev2ops.org/blog/2010/2/22/what-is-devops.html http://dev2ops.org/blog/2010/2/22/what-is-devops.html] 
+
+''Post'' do ''blog'' do [http://twitter.com/#!/patrickdebois Patrick Debois] sobre o assunto: [http://www.jedi.be/blog/2010/02/12/what-is-this-devops-thing-anyway/ http://www.jedi.be/blog/2010/02/12/what-is-this-devops-thing-anyway/] 
+
+Agile [[DevOps]]: Infrastructure automation: http://www.ibm.com/developerworks/java/library/a-devops2/index.html?ca=drs-
+
+[[DevOps]] from a sysadmin perspective: http://jedi.be/blog/2011/12/07/devops-from-a-sysadmin-perspective/ 
+
+Projeto no GoogleCode: [http://code.google.com/p/devops-toolchain/ http://code.google.com/p/devops-toolchain/] 
+
+Repositório de ''design patterns'' e ''anti-patterns'':&nbsp;[http://code.google.com/p/devops-toolchain/wiki/PatternRepository http://code.google.com/p/devops-toolchain/wiki/PatternRepository] 
+
+[[Puppet]] Change Management for [[DevOps]]: http://blogs.atlassian.com/developer/2011/09/puppet-change-management-for-devops.html 
+
+When IT Ops is a victim of its own competence: http://www.real-user-monitoring.com/when-it-ops-is-a-victim-of-its-own-competence/ 
+
+[[DevOps]] a [http://en.wikipedia.org/wiki/Wicked_problem Wicked problem]: http://jedi.be/blog/2012/01/08/devops-a-wicked-problem/ 
+
+[[Chef]], [[DevOps]], and the death of system administration: http://www.juliandunn.net/2012/01/13/chef-devops-and-the-death-of-system-administration/ 
+
+[[DevOps]] vs. NoOps Misses the Point: http://blog.ingineering.it/post/19383804543/devops-vs-noops-misses-the-point 
+
+[[DevOps]] Lessons from Lean: Small Batches Improve Flow: http://dev2ops.org/blog/2012/3/18/devops-lessons-from-lean-small-batches-improve-flow.html 
+
+What is [[DevOps]] not? http://www.brunton-spall.co.uk/post/2012/03/13/what-is-devops-not/ 
+
+[[DevOps]] and [[Divida tecnica|Technical Debt]]: A Debt Crisis in Your Workplace? http://dev2ops.org/blog/2011/8/9/devops-and-technical-debt-a-debt-crisis-in-your-workplace.html 
+
+Import [[Entrega continua|Continuous Delivery]] – Part 1: Agile Processes taken to the Next Level: http://zeroturnaround.com/blog/import-continuous-delivery-part-1-agile-processes-taken-to-the-next-level/ 
+
+[[DevOps]] – Part 1: Devops, a European thing? http://www.josetteorama.com/technology/devops-part-1-devops-a-european-thing/ 
+
+[[DevOps]], [[Divida tecnica|Technical Debt]], and Adaptive Organizations: http://blog.ingineering.it/post/21311393348/tech-debt 
+
+[[DevOps]] Culture (Part 1): http://itrevolution.com/devops-culture-part-1/ 
+
+[http://www.linkedin.com/profile/view?id=2887523&authType=name&authToken=9I3t&locale=en_US&pvs=pp&trk=ppro_viewmore Jez Humble] on [[DevOps]]: [https://communities.bmc.com/communities/community/bsm_initiatives/devops/blog/2012/04/18/jez-humble-on-devops-part-a-how-i-came-to-it-what-it-is (Part A): How I Came To It &amp; What It Is], [https://communities.bmc.com/communities/community/bsm_initiatives/devops/blog/2012/04/25/jez-humble-on-devops-part-b-devops-take-aways (part B): DevOps Take-Aways] 
+
+[[DevOps]]: what it is and why you should be doing it: http://zkybase.org/blog/2012/05/08/devops-what-it-is-and-why-you-should-be-doing-it/ 
+
+[[DevOps]] Areas - Codifying [[DevOps]] practices: http://jedi.be/blog/2012/05/12/codifying-devops-area-practices/ 
+
+What is [[DevOps]]? What we mean by "operations," and how it's changed over the years: http://radar.oreilly.com/2012/06/what-is-devops.html 
+
+[[DevOps]] Protocols: http://www.agileweboperations.com/devops-protocols
+
+[[DevOps]]: To increase reliability you need to have more outages: http://everythingsysadmin.com/2012/09/more-outages.html
+
+Don’t Do it Wrong: Put that [[Puppet]] in a Box and Use Nexus for [[DevOps]]: http://www.sonatype.com/people/2012/09/dont-do-it-wrong-put-that-puppet-in-a-box-and-use-nexus-for-devops/
+
+Agile [[DevOps]]: Test-driven infrastructure: http://www.ibm.com/developerworks/java/library/a-devops5/index.html
+----
