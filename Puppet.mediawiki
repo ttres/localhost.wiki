@@ -165,3 +165,5 @@ Mirroring Puppet Forge with [[Pulp]]: http://blog.pulpproject.org/2012/08/29/mir
 Don’t Do it Wrong: Put that [[Puppet]] in a Box and Use Nexus for [[DevOps]]: http://www.sonatype.com/people/2012/09/dont-do-it-wrong-put-that-puppet-in-a-box-and-use-nexus-for-devops/
 
 Data-Driven Firewalls: http://sysadvent.blogspot.com.br/2012/12/day-20-data-driven-firewalls.html
+
+Acessing custom facts from de CLI: http://aussie.lunix.com.au/blog/2013/01/11/accessing-custom-facter-facts-from-the-cli/
