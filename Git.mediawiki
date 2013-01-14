@@ -49,6 +49,8 @@ Think Like (a) [[Git]] - A guide for the perplexed: http://think-like-a-git.net/
 
 Pro [[Git]]:&nbsp;http://progit.org/ 
 
+[[Git]] Workflows: http://documentup.com/skwp/git-workflows-book
+
 == Artigos e Posts<br>  ==
 
 Pulling and Rebasing: http://alblue.bandlem.com/2011/06/git-tip-of-week-pulling-and-rebasing.html<br> 
