@@ -1,0 +1,20 @@
+= Definição =
+== Java ==
+
+Sugestão de uso: [[slf4j]] com [[logback]], conforme [http://www.javacodegeeks.com/2011/09/java-logging-mess.html este artigo]. 
+
+= Referências  =
+
+== Posts e Artigos  ==
+
+The Java [[Logging]] Mess: http://www.javacodegeeks.com/2011/09/java-logging-mess.html 
+
+[[Logging]] exceptions root cause first: http://www.javacodegeeks.com/2011/09/logging-exceptions-root-cause-first.html 
+
+Shipping some logs: http://sysadvent.blogspot.com/2011/12/day-16-shipping-some-logs.html 
+
+10 Tips for Proper Application [[Logging]]: http://www.javacodegeeks.com/2011/01/10-tips-proper-application-logging.html
+
+Top Performance Mistakes when moving from Test to Production: Excessive [[Logging]]: http://blog.dynatrace.com/2012/08/01/top-performance-mistakes-when-moving-from-test-to-production-excessive-logging/
+
+The 10 Commandments of [[Logging]]: http://www.masterzen.fr/2013/01/13/the-10-commandments-of-logging/
