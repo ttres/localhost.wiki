@@ -1,0 +1,5 @@
+= Definition =
+
+= External References =
+== Serialization ==
+Look-ahead [[Java]] deserialization: http://www.ibm.com/developerworks/java/library/se-lookahead/index.html?ca=drs-
