@@ -1,0 +1,43 @@
+= Definition =
+Entrega contínua (''Continuous Delivery'') é uma prática de desenvolvimento de ''software'' que prega que o resultado da construção do ''software'' (pacote binário) deve ser entregue sempre, isto é, sempre estar disponível para ser instalado nos ambientes produtivos, logo após cada mudança no código ser gravada (commit) no Sistema de Controle de Versão ([[SCV]]).<br> 
+
+= External References =
+Wikipedia: [http://en.wikipedia.org/wiki/Continuous_Delivery Inglês] 
+
+Evgeny Goldin Wiki's: http://evgeny-goldin.com/wiki/Continuous_Delivery 
+
+== Books ==
+[http://www.amazon.co.uk/gp/redirect.html?ie=UTF8&location=http%3A%2F%2Fwww.amazon.co.uk%2FContinuous-Delivery-Deployment-Automation-Addison-Wesley%2Fdp%2F0321601912&tag=jamsblo-21&linkCode=ur2&camp=1634&creative=6738 Continuous Delivery] ([http://www.techbookreader.com/?id=81 review]) 
+
+== Articles and Posts ==
+7 Reasons why [[Continuous Delivery]] needs to be a '''BUSINESS''' initiative: http://www.allaboutagile.com/7-reasons-why-continuous-delivery-needs-to-be-a-business-initiative/ 
+
+[[Continuous Delivery]] vs [[Continuous Deployment]]: http://continuousdelivery.com/2010/08/continuous-delivery-vs-continuous-deployment/ 
+
+My big [[Continuous Delivery]] summary post:&nbsp;http://element34.ca/blog/my-big-continuous-delivery-summary-post 
+
+[[Continuous Delivery]] is not [[Continuous Deployment]]: http://paulstack.co.uk/blog/post/Continuous-delivery-is-not-continuous-deployment.aspx<br> 
+
+Always Be Shipping – Real-World [[Continuous Deployment]]: http://webcache.googleusercontent.com/search?q=cache:tBqQQrSbuq4J:bb.com/2011/06/29/always-be-shipping-real-world-continuous-deployment/+%22Always+Be+Shipping+%E2%80%93+Real-World+Continuous+Deployment%22&amp;cd=1&amp;hl=pt-BR&amp;ct=clnk&amp;gl=br&amp;source=www.google.com.br<br> 
+
+Why is test automation the backbone of [[Continuous Delivery]]? http://blog.ranjansakalley.com/2011/08/why-is-test-automation-backbone-of.html 
+
+[[Continuous Delivery]] Metrics: Do we need anything other than Cycle Time? http://bloodredsun.com/2011/10/17/continuous-delivery-metrics/ 
+
+Patterns for [[Continuous Delivery]]: http://www.infoq.com/articles/Continous-Delivery-Patterns 
+
+Organize software delivery around outcomes, not roles: [[Continuous Delivery]] and cross-functional teams: http://continuousdelivery.com/2011/12/organize-software-delivery-around-outcomes-not-roles/ 
+
+The conflict between [[Continuous Delivery]] and traditional Agile: http://kief.com/continuous_delivery/continuous_delivery_vs_agile.html 
+
+Analysis for [[Continuous Delivery]]: Five Core Practices: http://www.informit.com/articles/article.aspx?p=1829417 
+
+'But I Don't Want the Minimum!' Understanding the Concept of the Minimum Viable Product (MVP): http://www.informit.com/articles/article.aspx?p=1750200 
+
+Tracking Every Release: http://codeascraft.etsy.com/2010/12/08/track-every-release/ 
+
+Exclusive: a behind-the-scenes look at [[Facebook]] release engineering: http://arstechnica.com/business/news/2012/04/exclusive-a-behind-the-scenes-look-at-facebook-release-engineering.ars 
+
+Import [[Continuous Delivery]] – Part 1: Agile Processes taken to the Next Level: http://zeroturnaround.com/blog/import-continuous-delivery-part-1-agile-processes-taken-to-the-next-level/ 
+
+[[Continuous Deployment]] and security: http://software-security.sans.org/blog/2012/06/04/ask-the-expert-nick-galbreath 
