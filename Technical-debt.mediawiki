@@ -1,0 +1,24 @@
+= Definition =
+Dívida técnica é um conceito que relaciona as decisões técnicas tomadas durante a codificação como se fossem empréstimos financeiros, partindo da ideia de que más decisões técnicas terão que ser ''pagas'' futuramente, possivelmente com ''juros''. 
+
+São exemplos que aumentam a dívida técnica: 
+
+#decisões erradas de arquitetura e tecnologia; 
+#código errado; 
+#desorganização do processo de empacotamento e ''deploy''; 
+#duplicação de código; 
+#falta de testes automatizados; 
+#falta de padrão de codificação; 
+#muito compromisso com compatibilidade passada; 
+#uso de bibliotecas antigas ou defasadas; 
+#implementação ou modelagem ineficiente; 
+#uso inconsistente de idiomas de programação ou ''design'';
+
+= External References =
+Original article: http://www.martinfowler.com/bliki/TechnicalDebt.html 
+
+[[Technical Debt]] - How much is it Really Costing you? http://swreflections.blogspot.com.br/2012/02/technical-debt-how-much-is-it-really.html 
+
+[[DevOps]] and [[Technical Debt]]: A Debt Crisis in Your Workplace? http://dev2ops.org/blog/2011/8/9/devops-and-technical-debt-a-debt-crisis-in-your-workplace.html 
+
+[[DevOps]], [[Technical Debt]], and Adaptive Organizations: http://blog.ingineering.it/post/21311393348/tech-debt 
