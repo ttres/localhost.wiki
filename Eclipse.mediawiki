@@ -1,0 +1,32 @@
+= Descrição  =
+
+O '''Eclipse''' é um ambiente de desenvolvimento completo, de código fonte aberto, nascido para a programação [[Java]]. Com sua arquitetura de [[Plugins|plug-ins]] pode ser estendido para trabalhar com qualquer outra coisa, como outras linguagens de programação ou edição de arquivos específicos.<br> 
+
+= Histórico  =
+
+O '''Eclipse''' nasceu dentro dos laboratórios de uma empresa chamada OTI, que foi comprada pela [[IBM]], partindo de idéias que existiam nos ambientes de desenvolvimento [[SmallTalk]] desenvolvidos pela mesma empresa. 
+
+O '''Eclipse''' é o substituto do [[VisualAge]], que era a [[IDE]] oficial da [[IBM]] para programação [[Java]]. 
+
+= Referências externas  =
+
+Página oficial: http://www.eclipse.org<br> 
+
+== Artigos ==
+Tips and Tricks: Using [[Eclipse]] with GitHub: http://eclipsesource.com/blogs/2012/08/28/tips-and-tricks-using-eclipse-with-github/
+
+My Top 10 Tips on how to be more productive with the [[Eclipse]] IDE: http://eclipsesource.com/blogs/2012/10/26/top-10-tips-how-to-be-more-productive-with-the-best-ide/
+
+= Troubleshooting =
+
+'''Como resolver o problema do Browser (XPCOM error) no Linux'''
+
+Quando instalamos o RSA ou outra ferramenta baseada em [[Eclipse]] no [[Linux]], o [[Eclipse]] não consegue abrir corretamente as ''views'' que possuem conteúdo [[HTML]] (que deveria ser exibido no browser).
+
+Para resolver isso siga a ''technote'' abaixo:<br>[http://www-01.ibm.com/support/docview.wss?uid=swg21409186 http://www-01.ibm.com/support/docview.wss?uid=swg21409186] 
+
+Mais informações sobre a versão do <tt>xulrunner</tt> que deve ser instalado para cada versão de [[Eclipse]]: [http://www.eclipse.org/swt/faq.php#browserlinux http://www.eclipse.org/swt/faq.php#browserlinux] 
+
+Uma outra opção é instalar o <tt>xulrunner</tt> como ''plug-in'' do [[Eclipse]]: [http://www.eclipse.org/atf/old/downloads/base_files/manualXulrunner_section.php http://www.eclipse.org/atf/old/downloads/base_files/manualXulrunner_section.php]
+
+Para saber como instalar o <tt>xulrunner</tt> no [[Ubuntu]] 12.04 veja [http://askubuntu.com/questions/125980/how-do-i-install-xulrunner-in-12-04 esta resposta].
