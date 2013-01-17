@@ -1,0 +1,11 @@
+== Definição  ==
+
+O [[JUnit]] é um ''framework'' para o desenvolvimento de [[Testes Unitários]] (caixa branca, cinza ou preta) específico para código [[Java]]. 
+
+== Referências Externas  ==
+
+Página oficial: http://www.junit.org/ 
+
+Artigo sobre o motivo de se escrever testes unitários: http://zutubi.com/products/pulse/articles/testingis/
+
+Simple [[JUnit]]4 templates for [[Eclipse]]: http://eclipsesource.com/blogs/2012/03/20/simple-junit4-templates-for-eclipse/
