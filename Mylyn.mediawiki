@@ -1,0 +1,11 @@
+== Definição  ==
+
+O [[Mylyn]] é um plug-in que permite integrar o [[Eclipse]] com ferramentas de ''issue tracker''. 
+
+== Referências externas  ==
+
+Página oficial: http://wiki.eclipse.org/Mylyn 
+
+=== Artigos  ===
+
+[[Mylyn]] 2.0: [http://www.ibm.com/developerworks/java/library/j-mylyn1/ Parte 1] e [http://www.ibm.com/developerworks/java/library/j-mylyn2/ Parte 2]. 
