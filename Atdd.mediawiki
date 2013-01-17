@@ -1,0 +1,12 @@
+= Definition =
+'''ATDD''', do inglês ''Acceptance-Test Driven Development'', é a prática de escrever o código de uma aplicação orientando-se pelos [[Testes de Aceitacao|testes de aceitação]]. 
+
+= External References =
+== Articles ==
+[[ATDD|Acceptance-test driven development]] for web applications: http://www.javaworld.com/javaworld/jw-08-2011/110823-atdd-for-web-apps.html 
+
+Acceptance Test Driven Development ([[ATDD]]): an Overview: http://testobsessed.com/blog/2008/12/08/acceptance-test-driven-development-atdd-an-overview/
+
+[[ATDD]] vs. [[BDD]] vs. Specification by Example vs ....: http://janetgregory.blogspot.com/2010/08/atdd-vs-bdd-vs-specification-by-example.html 
+
+Towards better acceptance test automation...: http://madcoderspeak.blogspot.com/2011/07/towards-better-acceptance-test.html e http://madcoderspeak.blogspot.com/2011/07/a-team.html
