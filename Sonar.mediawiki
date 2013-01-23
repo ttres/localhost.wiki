@@ -1,23 +1,17 @@
-= Descrição  =
+= Description =
 
 [[Sonar]] é uma ferramenta de gerenciamento de qualidade de código fonte (primariamente [[Java]], mas com vários ''plug-ins'' disponíveis para outras linguagens), especializado em analisar e medir a qualidade técnica dos sistemas. 
 
-== Reutilizando relatórios de testes unitários  ==
+= External references =
+Home page: http://sonar.codehaus.org/ 
 
-Quando o [[Maven]] faz verificações como as do Surefire e do [[Cobertura]] para gerar o site do projeto, o [[Sonar]] pode ser orientado a realizar a suas avaliações sobre os relatórios já gerados, evitando retrabalho. Mais informações na seção "Reuse existing unit test reports", em http://docs.codehaus.org/display/SONAR/Analyzing+Java+Projects. 
+== Posts and articles ==
+Top 10 Lessons Learned from 2 Years Work with Codehaus [[Sonar]]: http://www.sw-engineering-candies.com/blog-1/top-10-lessons-learned-from-2-years-work-with-codehaus-sonar-open-source-quality-management-platform
 
-= Referências externas  =
-
-Página oficial: http://sonar.codehaus.org/ 
-
-== Posts e artigos  ==
-
-=== Arquitetura de software  ===
-
+=== Software architecture ===
 Dependency Analysis and the Modularisation of [[Java]] Programs: http://java.dzone.com/articles/dependency-analysis-and-1 
 
-=== Qualidade de código  ===
-
+=== Code quality  ===
 Bad Code: The Invisible Threat: http://java.dzone.com/articles/bad-code-invisible-threat 
 
 Measuring Code Complexity: http://www.javacodegeeks.com/2011/09/measuring-code-complexity.html 
