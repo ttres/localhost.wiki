@@ -41,3 +41,5 @@ Exclusive: a behind-the-scenes look at [[Facebook]] release engineering: http://
 Import [[Continuous Delivery]] – Part 1: Agile Processes taken to the Next Level: http://zeroturnaround.com/blog/import-continuous-delivery-part-1-agile-processes-taken-to-the-next-level/ 
 
 [[Continuous Deployment]] and security: http://software-security.sans.org/blog/2012/06/04/ask-the-expert-nick-galbreath 
+
+A Deployment Pipeline for Infrastructure: A [[DevOps]] Case Study at NBN: http://puppetlabs.com/blog/a-deployment-pipeline-for-infrastructure/
