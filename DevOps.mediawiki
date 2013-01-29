@@ -43,13 +43,13 @@ When IT Ops is a victim of its own competence: http://www.real-user-monitoring.c
 
 What is [[DevOps]] not? http://www.brunton-spall.co.uk/post/2012/03/13/what-is-devops-not/ 
 
-[[DevOps]] and [[Divida tecnica|Technical Debt]]: A Debt Crisis in Your Workplace? http://dev2ops.org/blog/2011/8/9/devops-and-technical-debt-a-debt-crisis-in-your-workplace.html 
+[[DevOps]] and [[Technical Debt]]: A Debt Crisis in Your Workplace? http://dev2ops.org/blog/2011/8/9/devops-and-technical-debt-a-debt-crisis-in-your-workplace.html 
 
-Import [[Entrega continua|Continuous Delivery]] – Part 1: Agile Processes taken to the Next Level: http://zeroturnaround.com/blog/import-continuous-delivery-part-1-agile-processes-taken-to-the-next-level/ 
+Import [[Continuous Delivery]] – Part 1: Agile Processes taken to the Next Level: http://zeroturnaround.com/blog/import-continuous-delivery-part-1-agile-processes-taken-to-the-next-level/ 
 
 [[DevOps]] – Part 1: Devops, a European thing? http://www.josetteorama.com/technology/devops-part-1-devops-a-european-thing/ 
 
-[[DevOps]], [[Divida tecnica|Technical Debt]], and Adaptive Organizations: http://blog.ingineering.it/post/21311393348/tech-debt 
+[[DevOps]], [[Technical Debt]], and Adaptive Organizations: http://blog.ingineering.it/post/21311393348/tech-debt 
 
 [[DevOps]] Culture (Part 1): http://itrevolution.com/devops-culture-part-1/ 
 
