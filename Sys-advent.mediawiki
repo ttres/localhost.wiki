@@ -1,0 +1,7 @@
+= Description =
+[[Sys advent]] is a collection of blog posts about system administration.
+
+= External References =
+Home page: http://sysadvent.blogspot.com.br/
+
+Articles by year: [http://sysadvent.blogspot.com.br/search?updated-min=2012-01-01T00:00:00-08:00&updated-max=2013-01-01T00:00:00-08:00&max-results=25 2012], [http://sysadvent.blogspot.com.br/search?updated-min=2011-01-01T00:00:00-08:00&updated-max=2012-01-01T00:00:00-08:00&max-results=25 2011], [http://sysadvent.blogspot.com.br/search?updated-min=2010-01-01T00:00:00-08:00&updated-max=2011-01-01T00:00:00-08:00&max-results=25 2010], [http://sysadvent.blogspot.com.br/search?updated-min=2009-01-01T00:00:00-08:00&updated-max=2010-01-01T00:00:00-08:00&max-results=26 2009] and [http://sysadvent.blogspot.com.br/search?updated-min=2008-01-01T00:00:00-08:00&updated-max=2009-01-01T00:00:00-08:00&max-results=25 2008].
