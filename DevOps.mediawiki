@@ -9,23 +9,23 @@
 *rápido ''feedback'' 
 *colaboração entre as partes (desenvolvedores, testadores, operadores) 
 *[[Testes de Software|testes]] automatizados (todos os níveis) 
-*[[Entrega continua|Entrega contínua]]
+*[[Continuous Delivery]]
 
-== Referências externas  ==
+== External References ==
 
-Índice de referências: http://jedi.be/bookmarks/ 
+Index: http://jedi.be/bookmarks/ 
 
 A [[DevOps]] Manifesto: http://theagileadmin.com/2010/10/15/a-devops-manifesto/ 
 
-''Post'' sobre a definição do termo:&nbsp;[http://dev2ops.org/blog/2010/2/22/what-is-devops.html http://dev2ops.org/blog/2010/2/22/what-is-devops.html] 
+What is [[DevOps]]: [http://dev2ops.org/blog/2010/2/22/what-is-devops.html http://dev2ops.org/blog/2010/2/22/what-is-devops.html] 
 
-''Post'' do ''blog'' do [http://twitter.com/#!/patrickdebois Patrick Debois] sobre o assunto: [http://www.jedi.be/blog/2010/02/12/what-is-this-devops-thing-anyway/ http://www.jedi.be/blog/2010/02/12/what-is-this-devops-thing-anyway/] 
+''Post'' do ''blog'' do [http://twitter.com/#!/patrickdebois Patrick Debois] sobre o assunto: http://www.jedi.be/blog/2010/02/12/what-is-this-devops-thing-anyway/
 
 Agile [[DevOps]]: Infrastructure automation: http://www.ibm.com/developerworks/java/library/a-devops2/index.html?ca=drs-
 
 [[DevOps]] from a sysadmin perspective: http://jedi.be/blog/2011/12/07/devops-from-a-sysadmin-perspective/ 
 
-Projeto no GoogleCode: [http://code.google.com/p/devops-toolchain/ http://code.google.com/p/devops-toolchain/] 
+Projeto no GoogleCode: http://code.google.com/p/devops-toolchain/
 
 Repositório de ''design patterns'' e ''anti-patterns'':&nbsp;[http://code.google.com/p/devops-toolchain/wiki/PatternRepository http://code.google.com/p/devops-toolchain/wiki/PatternRepository] 
 
@@ -68,4 +68,6 @@ What is [[DevOps]]? What we mean by "operations," and how it's changed over the 
 Don’t Do it Wrong: Put that [[Puppet]] in a Box and Use Nexus for [[DevOps]]: http://www.sonatype.com/people/2012/09/dont-do-it-wrong-put-that-puppet-in-a-box-and-use-nexus-for-devops/
 
 Agile [[DevOps]]: Test-driven infrastructure: http://www.ibm.com/developerworks/java/library/a-devops5/index.html
+
+A Deployment Pipeline for Infrastructure: A [[DevOps]] Case Study at NBN: http://puppetlabs.com/blog/a-deployment-pipeline-for-infrastructure/
 ----
