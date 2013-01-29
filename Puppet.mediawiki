@@ -1,8 +1,8 @@
 [http://docs.puppetlabs.com/learning/ Aprendendo Puppet] (em inglês)
 
-== Referências externas  ==
+== External References ==
 
-=== Livros  ===
+=== Books ===
 
 Puppet CookBook: http://www.puppetcookbook.com/ (A collection of task oriented solutions in Puppet) 
 
@@ -10,9 +10,9 @@ Pro Puppet: http://www.apress.com/9781430230571
 
 The Puppet 2.7 Cookbook: http://bitfieldconsulting.com/cookbook 
 
-=== Ferramentas  ===
+=== Tools ===
 
-[[Geppetto]]: um plug-in para o Eclipse que facilita a escrita de módulos/classes/manifestos Puppet. 
+[[Geppetto]]: um plug-in para o Eclipse que facilita a escrita de módulos/classes/manifestos [[Puppet]].
 
 [https://github.com/rodjek/puppet-lint puppet-lint]: para verificar a aderência do código de um módulo ao [http://docs.puppetlabs.com/guides/style_guide.html estilo recomendado].
 
@@ -24,13 +24,13 @@ Core Types: [http://docs.puppetlabs.com/puppet_core_types_cheatsheet.pdf PDF] ou
 
 Module: [http://docs.puppetlabs.com/module_cheat_sheet.pdf PDF] ou [http://docs.puppetlabs.com/module_cheat_sheet.html HTML] 
 
-=== Sites de referência  ===
+=== Reference web pages ===
 
-Página oficial: http://puppetlabs.com/ 
+Home page: http://puppetlabs.com/ 
 
-Comunidade brasileira: http://puppet-br.org/
+Brazilian community: http://puppet-br.org/
 
-Módulo da semana: http://puppetlabs.com/category/blog/module-of-the-week-blog/ 
+Module of the week: http://puppetlabs.com/category/blog/module-of-the-week-blog/ 
 
 Planet Puppet: http://www.planetpuppet.org/ 
 
@@ -76,9 +76,9 @@ Example42@GitHub: https://github.com/example42/puppet-modules
 
 Introduction to Puppet: http://davidwinter.me/articles/2012/03/04/introduction-to-puppet/ 
 
-[[Entrega continua|CONTINUOUS DELIVERY]] – MANAGING THE MACHINES: http://element34.ca/blog/continuous-delivery-managing-the-machines 
+[[Continuous Delivery]] – Managing the machines: http://element34.ca/blog/continuous-delivery-managing-the-machines 
 
-'''Puppet and policy - violator or enforcer?'''&nbsp;Artigo sobre como utilizar o [[Puppet]] como um segurança da infra, avisando quando mudanças inadvertidas ou indevidas são executadas. Disponível em:&nbsp;http://agilesysadmin.net/violator-or-enforcer 
+[[Puppet]] and policy - violator or enforcer? Artigo sobre como utilizar o [[Puppet]] como um segurança da infra, avisando quando mudanças inadvertidas ou indevidas são executadas. Disponível em:&nbsp;http://agilesysadmin.net/violator-or-enforcer 
 
 [[Git]] Workflow and [[Puppet]] Environments: http://puppetlabs.com/blog/git-workflow-and-puppet-environments/ 
 
@@ -167,3 +167,5 @@ Don’t Do it Wrong: Put that [[Puppet]] in a Box and Use Nexus for [[DevOps]]: 
 Data-Driven Firewalls: http://sysadvent.blogspot.com.br/2012/12/day-20-data-driven-firewalls.html
 
 Acessing custom facts from de CLI: http://aussie.lunix.com.au/blog/2013/01/11/accessing-custom-facter-facts-from-the-cli/
+
+A Deployment Pipeline for Infrastructure: A [[DevOps]] Case Study at NBN: http://puppetlabs.com/blog/a-deployment-pipeline-for-infrastructure/
