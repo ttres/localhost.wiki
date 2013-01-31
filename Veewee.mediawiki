@@ -1,0 +1,63 @@
+= Definição  =
+
+É uma ferramenta para criar máquinas virtuais básicas para uso com o [[Vagrant]]. 
+
+Com o [[VeeWee]] é possível criar imagens básicas de qualquer ambiente utilizado internamente, como servidores para Intranet, servidores de ''e-mail'', ou até mesmo estações de trabalho. A partir destas imagens é possível, utilizando [[Vagrant]], aplicar configurações específicas usando o [[Puppet]], para reproduzir fielmente máquinas já existentes. 
+
+= Criando uma nova VM básica  =
+
+1 - Identificar o template a ser utilizado: 
+<pre>$ veewee templates
+</pre> 
+1.1 copiar o nome do template desejado 
+
+2 - Criar a VM básica 'umNome' a partir do template 'nomeDoTemplate': 
+<pre>$ veewee init umNome nomeDoTemplate
+</pre> 
+3 - Criar uma pasta para armazenar o arquivo .iso: 
+<pre>$ mkdir iso
+</pre> 
+4 - Disponibilizar o arquivo .iso: 
+<pre>$ cd iso
+$ (copiar ou linkar o .iso do template aqui)
+</pre> 
+5 - Configurar a VM básica: 
+<pre>$ gedit definitions/umNome/definition.rb
+</pre> 
+5.1 - Aqui deve ser editado: 
+
+ - a quantidade de processadores;
+ - a quantidade de memória RAM;
+ - a quantidade de disco disponível;
+ - habilitar a opção 'hostiocache', senão a VM não irá funcionar em partições EXT4;
+ - ajustar o nome do .iso disponível;
+ - ajustar o md5 do .iso disponível;
+ - ...
+
+6 - Criar a VM básica: 
+<pre>$ vagrant basebox build 'umNome'
+</pre> 
+7 - Validar a VM básica: 
+<pre>$ vagrant basebox validate 'umNome'
+</pre> 
+8 - Exportar e adicionar a VM básica para ser utilizada pelo Vagrant: 
+<pre>$ vagrant basebox export 'umNome'
+$ vagrant box add 'umNome' umNome.box
+</pre> 
+9 - Após, para utilizar a VM básica basta criar uma nova VM: 
+<pre>$ vagrant init 'novaVM'
+</pre> 
+e utilizar a VM básica criada configurando o arquivo Vagrant: 
+<pre>$ cd novaVM
+$ gedit Vagrant
+ config.vm.box = "umNome"
+</pre> 
+= Referência externas  =
+
+Página oficial: https://github.com/jedi4ever/veewee 
+
+== Artigos  ==
+
+Using [[VeeWee]]: http://www.krisbuytaert.be/blog/using-veewee 
+
+Building [[Vagrant]] boxes with [[VeeWee]]: http://www.ducea.com/2011/08/15/building-vagrant-boxes-with-veewee/ 
