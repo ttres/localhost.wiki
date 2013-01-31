@@ -1,0 +1,155 @@
+= Definição  =
+
+É uma ferramenta para criar e distribuir ambientes de desenvolvimento virtualizados. 
+
+Um caso de uso promissor é a montagem de imagens de máquinas virtuais para que os desenvolvedores (internos ou externos) possam criar um ambiente idêntico ao produtivos (desenvolvimento, homologação ou produção) localmente, utilizando [[VirtualBox]], de forma a permitir um teste mais preciso das aplicações em desenvolvimento. 
+
+Funciona muito bem em conjunto com o [[Puppet]], aplicando configurações deste na inicialização da máquina virtual. 
+
+= Roteiro para criar um novo box  =
+
+Roteiro de criação de um [[Vagrant]] ''box'' (escrito após a criação de um box para o SLES 11 SP2, revisado após a criação do ''box'' para o RHEL 6.2) 
+<pre>* criar uma nova VM no VirtualBox
+- alocar um disco novo, com tamanho dinâmico, de 40GB
+- Sistema
+-- configurar 1GB de RAM
+-- retirar o drive de disquete na ordem de boot
+-- desmarcar a opção do relógio da máquina com hora UTC
+-- desabilitar dispositivos de apontamento absoluto
+-- configurar 1 processador
+- Armazenamento
+-- configurar o .iso de instalação para o boot
+- Áudio
+-- desabilitar
+- Rede
+-- configurar a rede para NAT
+- Portas seriais
+-- desabilitar
+- USB
+-- desabilitar 
+
+* instalar o SO
+- remover os pacotes de GUI (Gnome, KDE, X11)
+- manter apenas pacotes básicos
+- configurar conforme abaixo:
+Hostname: vagrant-[os-name], e.g. vagrant-debian-lenny
+Domain: bb.com.br
+Root Password: vagrant
+Main account login: vagrant
+Main account password: vagrant
+-- $ useradd -m vagrant
+-- $ passwd vagrant
+
+- acertar a configuração dos discos rígidos no boot (apenas se a configuração padrão do SO utiliza nomes lógicos nas referências a discos rígidos, impedindo o correto funcionamento do box gerado)
+-- editar os arquivos '/etc/fstab' e '/boot/grub/menu.lst', substituindo as referências lógicas pelos nomes dos dispositivos
+
+- permitir acesso ao 'sudo' sem senha
+-- $ su
+-- $ groupadd admin
+-- [SLES] $ usermod -A admin vagrant
+-- [RHEL] $ usermod -a -G admin vagrant
+-- $ visudo
+--- adicionar a variável 'SSH_AUTH_SOCK' na linha do 'env_keep'
+--- adicionar esta linha no final do arquivo: '%admin ALL=(ALL) NOPASSWD: ALL'
+--- comentar a linha 'Defaults requiretty'
+
+- instalar o VirtualBox Guest Additions
+-- [SLES] $ sudo zypper install gcc kernel-default-devel-3.0.13-0.27.1
+-- [RHEL] $ sudo yum install gcc kernel-headers-$(uname -r) kernel-devel-$(uname -r)
+-- $ sudo mkdir -p /media/cdrom
+-- adicionar o .iso na VM, baixada de [2] de acordo com a versão do VirtualBox instalado
+-- $ sudo mount /dev/cdrom /media/cdrom
+-- $ sudo sh /media/cdrom/VBoxLinuxAdditions.run
+
+- instalar os pacotes essenciais
+-- [SLES] $ sudo zypper install ruby rubygems puppet
+-- [RHEL] $ sudo yum install ruby rubygems(???) puppet(???)
+
+- Configurando o SSH
+-- $ mkdir /home/vagrant/.ssh
+-- $ wget http://intradev9.bb.com.br/vagrant/authorized_keys -O /home/vagrant/.ssh/authorized_keys
+-- $ sudo vim /etc/ssh/sshd_config
+-- confirmar que esta linha está presente: 'UseDNS no'
+
+- limpar os pacotes
+-- [SLES] $ sudo zypper clean
+-- [RHEL] $ sudo yum clean all
+
+- extras
+-- atualizar o arquivo '/home/vagrant/README' com o changelog das alterações
+
+* criando o box
+- $ vagrant package --base &lt;nome-da-VM-no-VirtualBox&gt;
+- $ mv package.box &lt;nome-do-box&gt;-&lt;versao&gt;.box
+
+* distribuindo o box
+- disponibilizar o arquivo em 'intradev9.bb.com.br:/usr/aplic/teste/vagrant/'
+
+Fontes:
+[1] http://vagrantup.com/v1/docs/base_boxes.html
+[2] http://download.virtualbox.org/virtualbox/
+</pre> 
+&nbsp; 
+
+= Roteiro para utilizar um box disponível  =
+
+Em um terminal, com o [[Vagrant]] instalado (baixe o pacote de instalação do site oficial), siga os passos abaixo: 
+
+*Registre o box desejado localmente: <pre>$ vagrant box add &lt;nome-do-box&gt;-&lt;versao&gt; &lt;url-de-download-do-box&gt;.box</pre> 
+*Crie e acesso uma pasta para cada VM criada (boa prática!!!): <pre>$ mkdir &lt;um-nome-qualquer&gt;&nbsp;; cd &lt;um-nome-qualquer&gt;</pre> 
+*Crie uma nova VM com o box que foi registrado: <pre>$ vagrant init &lt;nome-do-box&gt;-&lt;versao&gt;</pre> 
+*Inicialize a nova VM: <pre>$ vagrant up</pre> 
+*Acesse sua nova VM via SSH: <pre>$ vagrant ssh</pre> 
+*Quando terminar o uso, desligue sua VM: <pre>$ vagrant halt</pre>
+
+== Boxes disponíveis  ==
+
+[http://intradev9.bb.com.br/vagrant/ lista de boxes disponíveis] (dica: utilize, sempre que possível, a última versão disponível) 
+
+= Referências externas  =
+
+Página oficial: http://vagrantup.com/ 
+
+Página com imagens para uso: http://vagrantbox.es 
+
+== Plug-ins  ==
+
+[https://github.com/mconigliaro/vagrant-test vagrant-test]: para a execução de testes de integração nas VMs. 
+
+== Twitter  ==
+
+@mitchellh: criador do [[Vagrant]] 
+
+@vagrantup: conta oficial 
+
+== Artigos  ==
+
+The Hardest, Most Rewarding Job I’ve Ever Had: http://mitchellhashimoto.com/post/18870472135/hardest-and-most-rewarding-job 
+
+Getting Started with [[Vagrant]]: http://vagrantup.com/docs/getting-started/index.html 
+
+Using [[Vagrant]] as a Team: http://www.jedi.be/blog/2011/03/28/using-vagrant-as-a-team/ 
+
+Tutorial de [[Vagrant]]: [http://devops.me/2011/10/05/vagrant/ parte 1], [http://devops.me/2011/10/06/building-baseboxes/ parte 2] e [http://devops.me/2011/10/07/bootstrapping-vagrant-with-puppet/ parte 3] 
+
+Advanced [[VirtualBox]] and [[Vagrant]] tips for [[VLAN]],[[PXE]] and Hostonly networking: http://www.jedi.be/blog/2011/11/04/vagrant-virtualbox-hostonly-pxe-vlans/ 
+
+[[Vagrant]] Testing, Testing, One Two: http://www.jedi.be/blog/2011/03/29/vagrant-testing-testing-one-two/ 
+
+Test Driven Infrastructure with [[Vagrant]], [[Puppet]] and [[Guard]]: http://www.jedi.be/blog/2011/12/13/testdriven-infrastructure-with-vagrant-puppet-guard/ 
+
+Building and Distributing Development Virtual Machines With [[Vagrant]]: http://blog.meta-spaces.com/blog/2011/09/05/Vagrant/ 
+
+Setup your [[DevOps]] playground with [[Puppet]], [[Vagrant]] &amp; co: http://blog.aheritier.net/setup-your-devops-playground-with-puppet-vagrant-co/ 
+
+Automated virtual test-environments with [[Vagrant]] and [[Puppet]]: http://blog.codecentric.de/en/2012/02/automated-virtual-test-environments-with-vagrant-and-puppet/ 
+
+[[VirtualBox]] Guest Additions and [[Vagrant]]: http://till.klampaeckel.de/blog/archives/155-VirtualBox-Guest-Additions-and-vagrant.html 
+
+Introducing the [[Vagrant]] plugin for [[Jenkins]]: http://unethicalblogger.com/2012/03/13/introducing-the-vagrant-plugin.html 
+
+Provisioning with ([[Jenkins]],) [[Vagrant]] &amp; [[Puppet]]: http://speakerdeck.com/u/jeroenr/p/provisioning-with-vagrant-puppet 
+
+[[BDD|Behavioral testing]] with [[Vagrant]] - Take 2: http://www.jedi.be/blog/2011/12/15/bdd-testing-with-vagrant/ 
+
+[[Vagrant]] Virtualised Dev Environments: http://nefariousdesigns.co.uk/vagrant-virtualised-dev-environments.html
