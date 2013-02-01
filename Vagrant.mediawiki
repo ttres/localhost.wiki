@@ -152,3 +152,5 @@ Provisioning with ([[Jenkins]],) [[Vagrant]] &amp; [[Puppet]]: http://speakerdec
 Usando o [[Vagrant]] como ambiente de desenvolvimento no Windows (pt_BR): http://simplesideias.com.br/usando-o-vagrant-como-ambiente-de-desenvolvimento-no-windows
 
 Provision a new [[Linux]] dev environment in nothing flat with [[Puppet]] (and [[Vagrant]]): http://www.linux.com/news/software/applications/694157-setup-your-dev-environment-in-nothing-flat-with-puppet
+
+Testing [[Puppet]] code in the Puppet Playground (with [[Vagrant]]): https://puppetlabs.com/blog/testing-puppet-code-in-the-puppet-playground/
