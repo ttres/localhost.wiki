@@ -169,3 +169,5 @@ Data-Driven Firewalls: http://sysadvent.blogspot.com.br/2012/12/day-20-data-driv
 Acessing custom facts from de CLI: http://aussie.lunix.com.au/blog/2013/01/11/accessing-custom-facter-facts-from-the-cli/
 
 A Deployment Pipeline for Infrastructure: A [[DevOps]] Case Study at NBN: http://puppetlabs.com/blog/a-deployment-pipeline-for-infrastructure/
+
+Provision a New [[Linux]] Dev Environment in Nothing Flat with [[Puppet]] (and [[Vagrant]]): http://www.linux.com/news/software/applications/694157-setup-your-dev-environment-in-nothing-flat-with-puppet
