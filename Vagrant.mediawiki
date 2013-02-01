@@ -1,5 +1,4 @@
-= Definição  =
-
+= Definition =
 É uma ferramenta para criar e distribuir ambientes de desenvolvimento virtualizados. 
 
 Um caso de uso promissor é a montagem de imagens de máquinas virtuais para que os desenvolvedores (internos ou externos) possam criar um ambiente idêntico ao produtivos (desenvolvimento, homologação ou produção) localmente, utilizando [[VirtualBox]], de forma a permitir um teste mais preciso das aplicações em desenvolvimento. 
@@ -153,3 +152,5 @@ Provisioning with ([[Jenkins]],) [[Vagrant]] &amp; [[Puppet]]: http://speakerdec
 [[BDD|Behavioral testing]] with [[Vagrant]] - Take 2: http://www.jedi.be/blog/2011/12/15/bdd-testing-with-vagrant/ 
 
 [[Vagrant]] Virtualised Dev Environments: http://nefariousdesigns.co.uk/vagrant-virtualised-dev-environments.html
+
+Usando o [[Vagrant]] como ambiente de desenvolvimento no Windows (pt_BR): http://simplesideias.com.br/usando-o-vagrant-como-ambiente-de-desenvolvimento-no-windows
