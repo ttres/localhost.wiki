@@ -5,7 +5,7 @@ Um caso de uso promissor é a montagem de imagens de máquinas virtuais para que
 
 Funciona muito bem em conjunto com o [[Puppet]], aplicando configurações deste na inicialização da máquina virtual. 
 
-= Roteiro para criar um novo box  =
+= How to create a new box =
 
 Roteiro de criação de um [[Vagrant]] ''box'' (escrito após a criação de um box para o SLES 11 SP2, revisado após a criação do ''box'' para o RHEL 6.2) 
 <pre>* criar uma nova VM no VirtualBox
@@ -90,7 +90,7 @@ Fontes:
 </pre> 
 &nbsp; 
 
-= Roteiro para utilizar um box disponível  =
+= How to use a existing box =
 
 Em um terminal, com o [[Vagrant]] instalado (baixe o pacote de instalação do site oficial), siga os passos abaixo: 
 
@@ -101,11 +101,7 @@ Em um terminal, com o [[Vagrant]] instalado (baixe o pacote de instalação do s
 *Acesse sua nova VM via SSH: <pre>$ vagrant ssh</pre> 
 *Quando terminar o uso, desligue sua VM: <pre>$ vagrant halt</pre>
 
-== Boxes disponíveis  ==
-
-[http://intradev9.bb.com.br/vagrant/ lista de boxes disponíveis] (dica: utilize, sempre que possível, a última versão disponível) 
-
-= Referências externas  =
+= External references =
 
 Página oficial: http://vagrantup.com/ 
 
@@ -121,7 +117,7 @@ Página com imagens para uso: http://vagrantbox.es
 
 @vagrantup: conta oficial 
 
-== Artigos  ==
+== Posts ==
 
 The Hardest, Most Rewarding Job I’ve Ever Had: http://mitchellhashimoto.com/post/18870472135/hardest-and-most-rewarding-job 
 
@@ -154,3 +150,5 @@ Provisioning with ([[Jenkins]],) [[Vagrant]] &amp; [[Puppet]]: http://speakerdec
 [[Vagrant]] Virtualised Dev Environments: http://nefariousdesigns.co.uk/vagrant-virtualised-dev-environments.html
 
 Usando o [[Vagrant]] como ambiente de desenvolvimento no Windows (pt_BR): http://simplesideias.com.br/usando-o-vagrant-como-ambiente-de-desenvolvimento-no-windows
+
+Provision a new [[Linux]] dev environment in nothing flat with [[Puppet]] (and [[Vagrant]]): http://www.linux.com/news/software/applications/694157-setup-your-dev-environment-in-nothing-flat-with-puppet
