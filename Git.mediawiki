@@ -1,8 +1,8 @@
-= Definição<br>  =
+= Definition =
 
 O '''git''' é um [[DCVS]] criado por [http://pt.wikipedia.org/wiki/Linus_Torvalds Linus Torvalds] para controlar o versionamento do código fonte do kernel do GNU/Linux. Atualmente outros projetos também usam: [[Eclipse]], [[GNOME]], [[KDE]], [[Qt]], [[Android]], [[Debian]], [[PostgreSQL]], etc.<br> 
 
-= Comentários  =
+= Comments =
 
 É altamente recomendado que os comentários das mensagens de ''commit'' no '''git''' sigam o seguinte padrão, divulgado pelo próprio [http://pt.wikipedia.org/wiki/Linus_Torvalds Linus Torvalds]: 
 <pre>Also, please write good git commit messages. A good commit message
@@ -27,15 +27,16 @@ just one line. That header line is what is shown by tools like gitk and
 shortlog, and should summarize the change in one readable line of text,
 independently of the longer explanation.
 </pre> 
-= Referências externas<br>  =
 
-Página principal: http://git-scm.com/<br> 
+= External References =
+
+Home page: http://git-scm.com/<br> 
 
 Cheat Sheet (dinâmico; clicando nas áreas é possível visualizar os comandos disponíveis, com uma descrição do seu efeito): http://www.ndpsoftware.com/git-cheatsheet.html<br> 
 
 Comparação com outros [[SCV]] ([[Mercurial]], [[Baazar]], [[SVN]] e [[Perforce]]): http://whygitisbetterthanx.com/# 
 
-== Tutoriais  ==
+== Tutorials  ==
 
 Por Lars Vogel: http://www.vogella.de/articles/Git/article.html 
 
@@ -45,13 +46,13 @@ Think Like (a) [[Git]] - A guide for the perplexed: http://think-like-a-git.net/
 
 [[Git]] Immersion: http://gitimmersion.com/index.html 
 
-== Livros  ==
+== Books ==
 
-Pro [[Git]]:&nbsp;http://progit.org/ 
+Pro [[Git]]: http://progit.org/ 
 
 [[Git]] Workflows: http://documentup.com/skwp/git-workflows-book
 
-== Artigos e Posts<br>  ==
+== Posts and articles ==
 
 Pulling and Rebasing: http://alblue.bandlem.com/2011/06/git-tip-of-week-pulling-and-rebasing.html<br> 
 
@@ -90,4 +91,5 @@ The [[Git]] Parable: http://tom.preston-werner.com/2009/05/19/the-git-parable.ht
 GitHub [[Git]] workshop: http://teach.github.com/classnotes/2012-11-02-nfjs-git-workshop1
 
 Checkout GitHub pull requests: http://aniszczyk.org/2012/10/09/checkout-github-pull-requests-via-cli/
-----
+
+Must Have [[Git]] Aliases: Advanced Examples: http://durdn.com/blog/2012/11/22/must-have-git-aliases-advanced-examples/
