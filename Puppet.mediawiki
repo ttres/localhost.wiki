@@ -39,7 +39,11 @@ Lista de ''links'': http://blog.andreas-haerter.com/2012/02/05/how-to-start-pupp
 ==== AIX ====
 [[Puppet]] client on [[AIX]]: http://www.kermit.fr/documentation/puppet/aix_install.html
 
-Running [[Puppet]] on [[AIX]]: https://projects.puppetlabs.com/projects/puppet/wiki/PuppetAIX
+Running [[Puppet]] on [[AIX]] ('''old'''): https://projects.puppetlabs.com/projects/puppet/wiki/PuppetAIX
+
+[[AIX]] [[Puppet]] client runs sudo module: http://seriousbirder.com/blogs/aix-puppet-client-runs-sudo-module/
+
+[[Puppet]] [[AIX]] client install: http://seriousbirder.com/blogs/puppet-aix-client-install/
 
 ==== Solaris ====
 Running [[Puppet]] on [[Solaris]]: http://projects.puppetlabs.com/projects/puppet/wiki/Puppet_Solaris
