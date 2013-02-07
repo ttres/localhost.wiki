@@ -1,0 +1,3 @@
+= External references =
+
+XPDays Kiev: [[Continuous Delivery]] Pipeline With [[Jenkins]], [[Artifactory]] And LiveRebel: http://arhipov.blogspot.com.br/2012/11/xpdays-kiev-continuous-delivery.html
