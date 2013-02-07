@@ -4,3 +4,5 @@ Home Page: http://www.jfrog.org
 
 == Articles ==
 A Simple Reminder for [[Maven]]/Gradle/Ivy Users: Proxy Central: http://www.sonatype.com/people/2012/01/a-simple-reminder-for-mavengradleivy-users-proxy-central/
+
+XPDays Kiev: [[Continuous Delivery]] Pipeline With [[Jenkins]], [[Artifactory]] And LiveRebel: http://arhipov.blogspot.com.br/2012/11/xpdays-kiev-continuous-delivery.html
