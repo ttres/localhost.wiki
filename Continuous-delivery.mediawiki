@@ -43,3 +43,5 @@ Import [[Continuous Delivery]] – Part 1: Agile Processes taken to the Next Lev
 [[Continuous Deployment]] and security: http://software-security.sans.org/blog/2012/06/04/ask-the-expert-nick-galbreath 
 
 A Deployment Pipeline for Infrastructure: A [[DevOps]] Case Study at NBN: http://puppetlabs.com/blog/a-deployment-pipeline-for-infrastructure/
+
+XPDays Kiev: [[Continuous Delivery]] Pipeline With [[Jenkins]], [[Artifactory]] And LiveRebel: http://arhipov.blogspot.com.br/2012/11/xpdays-kiev-continuous-delivery.html
