@@ -177,3 +177,5 @@ A Deployment Pipeline for Infrastructure: A [[DevOps]] Case Study at NBN: http:/
 Provision a New [[Linux]] Dev Environment in Nothing Flat with [[Puppet]] (and [[Vagrant]]): http://www.linux.com/news/software/applications/694157-setup-your-dev-environment-in-nothing-flat-with-puppet
 
 Testing [[Puppet]] code in the Puppet Playground (with [[Vagrant]]): https://puppetlabs.com/blog/testing-puppet-code-in-the-puppet-playground/
+
+Using [[Puppet]] for Account Management: http://blog.scottlowe.org/2012/11/25/using-puppet-for-account-management/
