@@ -3,3 +3,5 @@
 = External References =
 == Serialization ==
 Look-ahead [[Java]] deserialization: http://www.ibm.com/developerworks/java/library/se-lookahead/index.html?ca=drs-
+
+Should you trust the default settings in JVM? http://plumbr.eu/blog/should-you-trust-the-default-settings-in-jvm
