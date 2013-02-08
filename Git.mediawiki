@@ -2,9 +2,9 @@
 
 O '''git''' é um [[DCVS]] criado por [http://pt.wikipedia.org/wiki/Linus_Torvalds Linus Torvalds] para controlar o versionamento do código fonte do kernel do GNU/Linux. Atualmente outros projetos também usam: [[Eclipse]], [[GNOME]], [[KDE]], [[Qt]], [[Android]], [[Debian]], [[PostgreSQL]], etc.<br> 
 
-= Comments =
+= Commit messages =
 
-É altamente recomendado que os comentários das mensagens de ''commit'' no '''git''' sigam o seguinte padrão, divulgado pelo próprio [http://pt.wikipedia.org/wiki/Linus_Torvalds Linus Torvalds]: 
+It's highly recomended that commit messages obey some guidelines, written by [http://pt.wikipedia.org/wiki/Linus_Torvalds Linus Torvalds]: 
 <pre>Also, please write good git commit messages. A good commit message
 looks like this:
 
@@ -27,6 +27,8 @@ just one line. That header line is what is shown by tools like gitk and
 shortlog, and should summarize the change in one readable line of text,
 independently of the longer explanation.
 </pre> 
+
+There are technical details [http://tbaggery.com/2008/04/19/a-note-about-git-commit-messages.html here], and [[EGit]] recomendations [http://wiki.eclipse.org/EGit/Contributor_Guide#Commit_message_guidelines here].
 
 = External References =
 
