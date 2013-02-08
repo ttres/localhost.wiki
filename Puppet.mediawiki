@@ -174,7 +174,9 @@ Acessing custom facts from de CLI: http://aussie.lunix.com.au/blog/2013/01/11/ac
 
 A Deployment Pipeline for Infrastructure: A [[DevOps]] Case Study at NBN: http://puppetlabs.com/blog/a-deployment-pipeline-for-infrastructure/
 
-Provision a New [[Linux]] Dev Environment in Nothing Flat with [[Puppet]] (and [[Vagrant]]): http://www.linux.com/news/software/applications/694157-setup-your-dev-environment-in-nothing-flat-with-puppet
+Provision a New [[Linux]] Dev Environment in Nothing Flat with [[Puppet]] (and [[Vagrant]]), Part One: http://www.linux.com/news/software/applications/694157-setup-your-dev-environment-in-nothing-flat-with-puppet
+
+How to Jumpstart [[Linux]] Development with [[Puppet]] and [[Vagrant]], Part Two: https://www.linux.com/learn/tutorials/696255-jumpstart-your-linux-development-environment-with-puppet-and-vagrant
 
 Testing [[Puppet]] code in the Puppet Playground (with [[Vagrant]]): https://puppetlabs.com/blog/testing-puppet-code-in-the-puppet-playground/
 
