@@ -10,6 +10,10 @@ Pro Puppet: http://www.apress.com/9781430230571
 
 The Puppet 2.7 Cookbook: http://bitfieldconsulting.com/cookbook 
 
+=== Certification ===
+Home page: https://puppetlabs.com/services/certification/
+
+How to Become [[Puppet]] Certified: https://puppetlabs.com/services/certification/steps-to-certification/
 === Tools ===
 
 [[Geppetto]]: um plug-in para o Eclipse que facilita a escrita de módulos/classes/manifestos [[Puppet]].
