@@ -1,4 +1,4 @@
-== Definição  ==
+== Definition ==
 
 '''DevOps''' é um movimento iniciado na Europa por administradores de sistemas que acreditam que "é hora de parar de jogar dinheiro fora, é hora de começar a disponibilizar software de qualidade e de construir softwares que possam crescer decentemente". 
 
@@ -70,4 +70,5 @@ Don’t Do it Wrong: Put that [[Puppet]] in a Box and Use Nexus for [[DevOps]]: 
 Agile [[DevOps]]: Test-driven infrastructure: http://www.ibm.com/developerworks/java/library/a-devops5/index.html
 
 A Deployment Pipeline for Infrastructure: A [[DevOps]] Case Study at NBN: http://puppetlabs.com/blog/a-deployment-pipeline-for-infrastructure/
-----
+
+Introducing a [[DevOps]] culture in a traditional enterprise: http://niek.bartholomeus.be/2013/01/28/introducing-a-devops-culture-in-a-traditional-enterprise/
