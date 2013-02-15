@@ -1,0 +1,2 @@
+= External References =
+Official [[Vagrant]] boxes: http://cloud-images.ubuntu.com/vagrant/
