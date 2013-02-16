@@ -48,3 +48,5 @@ Import [[Continuous Delivery]] – Part 1: Agile Processes taken to the Next Lev
 A Deployment Pipeline for Infrastructure: A [[DevOps]] Case Study at NBN: http://puppetlabs.com/blog/a-deployment-pipeline-for-infrastructure/
 
 XPDays Kiev: [[Continuous Delivery]] Pipeline With [[Jenkins]], [[Artifactory]] And LiveRebel: http://arhipov.blogspot.com.br/2012/11/xpdays-kiev-continuous-delivery.html
+
+8 Best Practices to keep the Release Train moving: http://manojanara.com/2012/12/26/8-best-practices-to-keep-the-release-train-moving/
