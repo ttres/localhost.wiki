@@ -78,8 +78,8 @@ Main account password: vagrant
 -- atualizar o arquivo '/home/vagrant/README' com o changelog das alterações
 
 * criando o box
-- $ vagrant package --base &lt;nome-da-VM-no-VirtualBox&gt;
-- $ mv package.box &lt;nome-do-box&gt;-&lt;versao&gt;.box
+- $ vagrant package --base <nome-da-VM-no-VirtualBox>
+- $ mv package.box <nome-do-box>-<versao>.box
 
 * distribuindo o box
 - disponibilizar o arquivo em 'intradev9.bb.com.br:/usr/aplic/teste/vagrant/'
@@ -94,9 +94,9 @@ Fontes:
 
 Em um terminal, com o [[Vagrant]] instalado (baixe o pacote de instalação do site oficial), siga os passos abaixo: 
 
-*Registre o box desejado localmente: <pre>$ vagrant box add &lt;nome-do-box&gt;-&lt;versao&gt; &lt;url-de-download-do-box&gt;.box</pre> 
-*Crie e acesso uma pasta para cada VM criada (boa prática!!!): <pre>$ mkdir &lt;um-nome-qualquer&gt;&nbsp;; cd &lt;um-nome-qualquer&gt;</pre> 
-*Crie uma nova VM com o box que foi registrado: <pre>$ vagrant init &lt;nome-do-box&gt;-&lt;versao&gt;</pre> 
+*Registre o box desejado localmente: <pre>$ vagrant box add <nome-do-box>-<versao> <url-de-download-do-box>.box</pre> 
+*Crie e acesso uma pasta para cada VM criada (boa prática!!!): <pre>$ mkdir <um-nome-qualquer> ; cd <um-nome-qualquer></pre> 
+*Crie uma nova VM com o box que foi registrado: <pre>$ vagrant init <nome-do-box>-<versao></pre> 
 *Inicialize a nova VM: <pre>$ vagrant up</pre> 
 *Acesse sua nova VM via SSH: <pre>$ vagrant ssh</pre> 
 *Quando terminar o uso, desligue sua VM: <pre>$ vagrant halt</pre>
@@ -105,7 +105,12 @@ Em um terminal, com o [[Vagrant]] instalado (baixe o pacote de instalação do s
 
 Página oficial: http://vagrantup.com/ 
 
-Página com imagens para uso: http://vagrantbox.es 
+== Boxes ==
+Vagrantbox.es: http://vagrantbox.es 
+
+Official [[Puppet]] Labs repository: http://puppet-vagrant-boxes.puppetlabs.com/
+
+Official [[Ubuntu]] repository: http://cloud-images.ubuntu.com/vagrant/
 
 == Plug-ins  ==
 
