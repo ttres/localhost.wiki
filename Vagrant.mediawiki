@@ -32,7 +32,7 @@ Roteiro de criação de um [[Vagrant]] ''box'' (escrito após a criação de um 
 - manter apenas pacotes básicos
 - configurar conforme abaixo:
 Hostname: vagrant-[os-name], e.g. vagrant-debian-lenny
-Domain: bb.com.br
+Domain: anything.com
 Root Password: vagrant
 Main account login: vagrant
 Main account password: vagrant
@@ -66,7 +66,7 @@ Main account password: vagrant
 
 - Configurando o SSH
 -- $ mkdir /home/vagrant/.ssh
--- $ wget http://intradev9.bb.com.br/vagrant/authorized_keys -O /home/vagrant/.ssh/authorized_keys
+-- $ wget https://github.com/mitchellh/vagrant/blob/master/keys/vagrant.pub -O /home/vagrant/.ssh/authorized_keys
 -- $ sudo vim /etc/ssh/sshd_config
 -- confirmar que esta linha está presente: 'UseDNS no'
 
@@ -80,9 +80,6 @@ Main account password: vagrant
 * criando o box
 - $ vagrant package --base <nome-da-VM-no-VirtualBox>
 - $ mv package.box <nome-do-box>-<versao>.box
-
-* distribuindo o box
-- disponibilizar o arquivo em 'intradev9.bb.com.br:/usr/aplic/teste/vagrant/'
 
 Fontes:
 [1] http://vagrantup.com/v1/docs/base_boxes.html
@@ -130,7 +127,7 @@ Getting Started with [[Vagrant]]: http://vagrantup.com/docs/getting-started/inde
 
 Using [[Vagrant]] as a Team: http://www.jedi.be/blog/2011/03/28/using-vagrant-as-a-team/ 
 
-Tutorial de [[Vagrant]]: [http://devops.me/2011/10/05/vagrant/ parte 1], [http://devops.me/2011/10/06/building-baseboxes/ parte 2] e [http://devops.me/2011/10/07/bootstrapping-vagrant-with-puppet/ parte 3] 
+[[Vagrant]] tutorial: [http://devops.me/2011/10/05/vagrant/ part 1], [http://devops.me/2011/10/06/building-baseboxes/ part 2] and [http://devops.me/2011/10/07/bootstrapping-vagrant-with-puppet/ part 3] 
 
 Advanced [[VirtualBox]] and [[Vagrant]] tips for [[VLAN]],[[PXE]] and Hostonly networking: http://www.jedi.be/blog/2011/11/04/vagrant-virtualbox-hostonly-pxe-vlans/ 
 
