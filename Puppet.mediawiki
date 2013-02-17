@@ -64,25 +64,22 @@ Example42@GitHub: https://github.com/example42/puppet-modules
 
 @puppetmasterd: Luke Kanies, fundador da [http://puppetlabs.com/ PuppetLabs], a empresa por trás do Puppet 
 
-=== Módulos  ===
+=== Modules ===
 
-[http://puppetlabs.com/blog/module-of-the-week-puppetlabsstdlib-puppet-labs-standard-library/ puppetlabs/stdlib, parte 1]: gerenciando linhas individuais em arquivos de configuração; 
+StdLib: [http://puppetlabs.com/blog/module-of-the-week-puppetlabsstdlib-puppet-labs-standard-library/ part 1], [http://puppetlabs.com/blog/module-of-the-week-puppetlabs-stdlib-puppet-labs-standard-library-part-2/ part 2], [http://puppetlabs.com/blog/module-of-the-week-puppetlabsstdlib-puppetlabs-standard-library-part-3/ part 3] and [http://puppetlabs.com/blog/module-of-the-week-puppetlabs-stdlib-puppet-labs-standard-library-part-4/ part 4]
 
-[http://puppetlabs.com/blog/module-of-the-week-puppetlabs-stdlib-puppet-labs-standard-library-part-2/ puppetlabs/stdlib, parte 2]: validação de dados passados para as classes; 
-
-[http://puppetlabs.com/blog/module-of-the-week-puppetlabsstdlib-puppetlabs-standard-library-part-3/ puppetlabs/stdlib, parte 3]: explicação e uso do <tt>facter-dot-d</tt>, para externalizar fatos em arquivos texto; 
-
-[http://puppetlabs.com/blog/module-of-the-week-puppetlabs-stdlib-puppet-labs-standard-library-part-4/ puppetlabs/stdlib, parte 4]: explicação sobre as funções <tt>loadyaml</tt> e <tt>merge</tt>, para carregar informações externas; 
-
-[http://puppetlabs.com/blog/module-of-the-week-sazsudo-manage-sudo-configuration/ saz/sudo]: gerenciando a configuração do <tt>sudo</tt>; 
+[http://puppetlabs.com/blog/module-of-the-week-sazsudo-manage-sudo-configuration/ saz/sudo]: managing  <tt>sudo</tt> configuration; 
 
 [http://puppetlabs.com/blog/module-of-the-week-benoitcattienginx-basic-nginx-configuration/ BenoitCattie/nginx]: configurando o servidor web Nginx; 
 
 [http://projects.puppetlabs.com/projects/hiera/ Hiera]: ''A simple pluggable Hierarchical Database'' 
 
-=== Artigos  ===
+=== Virtual Machines to use Puppet ===
+Official [[Puppet]] Labs repository: http://puppet-vagrant-boxes.puppetlabs.com/
+ 
+=== Articles and posts ===
 
-Introduction to Puppet: http://davidwinter.me/articles/2012/03/04/introduction-to-puppet/ 
+Introduction to [[Puppet]]: http://davidwinter.me/articles/2012/03/04/introduction-to-puppet/ 
 
 [[Continuous Delivery]] – Managing the machines: http://element34.ca/blog/continuous-delivery-managing-the-machines 
 
@@ -185,3 +182,4 @@ How to Jumpstart [[Linux]] Development with [[Puppet]] and [[Vagrant]], Part Two
 Testing [[Puppet]] code in the Puppet Playground (with [[Vagrant]]): https://puppetlabs.com/blog/testing-puppet-code-in-the-puppet-playground/
 
 Using [[Puppet]] for Account Management: http://blog.scottlowe.org/2012/11/25/using-puppet-for-account-management/
+
