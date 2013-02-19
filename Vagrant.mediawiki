@@ -5,88 +5,6 @@ Um caso de uso promissor é a montagem de imagens de máquinas virtuais para que
 
 Funciona muito bem em conjunto com o [[Puppet]], aplicando configurações deste na inicialização da máquina virtual. 
 
-= How to create a new box =
-
-Roteiro de criação de um [[Vagrant]] ''box'' (escrito após a criação de um box para o SLES 11 SP2, revisado após a criação do ''box'' para o RHEL 6.2) 
-<pre>* criar uma nova VM no VirtualBox
-- alocar um disco novo, com tamanho dinâmico, de 40GB
-- Sistema
--- configurar 1GB de RAM
--- retirar o drive de disquete na ordem de boot
--- desmarcar a opção do relógio da máquina com hora UTC
--- desabilitar dispositivos de apontamento absoluto
--- configurar 1 processador
-- Armazenamento
--- configurar o .iso de instalação para o boot
-- Áudio
--- desabilitar
-- Rede
--- configurar a rede para NAT
-- Portas seriais
--- desabilitar
-- USB
--- desabilitar 
-
-* instalar o SO
-- remover os pacotes de GUI (Gnome, KDE, X11)
-- manter apenas pacotes básicos
-- configurar conforme abaixo:
-Hostname: vagrant-[os-name], e.g. vagrant-debian-lenny
-Domain: anything.com
-Root Password: vagrant
-Main account login: vagrant
-Main account password: vagrant
--- $ useradd -m vagrant
--- $ passwd vagrant
-
-- acertar a configuração dos discos rígidos no boot (apenas se a configuração padrão do SO utiliza nomes lógicos nas referências a discos rígidos, impedindo o correto funcionamento do box gerado)
--- editar os arquivos '/etc/fstab' e '/boot/grub/menu.lst', substituindo as referências lógicas pelos nomes dos dispositivos
-
-- permitir acesso ao 'sudo' sem senha
--- $ su
--- $ groupadd admin
--- [SLES] $ usermod -A admin vagrant
--- [RHEL] $ usermod -a -G admin vagrant
--- $ visudo
---- adicionar a variável 'SSH_AUTH_SOCK' na linha do 'env_keep'
---- adicionar esta linha no final do arquivo: '%admin ALL=(ALL) NOPASSWD: ALL'
---- comentar a linha 'Defaults requiretty'
-
-- instalar o VirtualBox Guest Additions
--- [SLES] $ sudo zypper install gcc kernel-default-devel-3.0.13-0.27.1
--- [RHEL] $ sudo yum install gcc kernel-headers-$(uname -r) kernel-devel-$(uname -r)
--- $ sudo mkdir -p /media/cdrom
--- adicionar o .iso na VM, baixada de [2] de acordo com a versão do VirtualBox instalado
--- $ sudo mount /dev/cdrom /media/cdrom
--- $ sudo sh /media/cdrom/VBoxLinuxAdditions.run
-
-- instalar os pacotes essenciais
--- [SLES] $ sudo zypper install ruby rubygems puppet
--- [RHEL] $ sudo yum install ruby rubygems(???) puppet(???)
-
-- Configurando o SSH
--- $ mkdir /home/vagrant/.ssh
--- $ wget https://github.com/mitchellh/vagrant/blob/master/keys/vagrant.pub -O /home/vagrant/.ssh/authorized_keys
--- $ sudo vim /etc/ssh/sshd_config
--- confirmar que esta linha está presente: 'UseDNS no'
-
-- limpar os pacotes
--- [SLES] $ sudo zypper clean
--- [RHEL] $ sudo yum clean all
-
-- extras
--- atualizar o arquivo '/home/vagrant/README' com o changelog das alterações
-
-* criando o box
-- $ vagrant package --base <nome-da-VM-no-VirtualBox>
-- $ mv package.box <nome-do-box>-<versao>.box
-
-Fontes:
-[1] http://vagrantup.com/v1/docs/base_boxes.html
-[2] http://download.virtualbox.org/virtualbox/
-</pre> 
-&nbsp; 
-
 = How to use a existing box =
 
 Em um terminal, com o [[Vagrant]] instalado (baixe o pacote de instalação do site oficial), siga os passos abaixo: 
@@ -108,6 +26,9 @@ Vagrantbox.es: http://vagrantbox.es
 Official [[Puppet]] Labs repository: http://puppet-vagrant-boxes.puppetlabs.com/
 
 Official [[Ubuntu]] repository: http://cloud-images.ubuntu.com/vagrant/
+
+== Gists ==
+''Script'' for updating [[Puppet]] master data: https://gist.github.com/mitchellh/3792312
 
 == Plug-ins  ==
 
