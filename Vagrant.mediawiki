@@ -27,12 +27,33 @@ Official [[Puppet]] Labs repository: http://puppet-vagrant-boxes.puppetlabs.com/
 
 Official [[Ubuntu]] repository: http://cloud-images.ubuntu.com/vagrant/
 
+== Plug-ins ==
+Install or update [[VirtualBox]] guest addons automatically: https://github.com/dotless-de/vagrant-vbguest
+
+Share <tt>/var/cache/apt</tt> from host to guests: https://github.com/avit/vagrant-apt_cache
+
+Edit/update <tt>puppet.conf</tt> from [http://docs.vagrantup.com/v1/docs/vagrantfile.html Vagrantfile]: https://github.com/gposton/vagrant-puppetconf
+
+Uses [[putty]] for [[ssh]]: https://github.com/nickryand/vagrant-multi-putty
+
+Allow MS Windows as guest (???): https://github.com/BIAINC/vagrant-windows
+
+[https://github.com/mconigliaro/vagrant-test vagrant-test]: para a execução de testes de integração nas VMs. 
+
 == Gists ==
 ''Script'' for updating [[Puppet]] master data: https://gist.github.com/mitchellh/3792312
 
-== Plug-ins  ==
+== Tricks ==
+To change the [[VirtualBox]] instance name:
+<pre>c.vm.define :web do |vm|
+  vm.customize["modify", :id, "--name", "web"]
+end
+</pre>
 
-[https://github.com/mconigliaro/vagrant-test vagrant-test]: para a execução de testes de integração nas VMs. 
+== Integrations ==
+[[Eclipse]] plug-in: http://marketplace.eclipse.org/node/519961#.USQ8TelEw7x
+
+[[Java]] API: https://github.com/guigarage/vagrant-binding
 
 == Twitter  ==
 
