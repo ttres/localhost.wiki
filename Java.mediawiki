@@ -1,6 +1,9 @@
 = Definition =
 
 = External References =
+== JEE ==
+=== 7 ===
+Java EE 7 [[Maven]] coordinates: https://wikis.oracle.com/display/GlassFish/Java+EE+7+Maven+Coordinates
 == Serialization ==
 Look-ahead [[Java]] deserialization: http://www.ibm.com/developerworks/java/library/se-lookahead/index.html?ca=drs-
 
