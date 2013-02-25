@@ -1,12 +1,12 @@
-= Definição  =
+= Definition =
 
 O [http://maven.apache.org Maven] é uma ferramenta de construção de aplicativos [[Java]]. Ele utiliza o conceito de um arquivo [[POM]] (project object model) que serve como uma receita para a compilação e empacotamento do aplicativo.
 
-= Objetivo  =
+= Objective =
 
 Facilitar a construção de aplicativos [[Java]], isto é, a geração dos pacotes (jar, war, ear) resultantes da compilação do código fonte.
 
-= Arquitetura  =
+= Architecture =
 
 A arquitetura do Maven permite a utilização de [http://pt.wikipedia.org/wiki/Plugin plug-ins] para a execução de tarefas específicas, como:
 
@@ -285,15 +285,15 @@ Página com a lista de plug-ins do repositório [http://mojo.codehaus.org/ Codeh
 
 Introdução ao ciclo de construção do Maven: http://maven.apache.org/guides/introduction/introduction-to-the-lifecycle.html
 
-== Cursos ==
+== Courses ==
 Curso de [[Maven]] disponibilizado pela Eteg: [[Media:Curso_Maven.pdf|Apostila]] 
 
-== Livros ==
+== Books ==
 [[Maven]]: O guia definitivo - http://www.sonatype.com/books/maven-book/reference/ 
 
 Desenvolvendo com [[Eclipse]] e [[Maven]]: http://www.sonatype.com/books/m2eclipse-book/reference/ 
 
-== Artigos ==
+== Articles ==
 Cinco dicas para implantar o [[Maven]] com sucesso: http://peterbacklund.blogspot.com/2009/03/five-tips-for-successfully-deploying.html 
 
 12 dicas para odiar menos [[Maven]]: http://jawspeak.com/2010/05/14/12-tips-for-less-hate-of-maven/ 
@@ -303,3 +303,5 @@ A Simple Reminder for [[Maven]]/[[Gradle]]/[[Ivy]] Users: Proxy Central: http://
 How to Migrate from [[Ant]] to [[Maven]]: Project Structure: http://www.sonatype.com/people/2010/08/how-to-migrate-from-ant-to-maven-project-structure/
 
 Best Strategy for Migrating from Apache [[Ant]] to Apache [[Maven]]: http://www.sonatype.com/people/2012/08/best-strategy-for-migrating-from-apache-ant-to-apache-maven/
+
+[[Maven]] – the simplest possible introduction? http://ht.ly/hZF36
