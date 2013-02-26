@@ -48,6 +48,7 @@ Think Like (a) [[Git]] - A guide for the perplexed: http://think-like-a-git.net/
 
 [[Git]] Immersion: http://gitimmersion.com/index.html 
 
+Ry's: http://rypress.com/tutorials/git/index.html
 == Books ==
 
 Pro [[Git]]: http://progit.org/ 
