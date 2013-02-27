@@ -1,6 +1,20 @@
-[http://docs.puppetlabs.com/learning/ Aprendendo Puppet] (em inglês)
-
 == External References ==
+
+=== Reference web pages ===
+
+Home page: http://puppetlabs.com/ 
+
+Release notes: http://projects.puppetlabs.com/projects/1/wiki/Release_Notes
+
+Brazilian community: http://puppet-br.org/
+
+Module of the week: http://puppetlabs.com/category/blog/module-of-the-week-blog/ 
+
+Planet Puppet: http://www.planetpuppet.org/ 
+
+Learning Puppet: http://docs.puppetlabs.com/learning/
+
+List of resources and tutorials: http://blog.andreas-haerter.com/2012/02/05/how-to-start-puppet-system-config-links-resources-tutorials
 
 === Books ===
 
@@ -30,18 +44,7 @@ Core Types: [http://docs.puppetlabs.com/puppet_core_types_cheatsheet.pdf PDF] ou
 
 Module: [http://docs.puppetlabs.com/module_cheat_sheet.pdf PDF] ou [http://docs.puppetlabs.com/module_cheat_sheet.html HTML] 
 
-=== Reference web pages ===
-
-Home page: http://puppetlabs.com/ 
-
-Brazilian community: http://puppet-br.org/
-
-Module of the week: http://puppetlabs.com/category/blog/module-of-the-week-blog/ 
-
-Planet Puppet: http://www.planetpuppet.org/ 
-
-Lista de ''links'': http://blog.andreas-haerter.com/2012/02/05/how-to-start-puppet-system-config-links-resources-tutorials
-
+=== Operating Systems ===
 ==== AIX ====
 [[Puppet]] client on [[AIX]]: http://www.kermit.fr/documentation/puppet/aix_install.html
 
@@ -54,7 +57,7 @@ Running [[Puppet]] on [[AIX]] ('''old'''): https://projects.puppetlabs.com/proje
 ==== Solaris ====
 Running [[Puppet]] on [[Solaris]]: http://projects.puppetlabs.com/projects/puppet/wiki/Puppet_Solaris
 
-=== Repositórios de módulos  ===
+=== Modules repositories ===
 
 Puppet Forge: http://forge.puppetlabs.com/ 
 
@@ -74,13 +77,10 @@ StdLib: [http://puppetlabs.com/blog/module-of-the-week-puppetlabsstdlib-puppet-l
 
 [http://puppetlabs.com/blog/module-of-the-week-benoitcattienginx-basic-nginx-configuration/ BenoitCattie/nginx]: configurando o servidor web Nginx; 
 
-[http://projects.puppetlabs.com/projects/hiera/ Hiera]: ''A simple pluggable Hierarchical Database'' 
-
+[http://projects.puppetlabs.com/projects/hiera/ Hiera]: ''A simple pluggable Hierarchical Database''
 === Virtual Machines to use Puppet ===
 Official [[Puppet]] Labs repository: http://puppet-vagrant-boxes.puppetlabs.com/
- 
 === Articles and posts ===
-
 Introduction to [[Puppet]]: http://davidwinter.me/articles/2012/03/04/introduction-to-puppet/ 
 
 [[Continuous Delivery]] – Managing the machines: http://element34.ca/blog/continuous-delivery-managing-the-machines 
