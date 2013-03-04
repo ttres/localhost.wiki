@@ -1,3 +1,12 @@
 = External References =
 == Performance ==
 [[Linux]] Performance Analysis and Tools: http://joyent.com/blog/linux-performance-analysis-and-tools-brendan-gregg-s-talk-at-scale-11x
+
+== Multimedia ==
+=== Videos ===
+Handbrake: https://trac.handbrake.fr/wiki
+
+== Security ==
+Steganography Made Easy in [[Linux]]: http://how-to.linuxcareer.com/steganography-made-easy-in-linux
+=== Tools ===
+Truecrypt: http://www.truecrypt.org/
