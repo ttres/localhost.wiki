@@ -1,0 +1,3 @@
+= External References =
+== Performance ==
+[[Linux]] Performance Analysis and Tools: http://joyent.com/blog/linux-performance-analysis-and-tools-brendan-gregg-s-talk-at-scale-11x
