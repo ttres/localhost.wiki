@@ -72,3 +72,5 @@ Agile [[DevOps]]: Test-driven infrastructure: http://www.ibm.com/developerworks/
 A Deployment Pipeline for Infrastructure: A [[DevOps]] Case Study at NBN: http://puppetlabs.com/blog/a-deployment-pipeline-for-infrastructure/
 
 Introducing a [[DevOps]] culture in a traditional enterprise: http://niek.bartholomeus.be/2013/01/28/introducing-a-devops-culture-in-a-traditional-enterprise/
+
+Twelve [[DevOps]] anti-patterns: http://blog.devopsguys.com/2013/02/20/twelve-devops-anti-patterns/
