@@ -1,9 +1,8 @@
-= Definição  =
-Instalação contínua (''Continuous Deployment'') é o processo de instalar o pacote binário na produção após cada mudança no código registrada no Sistema de Controle de Versão ([[SCV]]). É uma extensão do processo de [[Entrega continua|Entrega Contínua]].<br> 
+= Definition =
+Instalação contínua (''Continuous Deployment'') é o processo de instalar o pacote binário na produção após cada mudança no código registrada no Sistema de Controle de Versão ([[SCV]]). É uma extensão do processo de [[Continuous Delivery]]. 
 
-= Referência externas  =
-
-== Artigos e Posts<br>  ==
+= External References =
+== Articles and Posts ==
 [[Continuous Delivery]] vs [[Continuous Deployment]]: http://continuousdelivery.com/2010/08/continuous-delivery-vs-continuous-deployment/ 
 
 [[Continuous Delivery]] is not [[Continuous Deployment]]: http://paulstack.co.uk/blog/post/Continuous-delivery-is-not-continuous-deployment.aspx 
@@ -13,3 +12,5 @@ Delivering software continuously and why you should: http://jamiei.com/blog/2011
 Why are you still deploying overnight? http://briancrescimanno.com/2011/09/29/why-are-you-still-deploying-overnight/ 
 
 [[Continuous Deployment]] and security: http://software-security.sans.org/blog/2012/06/04/ask-the-expert-nick-galbreath
+
+Don't get stuck: http://rc3.org/2013/03/03/dont-get-stuck/
