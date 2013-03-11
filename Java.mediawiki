@@ -12,3 +12,6 @@ Should you trust the default settings in [[JVM]]? http://plumbr.eu/blog/should-y
 
 == Charsets ==
 The Policeman’s Horror: Default Locales, Default Charsets, and Default Timezones: http://blog.thetaphi.de/2012/07/default-locales-default-charsets-and.html ([https://code.google.com/p/forbidden-apis/ tool])
+
+== APIs ==
+Metric: Metrics is a Java library which gives you unparalleled insight into what your code does in production. http://metrics.codahale.com/
