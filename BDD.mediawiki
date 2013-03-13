@@ -1,14 +1,16 @@
-= Definição  =
+= Definition =
 
-BDD significa '''Behavior Driven Development''', ou desenvolvimento baseado em comportamento. 
+BDD means '''Behavior Driven Development'''.
 
-= Referências Externas  =
+= External References =
 
 Wikipedia: [http://pt.wikipedia.org/wiki/Behavior_Driven_Development Português] e [http://en.wikipedia.org/wiki/Behavior_Driven_Development Inglês] 
 
-== Ferramentas  ==
+== Tools ==
 
-BDD para ObjectiveC/iOS: https://github.com/allending/Kiwi 
+BDD for ObjectiveC/iOS: https://github.com/allending/Kiwi 
 
-== Artigos ==
+== Articles ==
 The Truth about [[BDD]]: http://blog.objectmentor.com/articles/2008/11/27/the-truth-about-bdd
+
+[[BDD]] and Automated Acceptance Testing for Java Web Apps: demonstrates how to start implementing some automated acceptance criteria http://www.devx.com/Java/bdd-and-automated-acceptance-testing-for-java-web-apps-creating-a-suite.html
