@@ -1,25 +1,24 @@
-= Definição  =
-
+= Definition =
 É um [[Software]] de virtualização que permite criar ambientes para instalação de sistemas distintos. 
 
 O [[VirtualBox]] é requisito para o uso do [[VeeWee]] e do [[Vagrant]]. 
 
-= Referências externas  =
+= External References =
+Home page: http://www.virtualbox.org/ 
 
-Página oficial: http://www.virtualbox.org/ 
+Wikipedia: [http://pt.wikipedia.org/wiki/VirtualBox Português] and [http://en.wikipedia.org/wiki/VirtualBox English]
 
-Wikipedia: [http://pt.wikipedia.org/wiki/VirtualBox Português] e [http://en.wikipedia.org/wiki/VirtualBox Inglês] 
+User manual: http://www.virtualbox.org/manual/UserManual.html 
 
-Manual do usuário: http://www.virtualbox.org/manual/UserManual.html 
+Installing and configuring [[Ubuntu]]: https://help.ubuntu.com/community/VirtualBox 
 
-Instalando e configurando no [[Ubuntu]]: https://help.ubuntu.com/community/VirtualBox 
-
-== Guest Additions  ==
-
+== Guest Additions ==
 ''Download'': http://download.virtualbox.org/virtualbox/ 
 
-== Artigos  ==
+== Articles ==
 
 Developing [[Android]] Apps with [[NetBeans]], [[Maven]], and [[VirtualBox]]: http://netbeans.dzone.com/nb-developing-android-apps 
 
 [[VirtualBox]] Guest Additions and [[Vagrant]]: http://till.klampaeckel.de/blog/archives/155-VirtualBox-Guest-Additions-and-vagrant.html
+
+[[Virtualbox]] images for Windows: http://www.modern.ie/en-us/virtualization-tools
