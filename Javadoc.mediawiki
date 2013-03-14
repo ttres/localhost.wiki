@@ -1,0 +1,5 @@
+= Definition =
+= External References =
+'''How to Write Doc Comments for the [[Javadoc]] Tool''': his document describes the style guide, tag and image conventions we use in documentation comments for Java programs written at Java Software, Oracle. http://www.oracle.com/technetwork/java/javase/documentation/index-137868.html
+
+''' [[Javadoc]] coding standards''': Javadoc is a key part of coding in Java, yet there is relatively little discussion of what makes good Javadoc style - a coding standard. http://blog.joda.org/2012/11/javadoc-coding-standards.htmlhttps://github.com/ttres/localhost/wiki/_preview
