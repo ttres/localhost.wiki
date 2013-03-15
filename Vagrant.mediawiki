@@ -98,3 +98,5 @@ Usando o [[Vagrant]] como ambiente de desenvolvimento no Windows (pt_BR): http:/
 Provision a new [[Linux]] dev environment in nothing flat with [[Puppet]] (and [[Vagrant]]): http://www.linux.com/news/software/applications/694157-setup-your-dev-environment-in-nothing-flat-with-puppet
 
 Testing [[Puppet]] code in the Puppet Playground (with [[Vagrant]]): https://puppetlabs.com/blog/testing-puppet-code-in-the-puppet-playground/
+
+[[Puppet]] – [[Vagrant]] : Smarter / Better / Stronger: tips for [[Puppet]] and [[Vagrant]]. http://mestachs.wordpress.com/2013/03/05/puppet-vagrant-smarter-better-stronger/
