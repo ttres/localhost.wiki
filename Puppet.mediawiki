@@ -185,3 +185,5 @@ How to Jumpstart [[Linux]] Development with [[Puppet]] and [[Vagrant]], Part Two
 Testing [[Puppet]] code in the Puppet Playground (with [[Vagrant]]): https://puppetlabs.com/blog/testing-puppet-code-in-the-puppet-playground/
 
 Using [[Puppet]] for Account Management: http://blog.scottlowe.org/2012/11/25/using-puppet-for-account-management/
+
+[[Puppet]] – [[Vagrant]] : Smarter / Better / Stronger: tips for [[Puppet]] and [[Vagrant]]. http://mestachs.wordpress.com/2013/03/05/puppet-vagrant-smarter-better-stronger/
