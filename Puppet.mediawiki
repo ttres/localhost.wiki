@@ -187,3 +187,5 @@ Testing [[Puppet]] code in the Puppet Playground (with [[Vagrant]]): https://pup
 Using [[Puppet]] for Account Management: http://blog.scottlowe.org/2012/11/25/using-puppet-for-account-management/
 
 [[Puppet]] – [[Vagrant]] : Smarter / Better / Stronger: tips for [[Puppet]] and [[Vagrant]]. http://mestachs.wordpress.com/2013/03/05/puppet-vagrant-smarter-better-stronger/
+
+Secure [[Puppet]] Code Collaboration: Did you know that you can use workflow and testing to ensure you get the configurations you asked for in a secure manner? https://puppetlabs.com/blog/secure-puppet-code-collaboration/
