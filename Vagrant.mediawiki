@@ -100,3 +100,5 @@ Provision a new [[Linux]] dev environment in nothing flat with [[Puppet]] (and [
 Testing [[Puppet]] code in the Puppet Playground (with [[Vagrant]]): https://puppetlabs.com/blog/testing-puppet-code-in-the-puppet-playground/
 
 [[Puppet]] – [[Vagrant]] : Smarter / Better / Stronger: tips for [[Puppet]] and [[Vagrant]]. http://mestachs.wordpress.com/2013/03/05/puppet-vagrant-smarter-better-stronger/
+
+Stronger [[DevOps]] Culture with [[Puppet]] and [[Vagrant]]: simple tips about using Vagrant to test Puppet modules. https://puppetlabs.com/blog/stronger-devops-culture-with-puppet-and-vagrant/
