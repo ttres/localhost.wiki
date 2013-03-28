@@ -76,3 +76,5 @@ Introducing a [[DevOps]] culture in a traditional enterprise: http://niek.bartho
 Twelve [[DevOps]] anti-patterns: http://blog.devopsguys.com/2013/02/20/twelve-devops-anti-patterns/
 
 [[DevOps]] for dinosaurs: how to apply DevOps on traditional enterprises. https://speakerdeck.com/niekbartho/devops-for-dinosaurs
+
+Stronger [[DevOps]] Culture with [[Puppet]] and [[Vagrant]]: simple tips about using Vagrant to test Puppet modules. https://puppetlabs.com/blog/stronger-devops-culture-with-puppet-and-vagrant/
