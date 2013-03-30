@@ -51,5 +51,7 @@ Here I'll keep content and references to subjects of my interests, like:
 ----
 * Microsoft [[Windows]]
 ----
+* [[eXtreme Programming]] (XP)
+----
 * [[Freelance]]
 * [http://overapi.com/ Collection of cheat sheets]
