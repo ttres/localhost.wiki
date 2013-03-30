@@ -1,5 +1,4 @@
 == Definition ==
-
 '''DevOps''' é um movimento iniciado na Europa por administradores de sistemas que acreditam que "é hora de parar de jogar dinheiro fora, é hora de começar a disponibilizar software de qualidade e de construir softwares que possam crescer decentemente". 
 
 '''DevOps''' não é um cargo, não é uma função, mas sim uma prática, uma atitude. '''DevOps''' prega que as equipes de desenvolvimento, testes e operações devem trabalhar em conjunto, unidas, com o mesmo objetivo (agregar valor aos clientes e entregar ''software'' que funciona bem). 
@@ -12,7 +11,6 @@
 *[[Continuous Delivery]]
 
 == External References ==
-
 Index: http://jedi.be/bookmarks/ 
 
 A [[DevOps]] Manifesto: http://theagileadmin.com/2010/10/15/a-devops-manifesto/ 
@@ -78,3 +76,6 @@ Twelve [[DevOps]] anti-patterns: http://blog.devopsguys.com/2013/02/20/twelve-de
 [[DevOps]] for dinosaurs: how to apply DevOps on traditional enterprises. https://speakerdeck.com/niekbartho/devops-for-dinosaurs
 
 Stronger [[DevOps]] Culture with [[Puppet]] and [[Vagrant]]: simple tips about using Vagrant to test Puppet modules. https://puppetlabs.com/blog/stronger-devops-culture-with-puppet-and-vagrant/
+
+== Report ==
+2013 State of [[DevOps]] Report: [https://puppetlabs.com/wp-content/uploads/2013/03/2013-state-of-devops-report.pdf pdf], [http://www.javaworld.com/javaworld/jw-03-2013/130326-5-ways-devops-can-help.html analysis]
