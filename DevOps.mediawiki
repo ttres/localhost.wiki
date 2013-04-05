@@ -77,5 +77,17 @@ Twelve [[DevOps]] anti-patterns: http://blog.devopsguys.com/2013/02/20/twelve-de
 
 Stronger [[DevOps]] Culture with [[Puppet]] and [[Vagrant]]: simple tips about using Vagrant to test Puppet modules. https://puppetlabs.com/blog/stronger-devops-culture-with-puppet-and-vagrant/
 
+Top 10 Practices for Effective [[DevOps]] (http://www.drdobbs.com/article/print?articleId=240149363&siteSectionName=architecture-and-design):
+* Active Stakeholder Participation
+* Automated Testing ([[BDD]] and [[Tdd]])
+* Integrated Configuration Management
+* Integrated Change Management
+* [[Continuous Integration]]
+* Integrated Deployment Planning
+* [[Continuous Deployment]]
+* Production Support
+* Application Monitoring
+* Automated Dashboards
+
 == Report ==
 2013 State of [[DevOps]] Report: [https://puppetlabs.com/wp-content/uploads/2013/03/2013-state-of-devops-report.pdf pdf], [http://www.javaworld.com/javaworld/jw-03-2013/130326-5-ways-devops-can-help.html analysis]
