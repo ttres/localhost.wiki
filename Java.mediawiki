@@ -1,6 +1,8 @@
 = Definition =
 
 = External References =
+== Learning ==
+CodeSpells: video game to teach [[Java]] to kids. https://sites.google.com/a/eng.ucsd.edu/codespells/
 == JEE ==
 === 7 ===
 Java EE 7 [[Maven]] coordinates: https://wikis.oracle.com/display/GlassFish/Java+EE+7+Maven+Coordinates
