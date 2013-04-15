@@ -1,13 +1,10 @@
 = Definition =
-
 O [http://maven.apache.org Maven] é uma ferramenta de construção de aplicativos [[Java]]. Ele utiliza o conceito de um arquivo [[POM]] (project object model) que serve como uma receita para a compilação e empacotamento do aplicativo.
 
 = Objective =
-
 Facilitar a construção de aplicativos [[Java]], isto é, a geração dos pacotes (jar, war, ear) resultantes da compilação do código fonte.
 
 = Architecture =
-
 A arquitetura do Maven permite a utilização de [http://pt.wikipedia.org/wiki/Plugin plug-ins] para a execução de tarefas específicas, como:
 
 *compilação do código Java
@@ -23,45 +20,21 @@ A arquitetura do Maven permite a utilização de [http://pt.wikipedia.org/wiki/P
 **de métrica de código (conforme [[JDepend|jDepend]])
 *geração da documentação do código fonte ([http://java.sun.com/j2se/javadoc javadoc])
 
-
-
 Veja a diferença entre [[Checkstyle]], [[PMD]] e [[FindBugs]] [http://sonar.codehaus.org/what-makes-checkstyle-pmd-findbugs-and-macker-complementary/ neste artigo]. Resumindo:
 
 *Checkstyle: reforça as convenções de código;
 *PMD: expõe as más práticas (smells) no código;
 *FindBugs: indica bugs potenciais no código;
 
-= Integração com IDE  =
-
+= Integração com IDE =
 O Maven pode ser facilmente integrado com as IDEs do [[Eclipse]] e do [[Netbeans]]. Para o primeiro, pode ser utilizado o plug-in [http://m2eclipse.sonatype.org m2].
 
 Para instalação do m2 no eclipse inclua um update site com a seguinte URL: http://m2eclipse.sonatype.org/sites/m2e
 
-Obs: É necessário que o proxy do banco (cache.bb.com.br) esteja configurado no [[Eclipse]].
-
-== Configurando os índices de artefatos  ==
-
-Para que o m2 possa localizar artefatos internos nas pesquisas de dependências é necessário cadastrar os repositórios locais do [[Artifactory]]. Para cadastrar, siga os passos:
-
-#No Eclipse, abra o menu 'Window', 'Show view' e escolha 'Other' (Outra).
-#Localize a pasta 'Maven' e selecione 'Maven Indexes'. Deve abrir uma nova view na perspectiva, contendo três índices:
-#*workspace (que contém os artefatos gerados pelos projetos '''Maven''' dentro do [[Eclipse]])
-#*local (que contém os artefatos já baixados e disponíveis no repositório local)
-#*central (que pesquisa no repositório central do '''Maven''' na Internet)
-#Edite o repositório 'central' (clique com o botão secundário do mouse, e selecione 'Edit Index') substituído a 'Repository URL' para ' https://aic.intranet.bb.com.br/artifactory/repo1 '. Confirme.
-#Agora clique com o botão secundário do mouse na área em branco e selecione 'Add Index' e adicione ' https://aic.intranet.bb.com.br/artifactory/libs-releases-local ' no campo 'Repository URL', Clique no botão 'Retrieve', para que o nome (id) do repositório seja localizado, e confirme.
-#Repita o passo 4 acima para cada repositório disponível no [https://aic.intranet.bb.com.br/artifactory/webapp/browserepo.html aqui].
-
-Agora o m2 será capaz de localizar artefatos internos e já disponíveis no cache interno ([[Artifactory]]).
-
-Os repositórios do [[Artifactory]] estão configurados para serem indexados a cada hora, sempre na hora cheia (minuto zero). Leve isto em consideração quando fizer o deploy de um artefato e ele ainda não aparecer na pesquisa.
-
-= Download  =
-
+= Download =
 A versão atualmente em uso é a 2.1.0, que pode ser baixada [http://maven.apache.org/download.html aqui].
 
-= Instalação  =
-
+= Instalação =
 A instalação pode ser feita seguindo os passos abaixo, extraídos e resumidos [http://maven.apache.org/download.html#Installation daqui]:
 
 #Descompacte o arquivo baixado, por exemplo em C:\ (evite espaços em branco no caminho do executável, como utilizar as pastas "Arquivos de Programas" ou "Program Files")
@@ -71,60 +44,10 @@ A instalação pode ser feita seguindo os passos abaixo, extraídos e resumidos 
 #Atualize a variável ''PATH'' adicionando a recém criada ''M2''
 #Abra um novo prompt de comando e teste a instalação digitando ''mvn --version''
 
+= Uso =
+Abaixo estão alguns comandos muito úteis para se trabalhar com o Maven. Todos devem ser executados na linha de comando, a partir da pasta raiz do projeto (pasta onde se encontra o arquivo pom.xml).
 
-
-= Configuração  =
-
-== Proxy  ==
-
-A utilização do Maven presume acesso à Internet para o download de artefatos (pacotes jar) e plug-ins. Para isto é necessária a configuração do proxy utilizado no BB. Isto pode ser feito editando-se o arquivo ''${user.home}/.m2/settings.xml'', e adicionando-se a seguinte configuração entre as tags ''settings'':
-<pre> &lt;settings&gt;
-    ...
-    &lt;proxies&gt;
-       &lt;proxy&gt;
-          &lt;active&gt;true&lt;/active&gt;
-          &lt;protocol&gt;http&lt;/protocol&gt;
-          &lt;host&gt;cache.bb.com.br&lt;/host&gt;
-          &lt;port&gt;80&lt;/port&gt;
-          &lt;username&gt;sua chave aqui&lt;/username&gt;
-          &lt;password&gt;sua senha SisBB aqui&lt;/password&gt;
-          &lt;nonProxyHosts&gt;localhost|127.0.0.1|*.bb.com.br|*.bancodobrasil.com.br|*.bancobrasil.com.br&lt;/nonProxyHosts&gt;
-       &lt;/proxy&gt;
-       ...
-    &lt;/proxies&gt;
- &lt;/settings&gt;
-</pre>
-<font color="red">'''Importante''': será necessário atualizar sua senha neste arquivo cada vez que a mesma for atualizada na SisBB. Caso contrário, o uso do Maven com a senha errada (três tentativas) fará com que a mesma seja bloqueada, exigindo uma nova atualização.</font>
-
-== Repositório de artefatos  ==
-
-Para reduzir a quantidade de acessos à Internet foi instalado e configurado um servidor local ([[Artifactory|artifactory]]) para armazenar os artefatos já baixados pelos usuários. Sua configuração também é feita no arquivo ''${user.home}/.m2/settings.xml'', utilizando o seguinte código:
-<pre> &lt;settings&gt;
-    ...
-    &lt;mirrors&gt;
-       &lt;mirror&gt;
-          &lt;id&gt;artifactory&lt;/id&gt;
-          &lt;mirrorOf&gt;*&lt;/mirrorOf&gt;
-          &lt;url&gt;https://aic.intranet.bb.com.br/artifactory/repo&lt;/url&gt;
-          &lt;name&gt;Artifactory&lt;/name&gt;
-       &lt;/mirror&gt;
-       ...
-    &lt;/mirrors&gt;
-    ...
- &lt;/settings&gt;
-</pre>
-Isto faz com que o servidor sirva de proxy (sim, outro ....), evitando de refazer o download de um artefato que já está disponível localmente.
-
-Desta forma, se uma versão atualizada do artefato requisitado estiver disponível, então não será necessário acessar a Internet para fazer o download, e o próprio servidor retornará o artefato requisitado.
-
-Para mais informações, recomenda-se a leitura da página de [http://maven.apache.org/guides/mini/guide-configuring-maven.html configuração].
-
-= Uso  =
-
-Abaixo estão alguns comandos muito úteis para se trabalhar com o Maven. Todos devem ser executados na linha de comando, a partir da pasta raíz do projeto (pasta onde se encontra o arquivo pom.xml).
-
-== Código fonte  ==
-
+== Código fonte ==
 Os comandos relacionados com o código fonte terão sua saída gerada na pasta '''target''' do projeto. Esta pasta '''NUNCA''' deve ser guardada no Sistema de Controle de Versões (CVS, SVN, Harvest)!!!
 
 === Compilar o código fonte  ===
@@ -173,80 +96,46 @@ Para verificar se o POM parent está desatualizado, utilizar o seguinte comando:
 Mais informações no [http://mojo.codehaus.org/versions-maven-plugin/index.html site do plug-in]
 
 = Repositórios de artefatos  =
-
-Os repositórios abaixo estão configurados e disponíveis para prover artefatos para a DITEC.
-
-== UOL  ==
-
+== UOL ==
 '''Site''': http://mirrors.uol.com.br/pub/maven2
 
 '''Pacotes disponíveis''': todos
 
-'''Pacotes indisponíveis''': br.com.bb.*
-
-== Netbeans  ==
-
+== Netbeans ==
 '''Site''': http://deadlock.netbeans.org/maven2/
 
 '''Pacotes disponíveis''': org.netbeans.*
 
-'''Pacotes indisponíveis''': br.com.bb.*
-
-== Architecture Rules  ==
-
-'''Site''': http://architecturerules.googlecode.com/svn/maven2
-
-'''Pacotes disponíveis''': com.seventytwomiles.*, info.manandbytes.*
-
-'''Pacotes indisponíveis''': br.com.bb.*
-
-== JBoss  ==
-
+== JBoss ==
 '''Site''': http://repository.jboss.com/maven2
 
 '''Pacotes disponíveis''': jboss.*, org.jboss.*, org.richfaces.*, javax.faces.*, org.drools.*, org.eclipse.*, org.mvel.*, org.jbpm.*, org.metawidget.*
 
-'''Pacotes indisponíveis''': br.com.bb.*
-
-== Codehaus  ==
-
+== Codehaus ==
 '''Site''': http://repository.codehaus.org
 
 '''Pacotes disponíveis''': org.codehaus.*, org.mvel.*
 
-'''Pacotes indisponíveis''': br.com.bb.*
-
-== Central  ==
-
-'''Site''': http://repo1.maven.org/maven2
+== Central ==
+'''Site''': http://repo1.maven.org/maven2 ou http://repo2.maven.org/maven2
 
 '''Pacotes disponíveis''': todos
 
-'''Pacotes indisponíveis''': br.com.bb.*
-
-== Java.net  ==
-
+== Java.net ==
 '''Site''': http://download.java.net/maven/2
 
 '''Pacotes disponíveis''': net.java.*
 
-'''Pacotes indisponíveis''': br.com.bb.*
-
-== Apache  ==
-
+== Apache ==
 '''Site''': http://ftp.cica.es/mirrors/maven2
 
 '''Pacotes disponíveis''': org.codehaus.plexus.*, xml-apis.xml-apis.*
 
-'''Pacotes indisponíveis''': br.com.bb.*
-
-== Iona  ==
+== Iona ==
 
 '''Site''': http://repo.open.iona.com/maven2
 
 '''Pacotes disponíveis''': com.iona.*
-
-'''Pacotes indisponíveis''': br.com.bb.*
 
 == MvnSearch  ==
 
@@ -254,15 +143,11 @@ Os repositórios abaixo estão configurados e disponíveis para prover artefatos
 
 '''Pacotes disponíveis''': tudo
 
-'''Pacotes indisponíveis''': br.com.bb.*
-
 == iBiblio  ==
 
 '''Site''': http://ibiblio.org/pub/packages/maven2
 
 '''Pacotes disponíveis''': tudo
-
-'''Pacotes indisponíveis''': br.com.bb.*
 
 = Sites para pesquisa de artefatos  =
 
@@ -305,3 +190,5 @@ How to Migrate from [[Ant]] to [[Maven]]: Project Structure: http://www.sonatype
 Best Strategy for Migrating from Apache [[Ant]] to Apache [[Maven]]: http://www.sonatype.com/people/2012/08/best-strategy-for-migrating-from-apache-ant-to-apache-maven/
 
 [[Maven]] – the simplest possible introduction? http://ht.ly/hZF36
+
+[[Vagrant]]-[[Maven]] plug-in: makes possible to set up a VM to run integration tests. http://nicoulaj.github.io/vagrant-maven-plugin/index.html
