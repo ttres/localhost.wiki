@@ -38,7 +38,9 @@ Uses [[putty]] for [[ssh]]: https://github.com/nickryand/vagrant-multi-putty
 
 Allow MS Windows as guest (???): https://github.com/BIAINC/vagrant-windows
 
-[https://github.com/mconigliaro/vagrant-test vagrant-test]: para a execução de testes de integração nas VMs. 
+[https://github.com/mconigliaro/vagrant-test vagrant-test]: para a execução de testes de integração nas VMs.
+
+[[Vagrant]]-[[Maven]] plug-in: makes possible to set up a VM to run integration tests. http://nicoulaj.github.io/vagrant-maven-plugin/index.html
 
 == Gists ==
 ''Script'' for updating [[Puppet]] master data: https://gist.github.com/mitchellh/3792312
