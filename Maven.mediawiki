@@ -192,3 +192,5 @@ Best Strategy for Migrating from Apache [[Ant]] to Apache [[Maven]]: http://www.
 [[Maven]] – the simplest possible introduction? http://ht.ly/hZF36
 
 [[Vagrant]]-[[Maven]] plug-in: makes possible to set up a VM to run integration tests. http://nicoulaj.github.io/vagrant-maven-plugin/index.html
+
+The [[Maven]] Way: http://developer-blog.cloudbees.com/2013/04/the-maven-way.html
