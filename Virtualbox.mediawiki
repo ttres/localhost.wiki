@@ -22,3 +22,5 @@ Developing [[Android]] Apps with [[NetBeans]], [[Maven]], and [[VirtualBox]]: ht
 [[VirtualBox]] Guest Additions and [[Vagrant]]: http://till.klampaeckel.de/blog/archives/155-VirtualBox-Guest-Additions-and-vagrant.html
 
 [[Virtualbox]] images for Windows: http://www.modern.ie/en-us/virtualization-tools
+
+Using [[Vagrant]] to bootstrap a [[VirtualBox]] virtual machine with [[Puppet]] and RVM: http://singlemindconsulting.com/blog/edward-sharp/using-vagrant-bootstrap-virtualbox-virtual-machine-puppet-and-rvm
