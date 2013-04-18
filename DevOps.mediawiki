@@ -11,6 +11,18 @@
 *[[Continuous Delivery]]
 
 == External References ==
+=== Twitter ===
+[https://twitter.com/RealGeneKim @RealGeneKim]: Gene Kim
+
+[https://twitter.com/botchagalupe @botchagalupe]: John Willis
+
+[https://twitter.com/allspaw @allspaw]: John Allspaw
+
+[https://twitter.com/patrickdebois @patrickdebois]: Patrick Debois
+=== Books ===
+[http://itrevolution.com/books/novel/ The Phoenix Project: A Novel About IT, DevOps, and Helping Your Business Win]
+
+=== Articles ===
 Index: http://jedi.be/bookmarks/ 
 
 A [[DevOps]] Manifesto: http://theagileadmin.com/2010/10/15/a-devops-manifesto/ 
@@ -90,6 +102,9 @@ Top 10 Practices for Effective [[DevOps]] (http://www.drdobbs.com/article/print?
 * Automated Dashboards
 
 Releasing more often drives better Dev and better Ops: One of the most important decisions that we made as a company was to release less software, more often. http://swreflections.blogspot.com.br/2013/02/releasing-more-often-drives-better-dev.html
+
+
+Introducing [[DevOps]] where [[ITIL]] rules – The Enterprise: Can Enterprises benefit from [[DevOps]] methodologies? Of course they can. They simply need to be judicious in the way that they implement them. https://www.scriptrock.com/blog/introducing-devops-itil-rules-enterprise-2/
 
 == Report ==
 2013 State of [[DevOps]] Report: [https://puppetlabs.com/wp-content/uploads/2013/03/2013-state-of-devops-report.pdf pdf], [http://www.javaworld.com/javaworld/jw-03-2013/130326-5-ways-devops-can-help.html analysis]
