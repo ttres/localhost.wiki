@@ -191,3 +191,5 @@ Using [[Puppet]] for Account Management: http://blog.scottlowe.org/2012/11/25/us
 Secure [[Puppet]] Code Collaboration: Did you know that you can use workflow and testing to ensure you get the configurations you asked for in a secure manner? https://puppetlabs.com/blog/secure-puppet-code-collaboration/
 
 Stronger [[DevOps]] Culture with [[Puppet]] and [[Vagrant]]: simple tips about using Vagrant to test Puppet modules. https://puppetlabs.com/blog/stronger-devops-culture-with-puppet-and-vagrant/
+
+Using [[Vagrant]] to bootstrap a [[VirtualBox]] virtual machine with [[Puppet]] and RVM: http://singlemindconsulting.com/blog/edward-sharp/using-vagrant-bootstrap-virtualbox-virtual-machine-puppet-and-rvm
