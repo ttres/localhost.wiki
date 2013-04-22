@@ -12,6 +12,10 @@ Look-ahead [[Java]] deserialization: http://www.ibm.com/developerworks/java/libr
 == Performance ==
 Should you trust the default settings in [[JVM]]? http://plumbr.eu/blog/should-you-trust-the-default-settings-in-jvm
 
+Performance Techniques for [[HotSpot]]: https://wikis.oracle.com/display/HotSpotInternals/PerformanceTechniques
+
+Tuning [[Java]] Virtual Machines: The [[Java]] virtual machine ([[JVM]]) is a virtual "execution engine" instance that executes the bytecodes in [[Java]] class files on a microprocessor. How you tune your [[JVM]] affects the performance of [[WebLogic]] Server and your applications. http://docs.oracle.com/cd/E15523_01/web.1111/e13814/jvm_tuning.htm
+
 == Charsets ==
 The Policeman’s Horror: Default Locales, Default Charsets, and Default Timezones: http://blog.thetaphi.de/2012/07/default-locales-default-charsets-and.html ([https://code.google.com/p/forbidden-apis/ tool])
 
