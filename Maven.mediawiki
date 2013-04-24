@@ -194,3 +194,5 @@ Best Strategy for Migrating from Apache [[Ant]] to Apache [[Maven]]: http://www.
 [[Vagrant]]-[[Maven]] plug-in: makes possible to set up a VM to run integration tests. http://nicoulaj.github.io/vagrant-maven-plugin/index.html
 
 The [[Maven]] Way: http://developer-blog.cloudbees.com/2013/04/the-maven-way.html
+
+[[Git]] Flow Comes to [[Java]]: [[Git]] Flow [[Java]] API to support a [[Maven]] release plug-in; http://blogs.atlassian.com/2013/04/git-flow-comes-to-java/
