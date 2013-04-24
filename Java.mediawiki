@@ -20,7 +20,9 @@ Tuning [[Java]] Virtual Machines: The [[Java]] virtual machine ([[JVM]]) is a vi
 The Policeman’s Horror: Default Locales, Default Charsets, and Default Timezones: http://blog.thetaphi.de/2012/07/default-locales-default-charsets-and.html ([https://code.google.com/p/forbidden-apis/ tool])
 
 == APIs ==
-Metric: Metrics is a Java library which gives you unparalleled insight into what your code does in production. http://metrics.codahale.com/
+Metric: Metrics is a [[Java]] library which gives you unparalleled insight into what your code does in production. http://metrics.codahale.com/
+
+[[Git]] Flow Comes to [[Java]]: [[Git]] Flow [[Java]] API to support a [[Maven]] release plug-in; http://blogs.atlassian.com/2013/04/git-flow-comes-to-java/
 
 == Security ==
 Safeguard your code: 17 security tips for developers: Test inputs rigorously; Store what you need, and not one bit more; Avoid trusting passwords more than necessary; Negotiate requirements; Add delays to your code; Use encryption more often than you think you should; Build walls; Tested libraries -- use them; Use internal APIs; Bring in outside auditors to critique your code; Code analyzers are your friend; Limit privilege; Model your threat; Trust goes both ways; Keep apprised of the latest threats; Deep research can pay off; Educate yourself. [http://www.javaworld.com/cgi-bin/mailto/x_java.cgi?pagetosend=/export/home/httpd/javaworld/javaworld/jw-02-2013/130204-code-security-tips-for-developers.html&pagename=/javaworld/jw-02-2013/130204-code-security-tips-for-developers.html&pageurl=http://www.javaworld.com/javaworld/jw-02-2013/130204-code-security-tips-for-developers.html&site=jw_core printer version]
