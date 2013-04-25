@@ -6,7 +6,7 @@ Home page: http://puppetlabs.com/
 
 Release notes: http://projects.puppetlabs.com/projects/1/wiki/Release_Notes
 
-Brazilian community: http://puppet-br.org/
+'''(pt_BR)''' Brazilian community: http://puppet-br.org/
 
 Module of the week: http://puppetlabs.com/category/blog/module-of-the-week-blog/ 
 
@@ -64,7 +64,7 @@ Puppet Forge: http://forge.puppetlabs.com/
 
 Example42@GitHub: https://github.com/example42/puppet-modules 
 
-=== Twitter  ===
+=== Twitter ===
 
 @puppetlabs: conta oficial da empresa 
 
@@ -193,3 +193,5 @@ Secure [[Puppet]] Code Collaboration: Did you know that you can use workflow and
 Stronger [[DevOps]] Culture with [[Puppet]] and [[Vagrant]]: simple tips about using Vagrant to test Puppet modules. https://puppetlabs.com/blog/stronger-devops-culture-with-puppet-and-vagrant/
 
 Using [[Vagrant]] to bootstrap a [[VirtualBox]] virtual machine with [[Puppet]] and RVM: http://singlemindconsulting.com/blog/edward-sharp/using-vagrant-bootstrap-virtualbox-virtual-machine-puppet-and-rvm
+
+'''(pt_BR)''' [[Puppet]] Melhores Práticas: http://gutocarvalho.net/octopress/2013/04/22/puppet-melhores-praticas/
