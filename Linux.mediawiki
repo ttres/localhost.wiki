@@ -1,6 +1,9 @@
 = External References =
 Using [[Linux]] in a [[Windows]] world: Interacting with [[Windows]] resources after migrating to [[Linux]]. http://www.ibm.com/developerworks/linux/library/l-linuxdesktop/index.html
 
+== Packaging ==
+The Security Benefits of RPM Packaging: RPM Package Manager (RPM) was created to deliver software to workstations and servers. Besides being an efficient software delivery mechanism, RPM also provides security features that assist system administrators with managing their software and trusting the code that is going into their infrastructure. http://developerblog.redhat.com/2013/04/25/the-security-benefits-of-rpm-packaging/
+
 == Power ==
 Improve power usage/battery life in [[Linux]] with TLP: http://www.webupd8.org/2013/04/improve-power-usage-battery-life-in.html
 
