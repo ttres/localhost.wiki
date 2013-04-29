@@ -28,7 +28,7 @@ shortlog, and should summarize the change in one readable line of text,
 independently of the longer explanation.
 </pre> 
 
-There are technical details [http://tbaggery.com/2008/04/19/a-note-about-git-commit-messages.html here], and [[EGit]] recomendations [http://wiki.eclipse.org/EGit/Contributor_Guide#Commit_message_guidelines here].
+There are technical details [http://tbaggery.com/2008/04/19/a-note-about-git-commit-messages.html here] and [http://robots.thoughtbot.com/post/48933156625/5-useful-tips-for-a-better-commit-message here], and [[EGit]] recomendations [http://wiki.eclipse.org/EGit/Contributor_Guide#Commit_message_guidelines here].
 
 = External References =
 
