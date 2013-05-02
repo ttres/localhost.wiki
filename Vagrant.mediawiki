@@ -106,3 +106,5 @@ Testing [[Puppet]] code in the Puppet Playground (with [[Vagrant]]): https://pup
 Stronger [[DevOps]] Culture with [[Puppet]] and [[Vagrant]]: simple tips about using Vagrant to test Puppet modules. https://puppetlabs.com/blog/stronger-devops-culture-with-puppet-and-vagrant/
 
 Using [[Vagrant]] to bootstrap a [[VirtualBox]] virtual machine with [[Puppet]] and RVM: http://singlemindconsulting.com/blog/edward-sharp/using-vagrant-bootstrap-virtualbox-virtual-machine-puppet-and-rvm
+
+Build a Web Dev Environment With [[Vagrant]] and [[Puppet]]: [https://puppetlabs.com/blog/speed-up-your-web-development-with-vagrant-and-puppet/ part 1] and [https://puppetlabs.com/blog/build-a-web-dev-environment-with-vagrant-and-puppet-part-2/ part 2].
