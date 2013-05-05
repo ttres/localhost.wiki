@@ -1,6 +1,13 @@
 = External References =
 Using [[Linux]] in a [[Windows]] world: Interacting with [[Windows]] resources after migrating to [[Linux]]. http://www.ibm.com/developerworks/linux/library/l-linuxdesktop/index.html
 
+== Linux Standard Base ==
+The [[Linux]] Standard Base was created to lower the overall costs of supporting the Linux platform. By reducing the differences between individual [[Linux]] distributions, the LSB greatly reduces the costs involved with porting applications to different distributions, as well as lowers the cost and effort involved in after-market support of those applications.
+
+Workgroup home page: http://www.linuxfoundation.org/collaborate/workgroups/lsb
+
+Filesystem Hierarchy Standard: This standard consists of a set of requirements and guidelines for file and directory placement under [[UNIX]]-like operating systems. The guidelines are intended to support interoperability of applications, system administration tools, development tools, and scripts as well as greater uniformity of documentation for these systems. http://www.pathname.com/fhs/pub/fhs-2.3.html
+
 == Packaging ==
 The Security Benefits of RPM Packaging: RPM Package Manager (RPM) was created to deliver software to workstations and servers. Besides being an efficient software delivery mechanism, RPM also provides security features that assist system administrators with managing their software and trusting the code that is going into their infrastructure. http://developerblog.redhat.com/2013/04/25/the-security-benefits-of-rpm-packaging/
 
