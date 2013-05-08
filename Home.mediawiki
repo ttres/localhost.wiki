@@ -45,6 +45,7 @@ Here I'll keep content and references to subjects of my interests, like:
 * [[Linux]]
 ** Distros
 *** [[Ubuntu]]
+*** [[CentOS]]
 ** Tools
 *** [[vi]]
 *** [[VirtualBox]]
