@@ -27,6 +27,8 @@ Official [[Puppet]] Labs repository: http://puppet-vagrant-boxes.puppetlabs.com/
 
 Official [[Ubuntu]] repository: http://cloud-images.ubuntu.com/vagrant/
 
+[[CentOS]]: http://packages.vstone.eu/vagrant-boxes/
+
 == Plug-ins ==
 Install or update [[VirtualBox]] guest addons automatically: https://github.com/dotless-de/vagrant-vbguest
 
