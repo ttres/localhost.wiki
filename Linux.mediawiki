@@ -25,3 +25,6 @@ Handbrake: https://trac.handbrake.fr/wiki
 Steganography Made Easy in [[Linux]]: http://how-to.linuxcareer.com/steganography-made-easy-in-linux
 === Tools ===
 Truecrypt: http://www.truecrypt.org/
+
+== Shell ==
+Why ''zsh'' is cooler than your shell: presentation about zsh. http://www.slideshare.net/jaguardesignstudio/why-zsh-is-cooler-than-your-shell-16194692
