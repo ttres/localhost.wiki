@@ -1,15 +1,12 @@
-= Descrição  =
-
+= Descrição =
 O '''Eclipse''' é um ambiente de desenvolvimento completo, de código fonte aberto, nascido para a programação [[Java]]. Com sua arquitetura de [[Plugins|plug-ins]] pode ser estendido para trabalhar com qualquer outra coisa, como outras linguagens de programação ou edição de arquivos específicos.<br> 
 
-= Histórico  =
-
+= Histórico =
 O '''Eclipse''' nasceu dentro dos laboratórios de uma empresa chamada OTI, que foi comprada pela [[IBM]], partindo de idéias que existiam nos ambientes de desenvolvimento [[SmallTalk]] desenvolvidos pela mesma empresa. 
 
 O '''Eclipse''' é o substituto do [[VisualAge]], que era a [[IDE]] oficial da [[IBM]] para programação [[Java]]. 
 
-= Referências externas  =
-
+= Referências externas =
 Página oficial: http://www.eclipse.org<br> 
 
 == Artigos ==
@@ -17,8 +14,9 @@ Tips and Tricks: Using [[Eclipse]] with GitHub: http://eclipsesource.com/blogs/2
 
 My Top 10 Tips on how to be more productive with the [[Eclipse]] IDE: http://eclipsesource.com/blogs/2012/10/26/top-10-tips-how-to-be-more-productive-with-the-best-ide/
 
-= Troubleshooting =
+10 Tips for using the [[Eclipse]] Memory Analyzer: http://eclipsesource.com/blogs/2013/01/21/10-tips-for-using-the-eclipse-memory-analyzer/
 
+= Troubleshooting =
 '''Como resolver o problema do Browser (XPCOM error) no Linux'''
 
 Quando instalamos o RSA ou outra ferramenta baseada em [[Eclipse]] no [[Linux]], o [[Eclipse]] não consegue abrir corretamente as ''views'' que possuem conteúdo [[HTML]] (que deveria ser exibido no browser).
