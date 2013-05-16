@@ -30,6 +30,8 @@ Official [[Ubuntu]] repository: http://cloud-images.ubuntu.com/vagrant/
 [[CentOS]]: http://packages.vstone.eu/vagrant-boxes/
 
 == Plug-ins ==
+Available [[Vagrant]] plug-ins: https://github.com/mitchellh/vagrant/wiki/Available-Vagrant-Plugins
+
 Install or update [[VirtualBox]] guest addons automatically: https://github.com/dotless-de/vagrant-vbguest
 
 Share <tt>/var/cache/apt</tt> from host to guests: https://github.com/avit/vagrant-apt_cache
