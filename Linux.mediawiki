@@ -28,3 +28,5 @@ Truecrypt: http://www.truecrypt.org/
 
 == Shell ==
 Why ''zsh'' is cooler than your shell: presentation about zsh. http://www.slideshare.net/jaguardesignstudio/why-zsh-is-cooler-than-your-shell-16194692
+
+Shell Check: A site that performs static analysis of your shell code and shows warnings and errors inline. http://www.shellcheck.net/
