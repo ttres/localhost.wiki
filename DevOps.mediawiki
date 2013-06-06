@@ -31,6 +31,8 @@ What is [[DevOps]]: [http://dev2ops.org/blog/2010/2/22/what-is-devops.html http:
 
 ''Post'' do ''blog'' do [http://twitter.com/#!/patrickdebois Patrick Debois] sobre o assunto: http://www.jedi.be/blog/2010/02/12/what-is-this-devops-thing-anyway/
 
+O que é [[DevOps]], afinal? (pt_BR) http://gutocarvalho.net/octopress/2013/03/16/o-que-e-um-devops-afinal/
+
 Agile [[DevOps]]: Infrastructure automation: http://www.ibm.com/developerworks/java/library/a-devops2/index.html?ca=drs-
 
 [[DevOps]] from a sysadmin perspective: http://jedi.be/blog/2011/12/07/devops-from-a-sysadmin-perspective/ 
