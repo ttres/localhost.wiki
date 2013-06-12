@@ -61,7 +61,9 @@ end
 
 [[Java]] API: https://github.com/guigarage/vagrant-binding
 
-== Twitter  ==
+== Books ==
+[[Vagrant]]: Up and Running. http://shop.oreilly.com/product/0636920026358.do
+== Twitter ==
 
 @mitchellh: criador do [[Vagrant]] 
 
