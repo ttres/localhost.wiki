@@ -196,3 +196,6 @@ Best Strategy for Migrating from Apache [[Ant]] to Apache [[Maven]]: http://www.
 The [[Maven]] Way: http://developer-blog.cloudbees.com/2013/04/the-maven-way.html
 
 [[Git]] Flow Comes to [[Java]]: [[Git]] Flow [[Java]] API to support a [[Maven]] release plug-in; http://blogs.atlassian.com/2013/04/git-flow-comes-to-java/
+
+== Tools ==
+Artifact Listener: sign-in, choose which artifacts you want be notified when a new version became available. https://www.artifact-listener.org/
