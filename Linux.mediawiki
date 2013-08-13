@@ -33,3 +33,6 @@ Shell Check: A site that performs static analysis of your shell code and shows w
 
 == Printing ==
 OpenPrinting: http://www.linuxfoundation.org/collaborate/workgroups/openprinting
+
+== Misc ==
+15 Greatest Open Source Terminal Applications Of 2012: http://www.cyberciti.biz/open-source/best-terminal-applications-for-linux-unix-macosx/
