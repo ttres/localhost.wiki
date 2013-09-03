@@ -1,6 +1,9 @@
 # Definition
 Links and references for different subjects.
 
+## Design Patterns
+ImmutableServer - http://martinfowler.com/bliki/ImmutableServer.html
+
 ## Learning
 10 sites para se aprender de graça: http://meiobit.com/114363/dez-cursos-online-gratuitos/
 
