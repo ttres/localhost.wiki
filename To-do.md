@@ -7,12 +7,16 @@ Configuration Management as Legos - http://somethingsinistral.net/blog/configura
 
 The Benefits of Fail-Safe Application Deployments - http://www.build-doctor.com/2013/07/17/the-benefits-of-fail-safe-application-deployments/
 
+A Mature Role for Automation: [part 1](http://www.kitchensoap.com/2012/09/21/a-mature-role-for-automation-part-i/) and [part 2](http://www.kitchensoap.com/2013/08/20/a-mature-role-for-automation-part-ii/)
+
 ## Release
 Releng 2013 Recap - http://relengofthenerds.blogspot.com.br/2013/06/releng-2013-recap.html
 
 Lessons learned organizing a technical event - http://relengofthenerds.blogspot.com.br/2013/06/lessons-learned-organizing-technical.html
 
 Release Management Best Practices at Amazon - http://puppetlabs.com/blog/release-management-best-practices-at-amazon/
+
+Release Management for Enterprises - http://zeroturnaround.com/rebellabs/release-management-for-enterprises/#!/
 
 ## DevOps
 Deep thinking on complex systems: A devops reading list - http://gigaom.com/2013/04/21/great-devops-anti-fragility-and-complexity-resources/
@@ -32,6 +36,10 @@ DevOps Solves Business Problems: Gene Kim’s Top Aha Moments - http://puppetlab
 Continuous Delivery, DevOps & Jez Humble: It’s All About the Customer -http://puppetlabs.com/blog/continuous-delivery-devops-jez-humble-its-all-about-the-customer/
 
 A Brief and Incomplete History of DevOps - http://blog.sonatype.com/people/2013/07/a-brief-and-incomplete-history-of-devops/
+
+The Road To Continuous Delivery - Part 1 - http://www.theserverside.com/discussions/thread.tss?thread_id=76733
+
+The DevOps Way to Solving JVM Memory Issues - http://apmblog.compuware.com/2013/08/01/the-devops-way-to-solving-jvm-memory-issues/
 
 ## Tests
 If Devs Own Testing, Ops Owns the Environment - http://www.agileweboperations.com/devs-own-test-ops-owns-environment
