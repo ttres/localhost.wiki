@@ -197,3 +197,5 @@ Using [[Vagrant]] to bootstrap a [[VirtualBox]] virtual machine with [[Puppet]] 
 '''(pt_BR)''' [[Puppet]] Melhores Práticas: http://gutocarvalho.net/octopress/2013/04/22/puppet-melhores-praticas/
 
 Build a Web Dev Environment With [[Vagrant]] and [[Puppet]]: [https://puppetlabs.com/blog/speed-up-your-web-development-with-vagrant-and-puppet/ part 1] and [https://puppetlabs.com/blog/build-a-web-dev-environment-with-vagrant-and-puppet-part-2/ part 2].
+
+Immutable Servers with [[Packer]] and [[Puppet]]: http://architects.dzone.com/articles/immutable-servers-packer-and
