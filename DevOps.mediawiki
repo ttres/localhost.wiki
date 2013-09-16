@@ -22,6 +22,7 @@
 === Books ===
 [http://itrevolution.com/books/novel/ The Phoenix Project: A Novel About IT, DevOps, and Helping Your Business Win]
 
+[[DevOps]] reading list: http://www.goodreads.com/list/show/30720.DevOps_Reading_List
 === Articles ===
 Index: http://jedi.be/bookmarks/ 
 
