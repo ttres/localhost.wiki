@@ -33,6 +33,7 @@ Why ''zsh'' is cooler than your shell: presentation about zsh. http://www.slides
 
 Shell Check: A site that performs static analysis of your shell code and shows warnings and errors inline. http://www.shellcheck.net/
 
+Explain Shell: write down a command-line to see the help text that matches each argument. http://explainshell.com/
 == Printing ==
 OpenPrinting: http://www.linuxfoundation.org/collaborate/workgroups/openprinting
 
