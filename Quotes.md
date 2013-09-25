@@ -1,6 +1,9 @@
 My favourites, interesting quotes.
 
 ## Funny
+> If you hire ninjas and rockstars, what you end up with is dead bodies and smashed guitars
+
+[Ben Evans](twitter.com/kittylyst)
 
 ## Technology
 > If you can’t automate it, don’t do it
