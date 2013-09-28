@@ -3,7 +3,7 @@ My favourites, interesting quotes.
 ## Funny
 > If you hire ninjas and rockstars, what you end up with is dead bodies and smashed guitars
 
-[Ben Evans](twitter.com/kittylyst)
+[Ben Evans](http://twitter.com/kittylyst)
 
 ## Technology
 > If you can’t automate it, don’t do it
@@ -24,4 +24,4 @@ Unknown
 
 > Productivity reaches zero when we spend 100% of our time fixing things that should not be broken.
 
-[Uncle Bob Martin](twitter.com/unclebobmartin)
+[Uncle Bob Martin](http://twitter.com/unclebobmartin)
