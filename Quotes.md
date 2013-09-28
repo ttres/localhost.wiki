@@ -21,3 +21,7 @@ Gordon Rowell
 > Instead of adding a rule, hire better people so that you need fewer rules.
 
 Unknown
+
+> Productivity reaches zero when we spend 100% of our time fixing things that should not be broken.
+
+[Uncle Bob Martin](twitter.com/unclebobmartin)
