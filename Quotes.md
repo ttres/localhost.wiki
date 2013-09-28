@@ -22,6 +22,11 @@ Gordon Rowell
 
 Unknown
 
+## General
 > Productivity reaches zero when we spend 100% of our time fixing things that should not be broken.
 
 [Uncle Bob Martin](http://twitter.com/unclebobmartin)
+
+> Forcing someone do work they don't want sometimes results in a short-term gain, and always causes a long-term loss.
+
+[Dave Zwieback](http://twitter.com/mindweather)
