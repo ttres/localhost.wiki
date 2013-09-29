@@ -199,3 +199,6 @@ Using [[Vagrant]] to bootstrap a [[VirtualBox]] virtual machine with [[Puppet]] 
 Build a Web Dev Environment With [[Vagrant]] and [[Puppet]]: [https://puppetlabs.com/blog/speed-up-your-web-development-with-vagrant-and-puppet/ part 1] and [https://puppetlabs.com/blog/build-a-web-dev-environment-with-vagrant-and-puppet-part-2/ part 2].
 
 Immutable Servers with [[Packer]] and [[Puppet]]: http://architects.dzone.com/articles/immutable-servers-packer-and
+
+=== Troubleshooting ===
+Resolving DNS Issues: [[Puppet]] Enterprise relies on having working DNS services. If you’ve installed [[Puppet]] Enterprise on a machine or two, and you find yourself staring at some alarming pink text, you probably have an issue with name resolution in your environment. http://puppetlabs.com/blog/resolving-dns-issues
