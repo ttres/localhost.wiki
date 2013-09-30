@@ -1,3 +1,6 @@
+= Books =
+The [[Linux]] Command Line: download free e-book. http://linuxcommand.org/tlcl.php
+
 = External References =
 Using [[Linux]] in a [[Windows]] world: Interacting with [[Windows]] resources after migrating to [[Linux]]. http://www.ibm.com/developerworks/linux/library/l-linuxdesktop/index.html
 
@@ -27,6 +30,8 @@ Handbrake: https://trac.handbrake.fr/wiki
 Steganography Made Easy in [[Linux]]: http://how-to.linuxcareer.com/steganography-made-easy-in-linux
 === Tools ===
 Truecrypt: http://www.truecrypt.org/
+
+storm: storm is a command line tool to manage your ssh connections. http://emre.github.io/storm/
 
 == Shell ==
 Why ''zsh'' is cooler than your shell: presentation about zsh. http://www.slideshare.net/jaguardesignstudio/why-zsh-is-cooler-than-your-shell-16194692
