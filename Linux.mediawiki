@@ -47,3 +47,5 @@ First 5 Minutes Troubleshooting A Server: http://devo.ps/blog/2013/03/06/trouble
 
 == Misc ==
 15 Greatest Open Source Terminal Applications Of 2012: http://www.cyberciti.biz/open-source/best-terminal-applications-for-linux-unix-macosx/
+
+Markdown en Kate y [[Gedit]]: http://www.muylinux.com/2013/09/23/markdown-en-kate-y-gedit/ (spanish) 
