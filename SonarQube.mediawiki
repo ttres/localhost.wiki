@@ -10,6 +10,8 @@ Top 10 Lessons Learned from 2 Years Work with Codehaus [[Sonar]]: http://www.sw-
 
 Differentials: but wait, there’s more! http://www.sonarqube.org/differentials-but-wait-theres-more/
 
+[[Android]] Lint on [[SonarQube]]: http://www.javasioux.fr/blog/?p=696
+
 === Software architecture ===
 Dependency Analysis and the Modularisation of [[Java]] Programs: http://java.dzone.com/articles/dependency-analysis-and-1 
 
