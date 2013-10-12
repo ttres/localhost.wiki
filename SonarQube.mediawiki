@@ -1,6 +1,6 @@
 = Description =
 
-[[Sonar]] é uma ferramenta de gerenciamento de qualidade de código fonte (primariamente [[Java]], mas com vários ''plug-ins'' disponíveis para outras linguagens), especializado em analisar e medir a qualidade técnica dos sistemas. 
+[[SonarQube]] (antigamente apenas "Sonar") é uma ferramenta de gerenciamento de qualidade de código fonte (primariamente [[Java]], mas com vários ''plug-ins'' disponíveis para outras linguagens), especializado em analisar e medir a qualidade técnica dos sistemas. 
 
 = External references =
 Home page: http://sonar.codehaus.org/ 
