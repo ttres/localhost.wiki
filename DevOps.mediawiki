@@ -23,6 +23,9 @@
 [http://itrevolution.com/books/novel/ The Phoenix Project: A Novel About IT, DevOps, and Helping Your Business Win]
 
 [[DevOps]] reading list: http://www.goodreads.com/list/show/30720.DevOps_Reading_List
+
+[[ITIL]] Guide to [[DevOps]]: free e-book. https://www.scriptrock.com/blog/itil-guide-to-devops/
+
 === Articles ===
 Index: http://jedi.be/bookmarks/ 
 
