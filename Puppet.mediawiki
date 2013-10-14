@@ -202,5 +202,7 @@ Build a Web Dev Environment With [[Vagrant]] and [[Puppet]]: [https://puppetlabs
 
 Immutable Servers with [[Packer]] and [[Puppet]]: http://architects.dzone.com/articles/immutable-servers-packer-and
 
+[[Puppet]] Report Print: A simple CLI viewer for [[Puppet]] Reports. https://github.com/ripienaar/puppet-reportprint
+
 === Troubleshooting ===
 Resolving DNS Issues: [[Puppet]] Enterprise relies on having working DNS services. If you’ve installed [[Puppet]] Enterprise on a machine or two, and you find yourself staring at some alarming pink text, you probably have an issue with name resolution in your environment. http://puppetlabs.com/blog/resolving-dns-issues
