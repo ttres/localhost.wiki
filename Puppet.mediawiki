@@ -204,5 +204,7 @@ Immutable Servers with [[Packer]] and [[Puppet]]: http://architects.dzone.com/ar
 
 [[Puppet]] Report Print: A simple CLI viewer for [[Puppet]] Reports. https://github.com/ripienaar/puppet-reportprint
 
+Finite state machines in [[Puppet]]: How to save a state between [[Puppet]] runs. http://ttboj.wordpress.com/2013/09/28/finite-state-machines-in-puppet/
+
 === Troubleshooting ===
 Resolving DNS Issues: [[Puppet]] Enterprise relies on having working DNS services. If you’ve installed [[Puppet]] Enterprise on a machine or two, and you find yourself staring at some alarming pink text, you probably have an issue with name resolution in your environment. http://puppetlabs.com/blog/resolving-dns-issues
