@@ -10,9 +10,9 @@ Release notes: http://projects.puppetlabs.com/projects/1/wiki/Release_Notes
 
 Module of the week: http://puppetlabs.com/category/blog/module-of-the-week-blog/ 
 
-Planet Puppet: http://www.planetpuppet.org/ 
+Planet [[Puppet]]: http://www.planetpuppet.org/ 
 
-Learning Puppet: http://docs.puppetlabs.com/learning/
+Learning [[Puppet]]: http://docs.puppetlabs.com/learning/
 
 List of resources and tutorials: http://blog.andreas-haerter.com/2012/02/05/how-to-start-puppet-system-config-links-resources-tutorials
 
@@ -21,11 +21,11 @@ Comparison of open source configuration management software: http://en.wikipedia
 [[Puppet]] Best Practices: http://www.puppetbestpractices.com/
 === Books ===
 
-Puppet CookBook: http://www.puppetcookbook.com/ (A collection of task oriented solutions in Puppet) 
+[[Puppet]] CookBook: http://www.puppetcookbook.com/ (A collection of task oriented solutions in Puppet) 
 
-Pro Puppet: http://www.apress.com/9781430230571 
+Pro [[Puppet]]: http://www.apress.com/9781430230571 
 
-The Puppet 2.7 Cookbook: http://bitfieldconsulting.com/cookbook 
+The [[Puppet]] 2.7 Cookbook: http://bitfieldconsulting.com/cookbook 
 
 === Certification ===
 Home page: https://puppetlabs.com/services/certification/
@@ -60,12 +60,15 @@ Running [[Puppet]] on [[AIX]] ('''old'''): https://projects.puppetlabs.com/proje
 ==== Solaris ====
 Running [[Puppet]] on [[Solaris]]: http://projects.puppetlabs.com/projects/puppet/wiki/Puppet_Solaris
 
+==== Windows ====
+[[Puppet]] on Microsoft [[Windows]]: https://projects.puppetlabs.com/projects/puppet/wiki/Puppet_Windows 
+
+[[Puppet]] on [[Windows]]: [http://www.liamjbennett.me/blog/2013/10/06/puppet-on-windows-part-1/ part 1]
 === Modules repositories ===
 
 Puppet Forge: http://forge.puppetlabs.com/ 
 
 Example42@GitHub: https://github.com/example42/puppet-modules 
-
 === Twitter ===
 
 @puppetlabs: conta oficial da empresa 
@@ -103,8 +106,6 @@ Introduction to [[Puppet]]: http://davidwinter.me/articles/2012/03/04/introducti
 Inside [[Puppet]]: About Determinism: http://puppetlabs.com/blog/inside-puppet-about-determinism/ 
 
 Stop Writing [[Puppet]] Modules That Suck: http://bombasticmonkey.com/2011/12/27/stop-writing-puppet-modules-that-suck/ 
-
-[[Puppet]] on Microsoft Windows: https://projects.puppetlabs.com/projects/puppet/wiki/Puppet_Windows 
 
 8 reasons to implement Configuration Management using [[Puppet]]: http://tribily.com/blog/2011/12/07/8-reasons-implement-configuration-management-using-puppet 
 
@@ -168,9 +169,9 @@ Fault Tolerant [[Puppet]]: http://blog.ronvalente.net/blog/2012/05/19/puppet/
 
 librarian-puppet ('empacotador' de módulos do [[Puppet]]): http://librarian-puppet.com/
 
-Using Multiple Puppet Masters: http://docs.puppetlabs.com/guides/scaling_multiple_masters.html
+Using Multiple [[Puppet]] Masters: http://docs.puppetlabs.com/guides/scaling_multiple_masters.html
 
-Mirroring Puppet Forge with [[Pulp]]: http://blog.pulpproject.org/2012/08/29/mirroring-puppet-forge-with-pulp/
+Mirroring [[Puppet]] Forge with [[Pulp]]: http://blog.pulpproject.org/2012/08/29/mirroring-puppet-forge-with-pulp/
 
 Don’t Do it Wrong: Put that [[Puppet]] in a Box and Use Nexus for [[DevOps]]: http://www.sonatype.com/people/2012/09/dont-do-it-wrong-put-that-puppet-in-a-box-and-use-nexus-for-devops/
 
