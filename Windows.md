@@ -8,3 +8,8 @@ Make Your Mouse Pointers Left-hand Friendly: a post about changing mouse pointer
 Using [[Linux]] in a [[Windows]] world: Interacting with [[Windows]] resources after migrating to [[Linux]]. http://www.ibm.com/developerworks/linux/library/l-linuxdesktop/index.html
 
 [[DevOps]] on [[Windows]]: http://www.devopsonwindows.com/
+
+###Puppet
+[[Puppet]] on Microsoft [[Windows]]: https://projects.puppetlabs.com/projects/puppet/wiki/Puppet_Windows 
+
+[[Puppet]] on [[Windows]]: [part 1](http://www.liamjbennett.me/blog/2013/10/06/puppet-on-windows-part-1/)
