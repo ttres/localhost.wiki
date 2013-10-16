@@ -22,6 +22,10 @@ Gordon Rowell
 
 Unknown
 
+> A common fallacy is to assume authors of incomprehensible code will somehow be able to express themselves lucidly and clearly in comments.
+
+[Kevlin Henney](http://twitter.com/KevlinHenney)
+
 ## General
 > Productivity reaches zero when we spend 100% of our time fixing things that should not be broken.
 
