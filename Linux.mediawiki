@@ -42,6 +42,13 @@ Why ''zsh'' is cooler than your shell: presentation about zsh. http://www.slides
 Shell Check: A site that performs static analysis of your shell code and shows warnings and errors inline. http://www.shellcheck.net/
 
 Explain Shell: write down a command-line to see the help text that matches each argument. http://explainshell.com/
+
+[[TDD|Test-Driving]] Shell Scripts: Writing shell scripts is very much like programming. Some scripts require little time investment; whereas, other complex scripts may require thought, planning and a larger commitment. From this perspective, it makes sense to take a test-driven approach and unit test our shell scripts. http://net.tutsplus.com/tutorials/tools-and-tips/test-driving-shell-scripts/
+
+[[TDD]] with shell script: http://codebyexample.info/2012/05/17/tdd-with-shell-script/
+
+shUnit2 - xUnit based unit testing for Unix shell scripts. http://code.google.com/p/shunit2/
+
 == Printing ==
 OpenPrinting: http://www.linuxfoundation.org/collaborate/workgroups/openprinting
 
