@@ -5,6 +5,10 @@ My favourites, interesting quotes.
 
 [Ben Evans](http://twitter.com/kittylyst)
 
+> In God we trust, all others must bring data.
+
+[W. Edwards Deming](http://en.wikipedia.org/wiki/W._Edwards_Deming)
+
 ## Technology
 > If you can’t automate it, don’t do it
 
