@@ -9,6 +9,10 @@ My favourites, interesting quotes.
 
 [W. Edwards Deming](http://en.wikipedia.org/wiki/W._Edwards_Deming)
 
+> Só digo uma coisa: não digo mais nada. E digo mais: já disse muito.
+
+[Augusto Campos](http://twitter.com/augustocc)
+
 ## Technology
 > If you can’t automate it, don’t do it
 
@@ -38,3 +42,7 @@ Unknown
 > Forcing someone do work they don't want sometimes results in a short-term gain, and always causes a long-term loss.
 
 [Dave Zwieback](http://twitter.com/mindweather)
+
+> Your culture is what you reward.
+
+[Seth Goings](http://twitter.com/sethgoings)
