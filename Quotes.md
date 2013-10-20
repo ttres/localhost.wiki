@@ -7,6 +7,8 @@ My favourites, interesting quotes.
 
 > In God we trust, all others must bring data.
 
+> The only reason an organization has dead wood is that management either hired dead wood or it hired live wood and killed it.
+
 [W. Edwards Deming](http://en.wikipedia.org/wiki/W._Edwards_Deming)
 
 > Só digo uma coisa: não digo mais nada. E digo mais: já disse muito.
