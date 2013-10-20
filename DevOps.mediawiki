@@ -26,6 +26,9 @@
 
 [[ITIL]] Guide to [[DevOps]]: free e-book. https://www.scriptrock.com/blog/itil-guide-to-devops/
 
+=== Videos ===
+[[DevOps]] Days Album: http://vimeo.com/user9086015/albums
+
 === Articles ===
 Index: http://jedi.be/bookmarks/ 
 
