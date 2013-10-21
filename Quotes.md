@@ -36,6 +36,10 @@ Unknown
 
 [Kevlin Henney](http://twitter.com/KevlinHenney)
 
+> The essence of [[DevOps]] is to design a system in which people **are** held responsible for the consequences of their actions – and indeed, one in which the right thing to do is also the easiest thing to do.
+
+[Jez Humble](https://twitter.com/jezhumble)
+
 ## General
 > Productivity reaches zero when we spend 100% of our time fixing things that should not be broken.
 
