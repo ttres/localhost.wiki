@@ -117,5 +117,7 @@ Introducing [[DevOps]] where [[ITIL]] rules – The Enterprise: Can Enterprises 
 
 [[DevOps]] on [[Windows]]: http://www.devopsonwindows.com/
 
+[[DevOps]] Team? No. [[DevOps]] toolchain? Yes.: The problem with hiring or designating a [[DevOps]] team is that you’re creating a new silo to deal with a problem that has its origins in the existence of silos. http://puppetlabs.com/blog/devops-team-no-devops-toolchain-yes
+
 == Report ==
 2013 State of [[DevOps]] Report: [https://puppetlabs.com/wp-content/uploads/2013/03/2013-state-of-devops-report.pdf pdf], [http://www.javaworld.com/javaworld/jw-03-2013/130326-5-ways-devops-can-help.html analysis]
