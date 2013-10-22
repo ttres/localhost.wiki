@@ -103,3 +103,5 @@ Checkout GitHub pull requests: http://aniszczyk.org/2012/10/09/checkout-github-p
 Must Have [[Git]] Aliases: Advanced Examples: http://durdn.com/blog/2012/11/22/must-have-git-aliases-advanced-examples/
 
 [[Git]] Flow Comes to [[Java]]: [[Git]] Flow [[Java]] API to support a [[Maven]] release plug-in; http://blogs.atlassian.com/2013/04/git-flow-comes-to-java/
+
+How to be a more effective [[Git]] historian with recursive-blame: http://bassistance.de/2013/10/18/how-to-be-a-more-effective-git-historian-with-recursive-blame/
