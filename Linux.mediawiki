@@ -55,7 +55,10 @@ OpenPrinting: http://www.linuxfoundation.org/collaborate/workgroups/openprinting
 == Troubleshooting ==
 First 5 Minutes Troubleshooting A Server: http://devo.ps/blog/2013/03/06/troubleshooting-5minutes-on-a-yet-unknown-box.html
 
+== Training and Certifications ==
+Learn Linux, 101: A roadmap for LPIC-1: http://www.ibm.com/developerworks/linux/library/l-lpic1-v3-map/index.html
+
 == Misc ==
 15 Greatest Open Source Terminal Applications Of 2012: http://www.cyberciti.biz/open-source/best-terminal-applications-for-linux-unix-macosx/
 
-Markdown en Kate y [[Gedit]]: http://www.muylinux.com/2013/09/23/markdown-en-kate-y-gedit/ (spanish) 
+Markdown en Kate y [[Gedit]]: http://www.muylinux.com/2013/09/23/markdown-en-kate-y-gedit/ (spanish)
