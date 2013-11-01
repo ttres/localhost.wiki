@@ -107,3 +107,5 @@ Must Have [[Git]] Aliases: Advanced Examples: http://durdn.com/blog/2012/11/22/m
 How to be a more effective [[Git]] historian with recursive-blame: http://bassistance.de/2013/10/18/how-to-be-a-more-effective-git-historian-with-recursive-blame/
 
 Speed Up Git (5x to 50x): http://interrobeng.com/2013/08/25/speed-up-git-5x-to-50x/
+
+The Art of the [[Git]]/[[Gerrit]] Commit at [[Eclipse]]: http://waynebeaton.wordpress.com/2013/10/31/the-art-of-the-gitgerrit-commit-at-eclipse/
