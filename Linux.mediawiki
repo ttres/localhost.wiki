@@ -49,6 +49,8 @@ Explain Shell: write down a command-line to see the help text that matches each 
 
 shUnit2 - xUnit based unit testing for Unix shell scripts. http://code.google.com/p/shunit2/
 
+SHML: is a shell framework for working with ANSI colors, special characters and more. https://github.com/odb/shml
+
 == Printing ==
 OpenPrinting: http://www.linuxfoundation.org/collaborate/workgroups/openprinting
 
