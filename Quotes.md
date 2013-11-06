@@ -40,6 +40,10 @@ Unknown
 
 [Jez Humble](https://twitter.com/jezhumble)
 
+> Instead of writing e-mails, write some tests.
+
+[Matt Urbanski](https://twitter.com/iflowfor8hours)
+
 ## General
 > Productivity reaches zero when we spend 100% of our time fixing things that should not be broken.
 
