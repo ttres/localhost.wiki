@@ -44,6 +44,10 @@ Unknown
 
 [Matt Urbanski](https://twitter.com/iflowfor8hours)
 
+> If tests for your code truly can't be automated, then your code has already failed it's first test.
+
+[Damon Edwards](https://twitter.com/damonedwards)
+
 ## General
 > Productivity reaches zero when we spend 100% of our time fixing things that should not be broken.
 
