@@ -31,3 +31,5 @@ Safeguard your code: 17 security tips for developers: Test inputs rigorously; St
 
 == Tricks ==
 Determining What Classes are Loaded by ClassLoaders: how do I determine what classes are currently loaded by the ClassLoader when an application is loaded and running. http://javaevangelist.blogspot.com.br/2013/04/determining-what-classes-are-loaded-by.html
+
+HotSpot [[JVM]] garbage collection options cheat sheet: http://blog.ragozin.info/2013/11/hotspot-jvm-garbage-collection-options.html
