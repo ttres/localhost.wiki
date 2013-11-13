@@ -118,3 +118,5 @@ Build a Web Dev Environment With [[Vagrant]] and [[Puppet]]: [https://puppetlabs
 Usando [[Vagrant]] como ambiente de desenvolvimento [[Ruby]] (pt_BR): https://www.eventials.com/pt-br/locaweb/usando-vagrant-como-ambiente-de-desenvolvimento-ruby/
 
 Building [[Vagrant]] machines with [[Packer]]: http://blog.codeship.io/2013/11/07/building-vagrant-machines-with-packer.html
+
+Creating an [[OS X]] base box for [[Vagrant]] with [[Packer]]: http://grahamgilbert.com/blog/2013/08/23/creating-an-os-x-base-box-for-vagrant-with-packer/
