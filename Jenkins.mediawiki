@@ -2,3 +2,5 @@
 XPDays Kiev: [[Continuous Delivery]] Pipeline With [[Jenkins]], [[Artifactory]] And LiveRebel: http://arhipov.blogspot.com.br/2012/11/xpdays-kiev-continuous-delivery.html
 
 Just add servers: how to run IT tests in parallel on a group of slaves. http://tradeshift.com/blog/just-add-servers/
+
+Backing up your [[Jenkins]] configuration: http://www.holisticqa.com/?p=61
