@@ -24,3 +24,5 @@ Developing [[Android]] Apps with [[NetBeans]], [[Maven]], and [[VirtualBox]]: ht
 [[Virtualbox]] images for Windows: http://www.modern.ie/en-us/virtualization-tools
 
 Using [[Vagrant]] to bootstrap a [[VirtualBox]] virtual machine with [[Puppet]] and RVM: http://singlemindconsulting.com/blog/edward-sharp/using-vagrant-bootstrap-virtualbox-virtual-machine-puppet-and-rvm
+
+Local [[Puppet]] Development with [[Geppetto]] and [[VMware]]: (it's possible to use [[VirtualBox]] and [[Vagrant]] too) http://jaroker.com/technotes/development/puppet/puppet-workflows/puppet-development-geppetto/
