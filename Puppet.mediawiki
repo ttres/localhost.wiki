@@ -207,5 +207,7 @@ Immutable Servers with [[Packer]] and [[Puppet]]: http://architects.dzone.com/ar
 
 Finite state machines in [[Puppet]]: How to save a state between [[Puppet]] runs. http://ttboj.wordpress.com/2013/09/28/finite-state-machines-in-puppet/
 
+Local [[Puppet]] Development with [[Geppetto]] and [[VMware]]: (it's possible to use [[VirtualBox]] and [[Vagrant]] too) http://jaroker.com/technotes/development/puppet/puppet-workflows/puppet-development-geppetto/
+
 === Troubleshooting ===
 Resolving DNS Issues: [[Puppet]] Enterprise relies on having working DNS services. If you’ve installed [[Puppet]] Enterprise on a machine or two, and you find yourself staring at some alarming pink text, you probably have an issue with name resolution in your environment. http://puppetlabs.com/blog/resolving-dns-issues
