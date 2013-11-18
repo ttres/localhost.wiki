@@ -14,3 +14,5 @@ Towards better acceptance test automation...: http://madcoderspeak.blogspot.com/
 Wraith: a front end regression test tool; to test CSS changes, both deliberate and unintentional; you can see where your website really breaks by starting to put in resolutions you don’t normally consider. http://responsivenews.co.uk/post/56884056177/wraith
 
 ntf: ntf is a network testing framework written in Node.js. ntf is a suite of components to make it easy to test and monitor the state of your network services and applications. Test HTTP, DNS, and raw sockets with high-level helper functions on top of nodeunit. http://code.shutterstock.com/ntf/, https://github.com/shutterstock/ntf
+
+Sitespeed.io is an open source tool that helps you analyze your website speed and performance based on performance best practices and metrics. It collects data from multiple pages on your website, analyze the pages using the rules and output the result as HTML or JUnit XML. You can analyze one site, analyze & compare multiple sites or let it run in you CI tool to make sure that your site is always built the best way for speed. http://www.sitespeed.io/
