@@ -9,3 +9,5 @@ Documentation: http://graphite.readthedocs.org/en/latest/
 Submit [[Elasticsearch]] metrics to [[Graphite]]: http://smetj.net/submit-elasticsearch-metrics-to-graphite.html
 
 Fast and Flexible Monitoring with [[StatsD]], [[Graphite]] and Librato: http://red-badger.com/blog/2013/11/04/fast-and-flexible-monitoring-with-statsd-graphite-and-librato/
+
+What do I need to know? http://blog.dataloop.io/2013/10/29/what-do-i-need-to-know/
