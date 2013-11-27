@@ -60,3 +60,7 @@ Unknown
 > Your culture is what you reward.
 
 [Seth Goings](http://twitter.com/sethgoings)
+
+> People who say it cannot be done should not interrupt those who are doing it
+
+George Bernard Shaw
