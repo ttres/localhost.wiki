@@ -77,7 +77,7 @@ Example42@GitHub: https://github.com/example42/puppet-modules
 
 === Modules ===
 
-StdLib: [http://puppetlabs.com/blog/module-of-the-week-puppetlabsstdlib-puppet-labs-standard-library/ part 1], [http://puppetlabs.com/blog/module-of-the-week-puppetlabs-stdlib-puppet-labs-standard-library-part-2/ part 2], [http://puppetlabs.com/blog/module-of-the-week-puppetlabsstdlib-puppetlabs-standard-library-part-3/ part 3] and [http://puppetlabs.com/blog/module-of-the-week-puppetlabs-stdlib-puppet-labs-standard-library-part-4/ part 4]
+StdLib: [http://puppetlabs.com/blog/module-of-the-week-puppetlabsstdlib-puppet-labs-standard-library/ part 1], [http://puppetlabs.com/blog/module-of-the-week-puppetlabs-stdlib-puppet-labs-standard-library-part-2/ part 2], [http://puppetlabs.com/blog/module-of-the-week-puppetlabsstdlib-puppetlabs-standard-library-part-3/ part 3] and [http://puppetlabs.com/blog/module-of-the-week-puppetlabs-stdlib-puppet-labs-standard-library-part-4/ part 4]. [http://puppetlabs.com/blog/learn-about-stdlib Newest article].
 
 [http://puppetlabs.com/blog/module-of-the-week-sazsudo-manage-sudo-configuration/ saz/sudo]: managing  <tt>sudo</tt> configuration; 
 
