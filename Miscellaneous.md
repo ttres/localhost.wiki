@@ -10,4 +10,7 @@ ImmutableServer - http://martinfowler.com/bliki/ImmutableServer.html
 10 sites em português para se aprender de graça: http://meiobit.com/114416/dez-cursos-online-gratuitos-em-portugues/
 
 ## Book writing
-How We Automated Our Ebook Builds With [[Pandoc]] and [[KindleGen]]: How to write an epub book using [[Markdown]]. Essential to new book writers. http://puppetlabs.com/blog/automated-ebook-generation-convert-markdown-epub-mobi-pandoc-kindlegen#sthash.h2Zlymc1.dpuf
+How We Automated Our Ebook Builds With [[Pandoc]] and [[KindleGen]]: How to write an epub book using [[Markdown]]. Essential to new book writers. http://puppetlabs.com/blog/automated-ebook-generation-convert-markdown-epub-mobi-pandoc-kindlegen
+
+## Android
+Why [[Android]] SSL was downgraded from AES256-SHA to RC4-MD5 in late 2010: http://op-co.de/blog/posts/android_ssl_downgrade/
