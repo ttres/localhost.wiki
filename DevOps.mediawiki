@@ -129,5 +129,18 @@ Reinforce Your [[DevOps]] Toolchain with 7 Highly Effective Habits:
 # Put developers on the front line of support.
 http://puppetlabs.com/blog/reinforce-devops-toolchain-7-highly-effective-habits#sthash.4rwnA6kz.dpuf
 
+10 Questions to Avoid a Classical Business War Room Scenario:
+# Is an individual user complaining?
+# Are 'all' users impacted?
+# Is the problem in the application?
+# Is there a problem in the delivery chain?
+# Is one uncritical transaction impacted?
+# Are critical transactions impacted?
+# Is the problem related to bad coding?
+# Does the infrastructure cause an issue?
+# Is the AppServer the issue?
+# Is the problem in the virtual machine?
+http://apmblog.compuware.com/2013/10/30/10-questions-to-avoid-a-classical-business-war-room-scenario/
+
 == Report ==
 2013 State of [[DevOps]] Report: [https://puppetlabs.com/wp-content/uploads/2013/03/2013-state-of-devops-report.pdf pdf], [http://www.javaworld.com/javaworld/jw-03-2013/130326-5-ways-devops-can-help.html analysis]
