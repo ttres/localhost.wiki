@@ -4,3 +4,6 @@ XPDays Kiev: [[Continuous Delivery]] Pipeline With [[Jenkins]], [[Artifactory]] 
 Just add servers: how to run IT tests in parallel on a group of slaves. http://tradeshift.com/blog/just-add-servers/
 
 Backing up your [[Jenkins]] configuration: http://www.holisticqa.com/?p=61
+
+== Plugins ==
+[http://en.wikipedia.org/wiki/Literate_programming Literate] builds: the build configuration is read from a [[Markdown]] file (like README.md). http://developer.cloudbees.com/bin/view/DEV/LiterateBuilds
