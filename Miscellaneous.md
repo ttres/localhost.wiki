@@ -9,6 +9,8 @@ ImmutableServer - http://martinfowler.com/bliki/ImmutableServer.html
 
 10 sites em português para se aprender de graça: http://meiobit.com/114416/dez-cursos-online-gratuitos-em-portugues/
 
+Ops School: http://www.opsschool.org/en/latest/index.html
+
 ## Book writing
 How We Automated Our Ebook Builds With [[Pandoc]] and [[KindleGen]]: How to write an epub book using [[Markdown]]. Essential to new book writers. http://puppetlabs.com/blog/automated-ebook-generation-convert-markdown-epub-mobi-pandoc-kindlegen
 
