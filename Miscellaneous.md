@@ -9,6 +9,8 @@ ImmutableServer - http://martinfowler.com/bliki/ImmutableServer.html
 
 10 sites em português para se aprender de graça: http://meiobit.com/114416/dez-cursos-online-gratuitos-em-portugues/
 
+10 sites e ferramentas online que te ensinam a programar: http://meiobit.com/273608/10-sites-ferramentas-online-ensinam-programar/
+
 Ops School: http://www.opsschool.org/en/latest/index.html
 
 ## Book writing
