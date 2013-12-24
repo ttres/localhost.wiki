@@ -1,0 +1,5 @@
+# Definition
+Red Hat is a GNU/[[Linux]] [distribution](http://en.wikipedia.org/wiki/List_of_Linux_distributions).
+
+# External References
+Yum and repository tools by example: http://sysadvent.blogspot.com.br/2013/12/day-4-yum-and-repository-tools-by.html
