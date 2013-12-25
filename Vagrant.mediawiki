@@ -120,3 +120,5 @@ Usando [[Vagrant]] como ambiente de desenvolvimento [[Ruby]] (pt_BR): https://ww
 Building [[Vagrant]] machines with [[Packer]]: http://blog.codeship.io/2013/11/07/building-vagrant-machines-with-packer.html
 
 Creating an [[OS X]] base box for [[Vagrant]] with [[Packer]]: http://grahamgilbert.com/blog/2013/08/23/creating-an-os-x-base-box-for-vagrant-with-packer/
+
+[[Vagrant]] vsftp and other tricks: suggests Vagrant aliases, Bash functions for logging, package caching, [[Puppet]] (master and client) integration. http://ttboj.wordpress.com/2013/12/21/vagrant-vsftp-and-other-tricks/
