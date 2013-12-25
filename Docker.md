@@ -6,3 +6,5 @@ Home Page: http://www.docker.io/
 
 ## Articles and posts
 Can Containers and Configuration Management Co-exist? http://puppetlabs.com/blog/can-containers-and-configuration-management-co-exist
+
+Building [[Puppet]]-based applications inside [[Docker]]: http://www.kartar.net/2013/12/building-puppet-apps-inside-docker/
