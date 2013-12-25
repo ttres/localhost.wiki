@@ -211,5 +211,7 @@ Local [[Puppet]] Development with [[Geppetto]] and [[VMware]]: (it's possible to
 
 New [[Puppet]] 3 [[Weblogic]] provisioning module: http://technology.amis.nl/2013/11/24/new-puppet-3-weblogic-provisioning-module/
 
+[[Puppet]] performance troubleshooting: using the built-in profiler in standalone puppet apply: http://mattiasgeniar.be/2013/12/24/puppet-performance-troubleshooting-using-the-built-in-profiler-in-standalone-puppet-apply/
+
 === Troubleshooting ===
 Resolving DNS Issues: [[Puppet]] Enterprise relies on having working DNS services. If you’ve installed [[Puppet]] Enterprise on a machine or two, and you find yourself staring at some alarming pink text, you probably have an issue with name resolution in your environment. http://puppetlabs.com/blog/resolving-dns-issues
