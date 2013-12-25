@@ -51,6 +51,8 @@ shUnit2 - xUnit based unit testing for Unix shell scripts. http://code.google.co
 
 SHML: is a shell framework for working with ANSI colors, special characters and more. https://github.com/odb/shml
 
+Bash: [http://mywiki.wooledge.org/BashGuide guide] and [http://mywiki.wooledge.org/BashFAQ FAQ]
+
 == Printing ==
 OpenPrinting: http://www.linuxfoundation.org/collaborate/workgroups/openprinting
 
