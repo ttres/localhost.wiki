@@ -14,6 +14,8 @@ Filesystem Hierarchy Standard: This standard consists of a set of requirements a
 == Packaging ==
 The Security Benefits of RPM Packaging: RPM Package Manager (RPM) was created to deliver software to workstations and servers. Besides being an efficient software delivery mechanism, RPM also provides security features that assist system administrators with managing their software and trusting the code that is going into their infrastructure. http://developerblog.redhat.com/2013/04/25/the-security-benefits-of-rpm-packaging/
 
+Software Packaging Best Practices: http://puppetlabs.com/blog/software-packaging-best-practices
+
 == Power ==
 Improve power usage/battery life in [[Linux]] with TLP: http://www.webupd8.org/2013/04/improve-power-usage-battery-life-in.html
 
