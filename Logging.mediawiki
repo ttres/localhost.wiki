@@ -18,3 +18,5 @@ Shipping some logs: http://sysadvent.blogspot.com/2011/12/day-16-shipping-some-l
 Top Performance Mistakes when moving from Test to Production: Excessive [[Logging]]: http://blog.dynatrace.com/2012/08/01/top-performance-mistakes-when-moving-from-test-to-production-excessive-logging/
 
 The 10 Commandments of [[Logging]]: http://www.masterzen.fr/2013/01/13/the-10-commandments-of-logging/
+
+The Log: What every software engineer should know about real-time data's unifying abstraction. http://engineering.linkedin.com/distributed-systems/log-what-every-software-engineer-should-know-about-real-time-datas-unifying
