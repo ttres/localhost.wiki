@@ -19,6 +19,8 @@ List of resources and tutorials: http://blog.andreas-haerter.com/2012/02/05/how-
 Comparison of open source configuration management software: http://en.wikipedia.org/wiki/Comparison_of_open_source_configuration_management_software
 
 [[Puppet]] Best Practices: http://www.puppetbestpractices.com/
+
+Review: [[Puppet]] vs. [[Chef]] vs. [[Ansible]] vs. [[Salt]]: http://www.infoworld.com/print/231308
 === Books ===
 
 [[Puppet]] CookBook: http://www.puppetcookbook.com/ (A collection of task oriented solutions in Puppet) 
