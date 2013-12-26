@@ -8,3 +8,5 @@ Home Page: http://www.docker.io/
 Can Containers and Configuration Management Co-exist? http://puppetlabs.com/blog/can-containers-and-configuration-management-co-exist
 
 Building [[Puppet]]-based applications inside [[Docker]]: http://www.kartar.net/2013/12/building-puppet-apps-inside-docker/
+
+[[Continuous Delivery]] with [[Docker]] and [[Jenkins]]: [part 1](http://blog.howareyou.com/post/62157486858/continuous-delivery-with-docker-and-jenkins-part-i)
