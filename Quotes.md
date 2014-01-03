@@ -15,6 +15,10 @@ My favourites, interesting quotes.
 
 [Augusto Campos](http://twitter.com/augustocc)
 
+> 'Loteria' é o nome do imposto cobrado de quem não tem conhecimentos em probabilidade.
+
+[Piadas Nerds](http://twitter.com/PiadasNerds)
+
 ## Technology
 > If you can’t automate it, don’t do it
 
