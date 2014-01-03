@@ -215,5 +215,7 @@ New [[Puppet]] 3 [[Weblogic]] provisioning module: http://technology.amis.nl/201
 
 [[Puppet]] performance troubleshooting: using the built-in profiler in standalone puppet apply: http://mattiasgeniar.be/2013/12/24/puppet-performance-troubleshooting-using-the-built-in-profiler-in-standalone-puppet-apply/
 
+Getting Started Testing Your [[Puppet]] Modules: http://sysadvent.blogspot.com.br/2013/12/day-22-getting-started-testing-your.html
+
 === Troubleshooting ===
 Resolving DNS Issues: [[Puppet]] Enterprise relies on having working DNS services. If you’ve installed [[Puppet]] Enterprise on a machine or two, and you find yourself staring at some alarming pink text, you probably have an issue with name resolution in your environment. http://puppetlabs.com/blog/resolving-dns-issues
