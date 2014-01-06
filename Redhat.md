@@ -3,3 +3,9 @@ Red Hat is a GNU/[[Linux]] [distribution](http://en.wikipedia.org/wiki/List_of_L
 
 # External References
 Yum and repository tools by example: http://sysadvent.blogspot.com.br/2013/12/day-4-yum-and-repository-tools-by.html
+
+# Tips
+## RPM commands
+> rpm -qa --queryformat "%{NAME} %{INSTALLTIME:date}\n" | grep "Nov 2011"
+
+In RPM, determine which packages where installed in Nov 2011.
