@@ -61,7 +61,7 @@ end
 
 [[Java]] API: https://github.com/guigarage/vagrant-binding
 
-[Boot2Docker](https://github.com/steeve/boot2docker) [[Vagrant]] box: If you work solely with [[Docker]], this box lets you keep your [[Vagrant]] workflow and work in the most minimal [[Docker]] environment possible. https://github.com/mitchellh/boot2docker-vagrant-box
+[https://github.com/steeve/boot2docker Boot2Docker] [[Vagrant]] box: If you work solely with [[Docker]], this box lets you keep your [[Vagrant]] workflow and work in the most minimal [[Docker]] environment possible. https://github.com/mitchellh/boot2docker-vagrant-box
 
 == Books ==
 [[Vagrant]]: Up and Running. http://shop.oreilly.com/product/0636920026358.do
