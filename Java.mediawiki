@@ -18,6 +18,8 @@ Tuning [[Java]] Virtual Machines: The [[Java]] virtual machine ([[JVM]]) is a vi
 
 Calculating the size of [[Java]] Collections: This post is a simple case study demonstrating how the standard [[Java]] Collections are consuming memory. http://plumbr.eu/blog/calculating-the-size-of-java-collections
 
+The Exceptional Performance of Lil' Exception: http://shipilev.net/blog/2014/exceptional-performance/
+
 == Charsets ==
 The Policeman’s Horror: Default Locales, Default Charsets, and Default Timezones: http://blog.thetaphi.de/2012/07/default-locales-default-charsets-and.html ([https://code.google.com/p/forbidden-apis/ tool])
 
