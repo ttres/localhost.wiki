@@ -7,6 +7,8 @@ Home Page: http://www.docker.io/
 ## Tools
 [Boot2Docker](https://github.com/steeve/boot2docker) [[Vagrant]] box: If you work solely with [[Docker]], this box lets you keep your [[Vagrant]] workflow and work in the most minimal [[Docker]] environment possible. https://github.com/mitchellh/boot2docker-vagrant-box
 
+[[Docker]] [[Puppet]] Module: http://forge.puppetlabs.com/garethr/docker
+
 ## Articles and posts
 Can Containers and Configuration Management Co-exist? http://puppetlabs.com/blog/can-containers-and-configuration-management-co-exist
 
