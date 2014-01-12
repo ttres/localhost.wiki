@@ -38,6 +38,15 @@ Cheat Sheet (dinâmico; clicando nas áreas é possível visualizar os comandos 
 
 Comparação com outros [[SCV]] ([[Mercurial]], [[Baazar]], [[SVN]] e [[Perforce]]): http://whygitisbetterthanx.com/# 
 
+== Web providers ==
+=== GitHub ===
+Home page: https://github.com
+
+=== Gitorious ===
+Home page: https://gitorious.org/
+
+[[Docker]] image: [https://gitorious.org/gitorious/gitorious-docker source] and [https://index.docker.io/u/gitorious/gitorious/ package]
+
 == Tutorials  ==
 
 Por Lars Vogel: http://www.vogella.de/articles/Git/article.html 
