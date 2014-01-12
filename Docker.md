@@ -12,9 +12,13 @@ Docker Index: https://index.docker.io/
 
 [[Docker]] [[Puppet]] Module: http://forge.puppetlabs.com/garethr/docker
 
+Shipyard: a web-UI for [[Docker]]. [Main page](http://shipyard-project.com/), [GitHub project](https://github.com/shipyard/shipyard)
+
 ## Articles and posts
 Can Containers and Configuration Management Co-exist? http://puppetlabs.com/blog/can-containers-and-configuration-management-co-exist
 
 Building [[Puppet]]-based applications inside [[Docker]]: http://www.kartar.net/2013/12/building-puppet-apps-inside-docker/
 
 [[Continuous Delivery]] with [[Docker]] and [[Jenkins]]: [part 1](http://blog.howareyou.com/post/62157486858/continuous-delivery-with-docker-and-jenkins-part-i)
+
+[[Continuous Integration]] Using [[Docker]]: http://www.activestate.com/blog/2014/01/using-docker-run-ruby-rspec-ci-jenkins
