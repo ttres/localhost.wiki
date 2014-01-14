@@ -16,3 +16,5 @@ Using [[Linux]] in a [[Windows]] world: Interacting with [[Windows]] resources a
 [[Puppet]] on Microsoft [[Windows]]: https://projects.puppetlabs.com/projects/puppet/wiki/Puppet_Windows 
 
 [[Puppet]] on [[Windows]]: [part 1](http://www.liamjbennett.me/blog/2013/10/06/puppet-on-windows-part-1/)
+
+Bootstrapping [[Windows]] Servers With [[Puppet]]: http://www.masterzen.fr/2014/01/11/bootstrapping-windows-servers-with-puppet/
