@@ -22,3 +22,5 @@ Building [[Puppet]]-based applications inside [[Docker]]: http://www.kartar.net/
 [[Continuous Delivery]] with [[Docker]] and [[Jenkins]]: [part 1](http://blog.howareyou.com/post/62157486858/continuous-delivery-with-docker-and-jenkins-part-i)
 
 [[Continuous Integration]] Using [[Docker]]: http://www.activestate.com/blog/2014/01/using-docker-run-ruby-rspec-ci-jenkins
+
+[[Docker]] support into [[Packer]]: https://news.ycombinator.com/item?id=7067648
