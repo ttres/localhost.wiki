@@ -224,5 +224,7 @@ Getting Started Testing Your [[Puppet]] Modules: http://sysadvent.blogspot.com.b
 
 Infrastructure as Code - Automation Is Not Enough: http://kief.com/infrastructure-as-code-versus-automation.html
 
+[[Puppet]] and [[LDAP]] Integration: https://sites.google.com/site/tfsidc/puppet-and-ldap-integration
+
 === Troubleshooting ===
 Resolving DNS Issues: [[Puppet]] Enterprise relies on having working DNS services. If you’ve installed [[Puppet]] Enterprise on a machine or two, and you find yourself staring at some alarming pink text, you probably have an issue with name resolution in your environment. http://puppetlabs.com/blog/resolving-dns-issues
