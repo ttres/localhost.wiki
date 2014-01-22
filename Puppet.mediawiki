@@ -62,6 +62,8 @@ Running [[Puppet]] on [[AIX]] ('''old'''): https://projects.puppetlabs.com/proje
 ==== Solaris ====
 Running [[Puppet]] on [[Solaris]]: http://projects.puppetlabs.com/projects/puppet/wiki/Puppet_Solaris
 
+Securing [[CentOS]] and [[Solaris]] 11 with [[Puppet]]: http://www.tokiwinter.com/securing-centos-and-solaris-11-with-puppet/
+
 ==== Windows ====
 [[Puppet]] on Microsoft [[Windows]]: https://projects.puppetlabs.com/projects/puppet/wiki/Puppet_Windows 
 
