@@ -18,3 +18,6 @@ How We Automated Our Ebook Builds With [[Pandoc]] and [[KindleGen]]: How to writ
 
 ## Android
 Why [[Android]] SSL was downgraded from AES256-SHA to RC4-MD5 in late 2010: http://op-co.de/blog/posts/android_ssl_downgrade/
+
+## Methodology
+The Twelve-Factor App: methodology to build software-as-a-service apps. http://12factor.net/
