@@ -1,5 +1,6 @@
 == Definition ==
-'''DevOps''' é um movimento iniciado na Europa por administradores de sistemas que acreditam que "é hora de parar de jogar dinheiro fora, é hora de começar a disponibilizar software de qualidade e de construir softwares que possam crescer decentemente". 
+''The term '''DevOps''' typically refers to the emerging professional movement that advocates a collaborative working relationship between Development and IT Operations , resulting in the fast flow of planned work (i.e., high deploy rates) while simultaneously increasing the reliability, stability, resilience and security of the production environment.''
+[http://www.realgenekim.me/ Gene Kim]
 
 '''DevOps''' não é um cargo, não é uma função, mas sim uma prática, uma atitude. '''DevOps''' prega que as equipes de desenvolvimento, testes e operações devem trabalhar em conjunto, unidas, com o mesmo objetivo (agregar valor aos clientes e entregar ''software'' que funciona bem). 
 
