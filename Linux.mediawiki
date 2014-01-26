@@ -55,6 +55,8 @@ SHML: is a shell framework for working with ANSI colors, special characters and 
 
 Bash: [http://mywiki.wooledge.org/BashGuide guide] and [http://mywiki.wooledge.org/BashFAQ FAQ]
 
+Bash Shell PS1: 10 Examples to Make Your Linux Prompt like Angelina Jolie: http://www.thegeekstuff.com/2008/09/bash-shell-ps1-10-examples-to-make-your-linux-prompt-like-angelina-jolie/
+
 == Printing ==
 OpenPrinting: http://www.linuxfoundation.org/collaborate/workgroups/openprinting
 
