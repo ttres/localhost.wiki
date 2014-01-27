@@ -15,6 +15,8 @@ Using [[Linux]] in a [[Windows]] world: Interacting with [[Windows]] resources a
 
 [[DevOps]] on [[Windows]]: http://www.devopsonwindows.com/
 
+Setting up the Perfect [[Git]] Command Line Environment on [[Windows]]: http://www.woodwardweb.com/git/setting_up_the.html
+
 ###Puppet
 [[Puppet]] on Microsoft [[Windows]]: https://projects.puppetlabs.com/projects/puppet/wiki/Puppet_Windows 
 
