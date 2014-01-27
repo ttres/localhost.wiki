@@ -93,6 +93,30 @@ StdLib: [http://puppetlabs.com/blog/module-of-the-week-puppetlabsstdlib-puppet-l
 [http://projects.puppetlabs.com/projects/hiera/ Hiera]: ''A simple pluggable Hierarchical Database''
 === Virtual Machines to use Puppet ===
 Official [[Puppet]] Labs repository: http://puppet-vagrant-boxes.puppetlabs.com/
+
+=== Tests ===
+[[Puppet]] [[Testes Unitários|unit testing]] like a pro: http://jedi.be/blog/2011/12/05/puppet-unit-testing-like-a-pro/ 
+
+Verifying [[Puppet]]: Checking Syntax and Writing Automated Tests: http://puppetlabs.com/blog/verifying-puppet-checking-syntax-and-writing-automated-tests/ 
+
+Test Driven Infrastructure with [[Vagrant]], [[Puppet]] and [[Guard]]: http://www.jedi.be/blog/2011/12/13/testdriven-infrastructure-with-vagrant-puppet-guard/ 
+
+Automated virtual test-environments with [[Vagrant]] and [[Puppet]]: http://blog.codecentric.de/en/2012/02/automated-virtual-test-environments-with-vagrant-and-puppet/ 
+
+Automatically Test Your [[Puppet]] Modules With [[Rspec-puppet]], [[Puppet-lint]] And Travis CI: http://bombasticmonkey.com/2012/03/02/automatically-test-your-puppet-modules-with-travis-ci/ 
+
+Testing [[Puppet]] runs with [[Puppi]]: http://www.example42.com/?q=node/27 
+
+[[TDD|Test Driven Development]] with [[Puppet]]: http://puppetlabs.com/blog/test-driven-development-with-puppet/ 
+
+Testing [[Puppet]] code in the Puppet Playground (with [[Vagrant]]): https://puppetlabs.com/blog/testing-puppet-code-in-the-puppet-playground/
+
+Stronger [[DevOps]] Culture with [[Puppet]] and [[Vagrant]]: simple tips about using Vagrant to test Puppet modules. https://puppetlabs.com/blog/stronger-devops-culture-with-puppet-and-vagrant/
+
+Getting Started Testing Your [[Puppet]] Modules: http://sysadvent.blogspot.com.br/2013/12/day-22-getting-started-testing-your.html
+
+Code Coverage for [[Puppet]] Modules: http://www.morethanseven.net/2014/01/25/code-coverage-for-puppet-modules/
+
 === Articles and posts ===
 Introduction to [[Puppet]]: http://davidwinter.me/articles/2012/03/04/introduction-to-puppet/ 
 
@@ -106,8 +130,6 @@ Introduction to [[Puppet]]: http://davidwinter.me/articles/2012/03/04/introducti
 
 [[Puppet]] versioning like a pro: http://jedi.be/blog/2011/12/05/puppet-versioning-like-a-pro/ 
 
-[[Puppet]] [[Testes Unitários|unit testing]] like a pro: http://jedi.be/blog/2011/12/05/puppet-unit-testing-like-a-pro/ 
-
 [[Puppet]], Parameterized classes .vs. Definitions: http://www.craigdunn.org/2011/09/puppet-parameterized-classes-vs-definitions/ 
 
 Inside [[Puppet]]: About Determinism: http://puppetlabs.com/blog/inside-puppet-about-determinism/ 
@@ -115,8 +137,6 @@ Inside [[Puppet]]: About Determinism: http://puppetlabs.com/blog/inside-puppet-a
 Stop Writing [[Puppet]] Modules That Suck: http://bombasticmonkey.com/2011/12/27/stop-writing-puppet-modules-that-suck/ 
 
 8 reasons to implement Configuration Management using [[Puppet]]: http://tribily.com/blog/2011/12/07/8-reasons-implement-configuration-management-using-puppet 
-
-Verifying [[Puppet]]: Checking Syntax and Writing Automated Tests: http://puppetlabs.com/blog/verifying-puppet-checking-syntax-and-writing-automated-tests/ 
 
 The Problem with Separating Data from [[Puppet]] Code: http://puppetlabs.com/blog/the-problem-with-separating-data-from-puppet-code/ 
 
@@ -136,17 +156,11 @@ Setup your devops playground with [[Puppet]], [[Vagrant]] &amp; co: http://blog.
 
 Automated virtual test-environments with [[Vagrant]] and [[Puppet]]: http://blog.codecentric.de/en/2012/02/automated-virtual-test-environments-with-vagrant-and-puppet/ 
 
-Automatically Test Your [[Puppet]] Modules With [[Rspec-puppet]], [[Puppet-lint]] And Travis CI: http://bombasticmonkey.com/2012/03/02/automatically-test-your-puppet-modules-with-travis-ci/ 
-
-Testing [[Puppet]] runs with [[Puppi]]: http://www.example42.com/?q=node/27 
-
 Reusability in Configuration Management Systems: http://blog.nistu.de/2012/03/04/reusability-in-configuration-management-systems/ 
 
 Getting [[Puppet]] Stats into [[Graphite]]: http://blog.mague.com/?p=348 
 
 [[Puppet]] Internals: The Compiler: http://www.masterzen.fr/2012/03/17/puppet-internals-the-compiler/ 
-
-[[TDD|Test Driven Development]] with [[Puppet]]: http://puppetlabs.com/blog/test-driven-development-with-puppet/ 
 
 Advanced Firewall Manipulation Using [[Puppet]] ([[Iptables]]): http://alexcline.net/2012/03/16/advanced-firewall-manipulation-using-puppet/ 
 
