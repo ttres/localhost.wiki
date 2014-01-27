@@ -1,10 +1,19 @@
-= Descrição =
+= Description =
 O '''Eclipse''' é um ambiente de desenvolvimento completo, de código fonte aberto, nascido para a programação [[Java]]. Com sua arquitetura de [[Plugins|plug-ins]] pode ser estendido para trabalhar com qualquer outra coisa, como outras linguagens de programação ou edição de arquivos específicos.<br> 
 
-= Histórico =
+= History =
 O '''Eclipse''' nasceu dentro dos laboratórios de uma empresa chamada OTI, que foi comprada pela [[IBM]], partindo de idéias que existiam nos ambientes de desenvolvimento [[SmallTalk]] desenvolvidos pela mesma empresa. 
 
 O '''Eclipse''' é o substituto do [[VisualAge]], que era a [[IDE]] oficial da [[IBM]] para programação [[Java]]. 
+
+= Most used plugins =
+ShellEd is a superb shell script editor for [[Eclipse]]. The benefits of this plugin are the integration of man page information for content assist/hover help and the ability to run your project's shell scripts without leaving [[Eclipse]]. http://sourceforge.net/projects/shelled/
+
+[[Geppetto]] is an integrated set of tools aimed to simplify the process of developing and consuming [[Puppet]] modules and manifests. http://puppetlabs.github.io/geppetto/. Update site: [http://geppetto-updates.puppetlabs.com/4.x 4.x]
+
+[[Mylyn]] is the task and application lifecycle management (ALM) framework for [[Eclipse]]. http://www.eclipse.org/mylyn/
+
+PyDev is a [[Python]] IDE for [[Eclipse]], which may be used in Python, Jython and IronPython development. http://pydev.org/. Update site: http://pydev.org/updates
 
 = Referências externas =
 Página oficial: http://www.eclipse.org<br> 
