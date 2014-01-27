@@ -123,3 +123,5 @@ The Art of the [[Git]]/[[Gerrit]] Commit at [[Eclipse]]: http://waynebeaton.word
 How to [[GitHub]]: Fork, Branch, Track, Squash and Pull Request. This guide will teach you how to properly contribute to open source projects on [[GitHub]]. http://gun.io/blog/how-to-github-fork-branch-and-pull-request/
 
 14 Tips for [[Git]] Giddiness in 2014: http://sysadvent.blogspot.com.br/2013/12/day-3-14-tips-for-git-giddiness-in-2014.html
+
+Setting up the Perfect [[Git]] Command Line Environment on [[Windows]]: http://www.woodwardweb.com/git/setting_up_the.html
