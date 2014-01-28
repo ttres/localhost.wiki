@@ -63,6 +63,8 @@ OpenPrinting: http://www.linuxfoundation.org/collaborate/workgroups/openprinting
 == Troubleshooting ==
 First 5 Minutes Troubleshooting A Server: http://devo.ps/blog/2013/03/06/troubleshooting-5minutes-on-a-yet-unknown-box.html
 
+Using the <tt>/proc</tt> Filesystem to Examine Your [[Linux]] Inner Working: http://www.maketecheasier.com/proc-filesystem-examine-linux-inner-working
+
 == Training and Certifications ==
 Learn Linux, 101: A roadmap for LPIC-1: http://www.ibm.com/developerworks/linux/library/l-lpic1-v3-map/index.html
 
