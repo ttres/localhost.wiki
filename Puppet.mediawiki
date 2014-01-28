@@ -244,5 +244,7 @@ Infrastructure as Code - Automation Is Not Enough: http://kief.com/infrastructur
 
 Building [[Puppet]]-Based Applications Inside [[Docker]]: http://puppetlabs.com/blog/building-puppet-based-applications-inside-docker
 
+[[Puppet]], separando dados do código com extlookup e [[Hiera]] (pt_BR): http://gutocarvalho.net/octopress/2014/01/25/puppet-separando-dados-do-codigo-com-extlookup-e-hiera/
+
 === Troubleshooting ===
 Resolving DNS Issues: [[Puppet]] Enterprise relies on having working DNS services. If you’ve installed [[Puppet]] Enterprise on a machine or two, and you find yourself staring at some alarming pink text, you probably have an issue with name resolution in your environment. http://puppetlabs.com/blog/resolving-dns-issues
