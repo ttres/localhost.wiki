@@ -242,5 +242,7 @@ Infrastructure as Code - Automation Is Not Enough: http://kief.com/infrastructur
 
 [[PKI]] with [[Puppet]]: http://tehlose.wordpress.com/2011/06/23/pki-with-puppet/
 
+Building [[Puppet]]-Based Applications Inside [[Docker]]: http://puppetlabs.com/blog/building-puppet-based-applications-inside-docker
+
 === Troubleshooting ===
 Resolving DNS Issues: [[Puppet]] Enterprise relies on having working DNS services. If you’ve installed [[Puppet]] Enterprise on a machine or two, and you find yourself staring at some alarming pink text, you probably have an issue with name resolution in your environment. http://puppetlabs.com/blog/resolving-dns-issues
