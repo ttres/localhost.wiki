@@ -24,3 +24,5 @@ Building [[Puppet]]-based applications inside [[Docker]]: http://www.kartar.net/
 [[Continuous Integration]] Using [[Docker]]: http://www.activestate.com/blog/2014/01/using-docker-run-ruby-rspec-ci-jenkins
 
 [[Docker]] support into [[Packer]]: https://news.ycombinator.com/item?id=7067648
+
+Building [[Puppet]]-Based Applications Inside [[Docker]]: http://puppetlabs.com/blog/building-puppet-based-applications-inside-docker
