@@ -39,3 +39,5 @@ HotSpot [[JVM]] garbage collection options cheat sheet: http://blog.ragozin.info
 == Utilitaries APIs ==
 
 AssertJ: Fluent assertions for [[Java]]. http://joel-costigliola.github.io/assertj/index.html
+
+Feature Flipping 4 [[Java]]: http://ff4j.org/
