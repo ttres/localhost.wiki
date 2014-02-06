@@ -23,3 +23,5 @@ Setting up the Perfect [[Git]] Command Line Environment on [[Windows]]: http://w
 [[Puppet]] on [[Windows]]: [part 1](http://www.liamjbennett.me/blog/2013/10/06/puppet-on-windows-part-1/) and [part 2](http://www.liamjbennett.me/blog/2013/12/11/puppet-on-windows-part-2/)
 
 Bootstrapping [[Windows]] Servers With [[Puppet]]: http://www.masterzen.fr/2014/01/11/bootstrapping-windows-servers-with-puppet/
+
+Managing [[Windows]] with [[Puppet]]: http://puppetlabs.com/blog/managing-windows-puppet
