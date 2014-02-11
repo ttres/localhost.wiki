@@ -15,6 +15,8 @@ ShellEd is a superb shell script editor for [[Eclipse]]. The benefits of this pl
 
 PyDev is a [[Python]] IDE for [[Eclipse]], which may be used in Python, Jython and IronPython development. http://pydev.org/. Update site: http://pydev.org/updates
 
+[[Apache]] Directory Studio is a LDAP viewer and editor. Update site: http://directory.apache.org/studio/update/2.x/
+
 = Referências externas =
 Página oficial: http://www.eclipse.org<br> 
 
