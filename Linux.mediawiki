@@ -33,6 +33,8 @@ Steganography Made Easy in [[Linux]]: http://how-to.linuxcareer.com/steganograph
 
 Speed Up SSH by Reusing Connections: Establishing a new SSH connection usually takes only a few seconds, but if you're connecting to a server multiple times in succession the overhead starts to add up. http://puppetlabs.com/blog/speed-up-ssh-by-reusing-connections
 
+Translating user security for [[PCI]] compliance into configs: http://annaken.blogspot.com.br/2014/01/translating-user-security-for-pci.html
+
 === Tools ===
 Truecrypt: http://www.truecrypt.org/
 
