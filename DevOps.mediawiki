@@ -11,6 +11,8 @@
 *[[Testes de Software|testes]] automatizados (todos os níveis) 
 *[[Continuous Delivery]]
 
+<img alt="Hierarchy of DevOps needs" class="fit" src="https://s3.amazonaws.com/ksr/assets/001/576/294/b3cd9aef4268dd760bef7c904ba4ac79_large.png?1391017049">
+
 == External References ==
 === Twitter ===
 [https://twitter.com/RealGeneKim @RealGeneKim]: Gene Kim
