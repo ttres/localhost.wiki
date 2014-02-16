@@ -16,6 +16,8 @@ The Security Benefits of RPM Packaging: RPM Package Manager (RPM) was created to
 
 Software Packaging Best Practices: http://puppetlabs.com/blog/software-packaging-best-practices
 
+PRM (Package Repository Manager): an Operating System independent Package Repository tool. It allows you to quickly build [[Debian]] and [[RedHat|Yum]] Package Repositories. PRM supports Repository syncing to DreamObjects. https://github.com/dnbert/prm
+
 == Power ==
 Improve power usage/battery life in [[Linux]] with TLP: http://www.webupd8.org/2013/04/improve-power-usage-battery-life-in.html
 
