@@ -23,6 +23,9 @@
 
 [https://twitter.com/patrickdebois @patrickdebois]: Patrick Debois
 === Books ===
+
+[http://www.amazon.com/exec/obidos/ASIN/0975568612/starturevolu-20 The Visible Ops Handbook]
+
 [http://itrevolution.com/books/novel/ The Phoenix Project: A Novel About IT, DevOps, and Helping Your Business Win]
 
 [[DevOps]] reading list: http://www.goodreads.com/list/show/30720.DevOps_Reading_List
@@ -144,6 +147,8 @@ http://puppetlabs.com/blog/reinforce-devops-toolchain-7-highly-effective-habits#
 # Is the AppServer the issue?
 # Is the problem in the virtual machine?
 http://apmblog.compuware.com/2013/10/30/10-questions-to-avoid-a-classical-business-war-room-scenario/
+
+Why Every Company Needs A [[DevOps]] Team Now: http://www.feld.com/wp/archives/2013/07/why-every-company-needs-a-devops-team-now.html
 
 == Report ==
 2013 State of [[DevOps]] Report: [https://puppetlabs.com/wp-content/uploads/2013/03/2013-state-of-devops-report.pdf pdf], [http://www.javaworld.com/javaworld/jw-03-2013/130326-5-ways-devops-can-help.html analysis]
