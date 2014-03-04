@@ -8,3 +8,5 @@ Home page: http://thucydides.info/
 A closer look on [[Thucydides]]: http://fruzenshtein.com/a-closer-look-on-thucydides/
 
 [[Thucydides]] infra setup: [part 1](http://fruzenshtein.com/thucydides-maven-setup/)
+
+[[Thucydides]]+[[JBehave]]+[[Maven]] Run Tests in Parallel: http://mdolinin.github.io/blog/2014/01/17/thucydides-plus-jbehave-plus-maven-run-tests-in-parallel/
