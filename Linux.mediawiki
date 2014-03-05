@@ -37,6 +37,8 @@ Speed Up SSH by Reusing Connections: Establishing a new SSH connection usually t
 
 Translating user security for [[PCI]] compliance into configs: http://annaken.blogspot.com.br/2014/01/translating-user-security-for-pci.html
 
+Security/Server Side TLS: https://wiki.mozilla.org/Security/Server_Side_TLS
+
 === Tools ===
 Truecrypt: http://www.truecrypt.org/
 
