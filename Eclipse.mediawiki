@@ -27,6 +27,8 @@ My Top 10 Tips on how to be more productive with the [[Eclipse]] IDE: http://ecl
 
 10 Tips for using the [[Eclipse]] Memory Analyzer: http://eclipsesource.com/blogs/2013/01/21/10-tips-for-using-the-eclipse-memory-analyzer/
 
+Hosting your [[Eclipse]] update site (P2) on Bintray.com: http://blog.bintray.com/2014/03/11/hosting-your-eclipse-update-site-p2-on-bintray-com/
+
 = Troubleshooting =
 '''Como resolver o problema do Browser (XPCOM error) no Linux'''
 
