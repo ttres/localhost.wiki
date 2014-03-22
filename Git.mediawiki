@@ -127,3 +127,6 @@ How to [[GitHub]]: Fork, Branch, Track, Squash and Pull Request. This guide will
 Setting up the Perfect [[Git]] Command Line Environment on [[Windows]]: http://www.woodwardweb.com/git/setting_up_the.html
 
 [[Puppet]]-[[Git]]-hooks: https://github.com/drwahl/puppet-git-hooks
+
+== Funny ==
+[[Git]] debbuging flowchart: http://t.co/WFGPDefaKy
