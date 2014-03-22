@@ -26,3 +26,7 @@ Building [[Puppet]]-based applications inside [[Docker]]: http://www.kartar.net/
 [[Docker]] support into [[Packer]]: https://news.ycombinator.com/item?id=7067648
 
 Building [[Puppet]]-Based Applications Inside [[Docker]]: http://puppetlabs.com/blog/building-puppet-based-applications-inside-docker
+
+[[Docker]] Log Management Using Fluentd: http://jasonwilder.com/blog/2014/03/17/docker-log-management-using-fluentd/
+
+[[Docker]] ecosystem mapped out: http://allthingsplatforms.com/platforms/docker-ecosystem-mapped-out/
