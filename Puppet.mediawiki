@@ -255,4 +255,6 @@ Official troubleshooting: http://docs.puppetlabs.com/guides/troubleshooting.html
 
 Resolving DNS Issues: [[Puppet]] Enterprise relies on having working DNS services. If you’ve installed [[Puppet]] Enterprise on a machine or two, and you find yourself staring at some alarming pink text, you probably have an issue with name resolution in your environment. http://puppetlabs.com/blog/resolving-dns-issues
 
+Class Containment in [[Puppet]]: http://puppetlabs.com/blog/class-containment-puppet
+
 [[Puppet]] errors explained: http://bitcube.co.uk/content/puppet-errors-explained
