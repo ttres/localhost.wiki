@@ -250,6 +250,8 @@ Building [[Puppet]]-Based Applications Inside [[Docker]]: http://puppetlabs.com/
 
 [[Puppet]], separando dados do código com extlookup e [[Hiera]] (pt_BR): http://gutocarvalho.net/octopress/2014/01/25/puppet-separando-dados-do-codigo-com-extlookup-e-hiera/
 
+Managing Files with [[Puppet]]: http://www.puppetize.it/
+
 === Troubleshooting ===
 Official troubleshooting: http://docs.puppetlabs.com/guides/troubleshooting.html
 
