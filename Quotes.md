@@ -52,6 +52,10 @@ Unknown
 
 [Damon Edwards](https://twitter.com/damonedwards)
 
+> The object isn't to do [[DevOps]], it's to be in that wonderful state which makes [[DevOps]] inevitable.
+
+Robert Henri
+
 ## General
 > Productivity reaches zero when we spend 100% of our time fixing things that should not be broken.
 
