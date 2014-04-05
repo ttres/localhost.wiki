@@ -63,6 +63,8 @@ Bash: [http://mywiki.wooledge.org/BashGuide guide] and [http://mywiki.wooledge.o
 
 Bash Shell PS1: 10 Examples to Make Your Linux Prompt like Angelina Jolie: http://www.thegeekstuff.com/2008/09/bash-shell-ps1-10-examples-to-make-your-linux-prompt-like-angelina-jolie/
 
+JSON.sh: a pipeable JSON parser written in Bash. https://github.com/dominictarr/JSON.sh
+
 == Printing ==
 OpenPrinting: http://www.linuxfoundation.org/collaborate/workgroups/openprinting
 
