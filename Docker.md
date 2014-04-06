@@ -14,6 +14,10 @@ Docker Index: https://index.docker.io/
 
 Shipyard: a web-UI for [[Docker]]. [Main page](http://shipyard-project.com/), [GitHub project](https://github.com/shipyard/shipyard)
 
+[[Maven]] plugin for [[Docker]]: https://github.com/bibryam/docker-maven-plugin
+
+[[MCollective]] [[Docker]] agent: https://github.com/aschmidt75/mcollective-docker-agent
+
 ## Articles and posts
 Can Containers and Configuration Management Co-exist? http://puppetlabs.com/blog/can-containers-and-configuration-management-co-exist
 
