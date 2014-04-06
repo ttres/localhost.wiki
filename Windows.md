@@ -5,6 +5,8 @@ It's a proprietary operational system that I use sometimes.
 ## VM/Images
 Modern.IE: Free Windows+IE virtualized images for web site testing. http://www.modern.ie/en-us/virtualization-tools
 
+Official [[Vagrant]] [[Windows]] box: http://vagrantbox.msopentech.com/
+
 ## Tips
 MD5/SHA1 checksum: http://www.microsoft.com/en-us/download/details.aspx?id=11533
 
