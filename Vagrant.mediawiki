@@ -29,6 +29,8 @@ Official [[Ubuntu]] repository: http://cloud-images.ubuntu.com/vagrant/
 
 [[CentOS]]: http://packages.vstone.eu/vagrant-boxes/
 
+Official Microsoft [[Windows]] box: http://vagrantbox.msopentech.com/
+
 == Plug-ins ==
 Available [[Vagrant]] plug-ins: https://github.com/mitchellh/vagrant/wiki/Available-Vagrant-Plugins
 
