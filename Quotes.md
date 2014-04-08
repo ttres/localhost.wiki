@@ -56,6 +56,10 @@ Unknown
 
 Robert Henri
 
+> If you don't start with a spec, every piece of code you write is a patch.
+
+Leslie Lamport
+
 ## General
 > Productivity reaches zero when we spend 100% of our time fixing things that should not be broken.
 
