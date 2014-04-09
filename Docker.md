@@ -34,3 +34,5 @@ Building [[Puppet]]-Based Applications Inside [[Docker]]: http://puppetlabs.com/
 [[Docker]] Log Management Using Fluentd: http://jasonwilder.com/blog/2014/03/17/docker-log-management-using-fluentd/
 
 [[Docker]] ecosystem mapped out: http://allthingsplatforms.com/platforms/docker-ecosystem-mapped-out/
+
+Integration testing with [[Maven]] and [[Docker]]: http://www.javacodegeeks.com/2014/03/integration-testing-with-maven-and-docker.html
