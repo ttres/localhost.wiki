@@ -51,6 +51,9 @@ Core Types: [http://docs.puppetlabs.com/puppet_core_types_cheatsheet.pdf PDF] ou
 
 Module: [http://docs.puppetlabs.com/module_cheat_sheet.pdf PDF] ou [http://docs.puppetlabs.com/module_cheat_sheet.html HTML] 
 
+=== Events ===
+==== PuppetConf ====
+2013: [http://pt.slideshare.net/PuppetLabs/tag/puppetconf presentations slides] and [http://puppetlabs.com/resources/puppetconf-2013 presentation videos]
 === Operating Systems ===
 ==== AIX ====
 [[Puppet]] client on [[AIX]]: http://www.kermit.fr/documentation/puppet/aix_install.html
@@ -82,9 +85,9 @@ Puppet Forge: http://forge.puppetlabs.com/
 Example42@GitHub: https://github.com/example42/puppet-modules 
 === Twitter ===
 
-@puppetlabs: conta oficial da empresa 
+@puppetlabs: PuppetLabs official account
 
-@puppetmasterd: Luke Kanies, fundador da [http://puppetlabs.com/ PuppetLabs], a empresa por trás do Puppet 
+@puppetmasterd: Luke Kanies, [http://puppetlabs.com/ PuppetLabs] founder and CEO
 
 === Modules ===
 
@@ -251,6 +254,8 @@ Building [[Puppet]]-Based Applications Inside [[Docker]]: http://puppetlabs.com/
 [[Puppet]], separando dados do código com extlookup e [[Hiera]] (pt_BR): http://gutocarvalho.net/octopress/2014/01/25/puppet-separando-dados-do-codigo-com-extlookup-e-hiera/
 
 Managing Files with [[Puppet]]: http://www.puppetize.it/
+
+Better [[Puppet]] Modules Using [[Hiera]] Data: http://www.devco.net/archives/2013/12/08/better-puppet-modules-using-hiera-data.php. Because of "The problem with params.pp" (http://www.devco.net/archives/2013/12/09/the-problem-with-params-pp.php).
 
 === Troubleshooting ===
 Official troubleshooting: http://docs.puppetlabs.com/guides/troubleshooting.html
