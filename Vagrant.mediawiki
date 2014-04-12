@@ -48,6 +48,8 @@ Allow MS Windows as guest (???): https://github.com/BIAINC/vagrant-windows
 
 [[Vagrant]]-[[Maven]] plug-in: makes possible to set up a VM to run integration tests. http://nicoulaj.github.io/vagrant-maven-plugin/index.html
 
+[[Serverspec]]: implements [[Serverspec]] as a provider. https://github.com/jvoorhis/vagrant-serverspec
+
 == Gists ==
 ''Script'' for updating [[Puppet]] master data: https://gist.github.com/mitchellh/3792312
 
