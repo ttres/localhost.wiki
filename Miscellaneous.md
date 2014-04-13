@@ -13,6 +13,8 @@ ImmutableServer - http://martinfowler.com/bliki/ImmutableServer.html
 
 Ops School: http://www.opsschool.org/en/latest/index.html
 
+Software Configuration Management Knowledge Database: http://scm-knowledge-base.readthedocs.org/en/latest/
+
 ## Book writing
 How We Automated Our Ebook Builds With [[Pandoc]] and [[KindleGen]]: How to write an epub book using [[Markdown]]. Essential to new book writers. http://puppetlabs.com/blog/automated-ebook-generation-convert-markdown-epub-mobi-pandoc-kindlegen
 
