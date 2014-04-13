@@ -4,6 +4,8 @@ Links and references for different subjects.
 ## Design Patterns
 ImmutableServer - http://martinfowler.com/bliki/ImmutableServer.html
 
+Verify Branch By Abstraction: to do [[Continuous Delivery]] all the code should be on _master_ (or _trunk_). This is only possible when the _master_ is deployable, even when updated with the newest code. Verify Branch By Abstraction extends Branch By Abstraction to reduce risk. http://www.alwaysagileconsulting.com/application-pattern-verify-branch-by-abstraction/
+
 ## Learning
 10 sites para se aprender de graça: http://meiobit.com/114363/dez-cursos-online-gratuitos/
 
