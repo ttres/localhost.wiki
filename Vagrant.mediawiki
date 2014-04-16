@@ -42,13 +42,15 @@ Edit/update <tt>puppet.conf</tt> from [http://docs.vagrantup.com/v1/docs/vagrant
 
 Uses [[putty]] for [[ssh]]: https://github.com/nickryand/vagrant-multi-putty
 
-Allow MS Windows as guest (???): https://github.com/BIAINC/vagrant-windows
+Allow MS Windows as guest (???): https://github.com/BIAINC/vagrant-windows (or https://github.com/WinRb/vagrant-windows)
 
 [https://github.com/mconigliaro/vagrant-test vagrant-test]: para a execução de testes de integração nas VMs.
 
 [[Vagrant]]-[[Maven]] plug-in: makes possible to set up a VM to run integration tests. http://nicoulaj.github.io/vagrant-maven-plugin/index.html
 
 [[Serverspec]]: implements [[Serverspec]] as a provider. https://github.com/jvoorhis/vagrant-serverspec
+
+Proxy Configuration: configures the virtual machine to use specified proxies. https://github.com/tmatilai/vagrant-proxyconf
 
 == Gists ==
 ''Script'' for updating [[Puppet]] master data: https://gist.github.com/mitchellh/3792312
@@ -59,6 +61,13 @@ To change the [[VirtualBox]] instance name:
   vm.customize["modify", :id, "--name", "web"]
 end
 </pre>
+----
+To install plugins [http://stackoverflow.com/questions/3877055/how-to-use-bundler-behind-a-proxy behind proxy] execute this before:
+
+[[Windows]]
+<pre>set http[s]_proxy=http://[user:password@]host:port</pre>
+[[Linux]]
+<pre>export http[s]_proxy=http://[user:password@]host:port</pre>
 
 == Integrations ==
 [[Eclipse]] plug-in: http://marketplace.eclipse.org/node/519961#.USQ8TelEw7x
