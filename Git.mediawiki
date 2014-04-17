@@ -59,6 +59,8 @@ Think Like (a) [[Git]] - A guide for the perplexed: http://think-like-a-git.net/
 
 Ry's: http://rypress.com/tutorials/git/index.html
 
+[https://www.atlassian.com Atlassian]: https://www.atlassian.com/git
+
 == Tools ==
 oh-my-[[git]]: an opinionated [[bash]]-prompt. https://github.com/arialdomartini/oh-my-git
 
