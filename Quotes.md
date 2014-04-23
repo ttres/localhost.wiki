@@ -76,3 +76,7 @@ Leslie Lamport
 > People who say it cannot be done should not interrupt those who are doing it
 
 George Bernard Shaw
+
+> There is no failure except in no longer trying.
+
+[Elbert Hubbard](http://en.wikiquote.org/wiki/Elbert_Hubbard)
