@@ -60,6 +60,10 @@ Robert Henri
 
 Leslie Lamport
 
+> Always code as if the guy who ends up maintaining your code will be a violent psychopath who knows where you live.
+
+John Woods
+
 ## General
 > Productivity reaches zero when we spend 100% of our time fixing things that should not be broken.
 
