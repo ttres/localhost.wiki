@@ -42,6 +42,8 @@ Comparação com outros [[SCV]] ([[Mercurial]], [[Baazar]], [[SVN]] e [[Perforce
 === GitHub ===
 Home page: https://github.com
 
+[[Git]] and [[GitHub]] Cheat Sheet: a list of cool features. https://github.com/tiimgreen/github-cheat-sheet
+
 === Gitorious ===
 Home page: https://gitorious.org/
 
