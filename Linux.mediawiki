@@ -39,6 +39,8 @@ Translating user security for [[PCI]] compliance into configs: http://annaken.bl
 
 Security/Server Side TLS: https://wiki.mozilla.org/Security/Server_Side_TLS
 
+More secure [[SSH]] Connections: http://www.linuxjournal.com/content/more-secure-ssh-connections
+
 === Tools ===
 Truecrypt: http://www.truecrypt.org/
 
