@@ -41,6 +41,8 @@ HotSpot [[JVM]] garbage collection options cheat sheet: http://blog.ragozin.info
 
 [[Java]] package name structure and organization - best practice and conventions: http://stepaheadsoftware.blogspot.com.br/2012/06/java-package-name-structure-and.html
 
+When to mock: http://blog.8thlight.com/uncle-bob/2014/05/10/WhenToMock.html
+
 == Utilitaries APIs ==
 
 AssertJ: Fluent assertions for [[Java]]. http://joel-costigliola.github.io/assertj/index.html
