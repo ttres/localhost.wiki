@@ -67,6 +67,8 @@ Bash Shell PS1: 10 Examples to Make Your Linux Prompt like Angelina Jolie: http:
 
 JSON.sh: a pipeable JSON parser written in Bash. https://github.com/dominictarr/JSON.sh
 
+Basher: Configuration Management in Bash. https://github.com/bahamas10/basher
+
 == Printing ==
 OpenPrinting: http://www.linuxfoundation.org/collaborate/workgroups/openprinting
 
