@@ -21,6 +21,9 @@ Comparison of open source configuration management software: http://en.wikipedia
 [[Puppet]] Best Practices: http://www.puppetbestpractices.com/
 
 Review: [[Puppet]] vs. [[Chef]] vs. [[Ansible]] vs. [[Salt]]: http://www.infoworld.com/print/231308
+
+'''(pt_BR)''' Planeta [[Puppet]]: http://planeta.puppet-br.org/
+
 === Books ===
 
 [[Puppet]] CookBook: http://www.puppetcookbook.com/ (A collection of task oriented solutions in Puppet) 
