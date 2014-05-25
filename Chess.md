@@ -1,6 +1,8 @@
 ## External References
 [Wikipedia Main Chess Article](http://en.wikipedia.org/wiki/Chess)
 
+How to publish your [[Chess]] game in your blog: http://chess-king.com/how-to-publish-your-chess-games-on-your-blog/
+
 ### Game Phases
 [Opening](http://en.wikipedia.org/wiki/Chess_opening)
 
