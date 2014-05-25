@@ -132,5 +132,7 @@ Setting up the Perfect [[Git]] Command Line Environment on [[Windows]]: http://w
 
 [[Puppet]]-[[Git]]-hooks: https://github.com/drwahl/puppet-git-hooks
 
+How to handle big repositories with [[git]]: https://blogs.atlassian.com/2014/05/handle-big-repositories-git/
+
 == Funny ==
 [[Git]] debbuging flowchart: http://t.co/WFGPDefaKy
