@@ -262,6 +262,8 @@ Better [[Puppet]] Modules Using [[Hiera]] Data: http://www.devco.net/archives/20
 
 Debugging [[Hiera]]: http://puppetlabs.com/blog/debugging-hiera
 
+Do’s & Don’ts of your [[Puppet]] Labs environment: http://shadow-soft.com/dos-donts-of-your-puppetlabs-environment/
+
 === Troubleshooting ===
 Official troubleshooting: http://docs.puppetlabs.com/guides/troubleshooting.html
 
