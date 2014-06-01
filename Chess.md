@@ -3,6 +3,8 @@
 
 How to publish your [[Chess]] game in your blog: http://chess-king.com/how-to-publish-your-chess-games-on-your-blog/
 
+lichess.org: training, games, tournaments, puzzles. http://en.lichess.org/
+
 ### Game Phases
 [Opening](http://en.wikipedia.org/wiki/Chess_opening)
 
