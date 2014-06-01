@@ -71,6 +71,8 @@ JSON.sh: a pipeable JSON parser written in Bash. https://github.com/dominictarr/
 
 Basher: Configuration Management in Bash. https://github.com/bahamas10/basher
 
+Defensive Bash Programming: http://www.kfirlavi.com/blog/2012/11/14/defensive-bash-programming/
+
 == Printing ==
 OpenPrinting: http://www.linuxfoundation.org/collaborate/workgroups/openprinting
 
