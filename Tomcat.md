@@ -5,6 +5,9 @@ Home page: http://tomcat.apache.org/
 
 [[Tomcat]] Experts: http://www.tomcatexpert.com/
 
+### Logging
+[[Tomcat]] log management with [[Logstash]] and [[Graylog2]]: https://developer.s24.com/blog/05-21-2014/tomcat-log-management-with-logstash-and-graylog2.html
+
 ### Security
 BadInputFilter revisited: Restore the security benefits of BadInputFilter for any [[Tomcat]] or Servlet/JSP container implementation. http://www.javaworld.com/javaworld/jw-11-2013/131114-badinputfilter-revisited.html
 
