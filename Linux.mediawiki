@@ -73,6 +73,8 @@ Basher: Configuration Management in Bash. https://github.com/bahamas10/basher
 
 Defensive Bash Programming: http://www.kfirlavi.com/blog/2012/11/14/defensive-bash-programming/
 
+DocOpt: command-line interface description language. http://docopt.org/
+
 == Printing ==
 OpenPrinting: http://www.linuxfoundation.org/collaborate/workgroups/openprinting
 
