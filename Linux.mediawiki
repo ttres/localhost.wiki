@@ -61,8 +61,6 @@ Explain Shell: write down a command-line to see the help text that matches each 
 
 shUnit2 - xUnit based unit testing for Unix shell scripts. http://code.google.com/p/shunit2/
 
-SHML: is a shell framework for working with ANSI colors, special characters and more. https://github.com/odb/shml
-
 Bash: [http://mywiki.wooledge.org/BashGuide guide] and [http://mywiki.wooledge.org/BashFAQ FAQ]
 
 Bash Shell PS1: 10 Examples to Make Your Linux Prompt like Angelina Jolie: http://www.thegeekstuff.com/2008/09/bash-shell-ps1-10-examples-to-make-your-linux-prompt-like-angelina-jolie/
@@ -74,6 +72,15 @@ Basher: Configuration Management in Bash. https://github.com/bahamas10/basher
 Defensive Bash Programming: http://www.kfirlavi.com/blog/2012/11/14/defensive-bash-programming/
 
 DocOpt: command-line interface description language. http://docopt.org/
+
+=== Shell coloring ===
+SHML: is a shell framework for working with ANSI colors, special characters and more. https://github.com/odb/shml
+
+BASH Shell: Change The Color of My Shell Prompt Under [[Linux]] or [[UNIX]]: http://www.cyberciti.biz/faq/bash-shell-change-the-color-of-my-shell-prompt-under-linux-or-unix/
+
+Use a Different Color for the Root Shell Prompt: http://lifehacker.com/5195951/use-a-different-color-for-the-root-shell-prompt
+
+Bash tips: Colors and formatting (ANSI/VT100 Control sequences): http://misc.flogisoft.com/bash/tip_colors_and_formatting
 
 == Printing ==
 OpenPrinting: http://www.linuxfoundation.org/collaborate/workgroups/openprinting
