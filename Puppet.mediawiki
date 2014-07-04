@@ -88,10 +88,13 @@ Puppet Forge: http://forge.puppetlabs.com/
 Example42@GitHub: https://github.com/example42/puppet-modules 
 === Twitter ===
 
-@puppetlabs: PuppetLabs official account
+[https://twitter.com/puppetlabs @puppetlabs]: PuppetLabs official account
 
-@puppetmasterd: Luke Kanies, [http://puppetlabs.com/ PuppetLabs] founder and CEO
+[https://twitter.com/puppetmasterd @puppetmasterd]: Luke Kanies, [http://puppetlabs.com/ PuppetLabs] founder and CEO
 
+[https://twitter.com/gutocarvalho @gutocarvalho]: Guto Carvalho, brazilian especialist
+
+[https://twitter.com/gerapeldoorn @gerapeldoorn]: Ger Apeldoorn, [[Puppet]] consultant ([http://puppetspecialist.nl/ website])
 === Modules ===
 
 StdLib: [http://puppetlabs.com/blog/module-of-the-week-puppetlabsstdlib-puppet-labs-standard-library/ part 1], [http://puppetlabs.com/blog/module-of-the-week-puppetlabs-stdlib-puppet-labs-standard-library-part-2/ part 2], [http://puppetlabs.com/blog/module-of-the-week-puppetlabsstdlib-puppetlabs-standard-library-part-3/ part 3] and [http://puppetlabs.com/blog/module-of-the-week-puppetlabs-stdlib-puppet-labs-standard-library-part-4/ part 4]. [http://puppetlabs.com/blog/learn-about-stdlib Newest article].
