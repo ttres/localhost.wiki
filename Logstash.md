@@ -12,3 +12,6 @@ Collect & visualize your logs with [[Logstash]], [[Elasticsearch]] & [[Redis]]: 
 Using [[Elasticsearch]], [[Logstash]] and [[Kibana]] to create realtime dashboards: https://speakerdeck.com/elasticsearch/using-elasticsearch-logstash-and-kibana-to-create-realtime-dashboards
 
 [[Tomcat]] log management with [[Logstash]] and [[Graylog2]]: https://developer.s24.com/blog/05-21-2014/tomcat-log-management-with-logstash-and-graylog2.html
+
+## Tools
+Grok Constructor: http://grokconstructor.appspot.com/
