@@ -1,6 +1,8 @@
 = Books =
 The [[Linux]] Command Line: download free e-book. http://linuxcommand.org/tlcl.php
 
+20 best free [[Linux]] eBooks to improve your knowledge: http://doublemesh.com/free-linux-ebooks/
+
 = External References =
 Using [[Linux]] in a [[Windows]] world: Interacting with [[Windows]] resources after migrating to [[Linux]]. http://www.ibm.com/developerworks/linux/library/l-linuxdesktop/index.html
 
