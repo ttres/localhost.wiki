@@ -50,6 +50,8 @@ How to Become [[Puppet]] Certified: https://puppetlabs.com/services/certificatio
 
 [[Puppet]]-[[Git]]-hooks: https://github.com/drwahl/puppet-git-hooks
 
+[[Puppet]] Explorer: web interface to search PuppetDB database. https://github.com/spotify/puppetexplorer
+
 === Cheat Sheets  ===
 
 Core Types: [http://docs.puppetlabs.com/puppet_core_types_cheatsheet.pdf PDF] ou [http://projects.puppetlabs.com/projects/puppet/wiki/Core_Types_Cheat_Sheet/ HTML] 
