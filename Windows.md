@@ -27,3 +27,5 @@ Setting up the Perfect [[Git]] Command Line Environment on [[Windows]]: http://w
 Bootstrapping [[Windows]] Servers With [[Puppet]]: http://www.masterzen.fr/2014/01/11/bootstrapping-windows-servers-with-puppet/
 
 Managing [[Windows]] with [[Puppet]]: http://puppetlabs.com/blog/managing-windows-puppet
+
+Microsoft Open Technologies - [[DevOps]]: http://msopentech.com/blog/project-categories/devops/
