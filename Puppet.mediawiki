@@ -2,7 +2,9 @@
 
 === Reference web pages ===
 
-Home page: http://puppetlabs.com/ 
+Home page: http://puppetlabs.com/
+
+Specification: https://github.com/puppetlabs/puppet-specifications
 
 Release notes: http://projects.puppetlabs.com/projects/1/wiki/Release_Notes
 
