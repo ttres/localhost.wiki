@@ -6,6 +6,8 @@ Home Page: http://graphite.wikidot.com/
 
 Documentation: http://graphite.readthedocs.org/en/latest/
 
+graphite-api: Graphite-web, without the interface. Just the rendering HTTP API. https://github.com/brutasse/graphite-api
+
 Submit [[Elasticsearch]] metrics to [[Graphite]]: http://smetj.net/submit-elasticsearch-metrics-to-graphite.html
 
 Fast and Flexible Monitoring with [[StatsD]], [[Graphite]] and Librato: http://red-badger.com/blog/2013/11/04/fast-and-flexible-monitoring-with-statsd-graphite-and-librato/
