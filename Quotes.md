@@ -84,3 +84,7 @@ George Bernard Shaw
 > There is no failure except in no longer trying.
 
 [Elbert Hubbard](http://en.wikiquote.org/wiki/Elbert_Hubbard)
+
+> An expert is not someone that gives you the answer, it is someone that asks you the right question.
+
+Eli Goldratt
