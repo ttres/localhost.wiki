@@ -104,3 +104,5 @@ Learn Linux, 101: A roadmap for LPIC-1: http://www.ibm.com/developerworks/linux/
 Markdown en Kate y [[Gedit]]: http://www.muylinux.com/2013/09/23/markdown-en-kate-y-gedit/ (spanish)
 
 10 Things We (Bit.Ly) Forgot to Monitor: Small scripts to monitor the [[Linux]]'s health. http://word.bitly.com/post/74839060954/ten-things-to-monitor
+
+Sysadmin Casts: simple bite sized sysadmin screencasts. http://sysadmincasts.com/
