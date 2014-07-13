@@ -20,6 +20,8 @@ Software Configuration Management Knowledge Database: http://scm-knowledge-base.
 ## Book writing
 How We Automated Our Ebook Builds With [[Pandoc]] and [[KindleGen]]: How to write an epub book using [[Markdown]]. Essential to new book writers. http://puppetlabs.com/blog/automated-ebook-generation-convert-markdown-epub-mobi-pandoc-kindlegen
 
+Workflow to create a new LeanPub book from blogger posts: http://blog.diniscruz.com/2014/04/workflow-to-create-new-leanpub-book.html
+
 ## Android
 Why [[Android]] SSL was downgraded from AES256-SHA to RC4-MD5 in late 2010: http://op-co.de/blog/posts/android_ssl_downgrade/
 
