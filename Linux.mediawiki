@@ -45,6 +45,8 @@ Security/Server Side TLS: https://wiki.mozilla.org/Security/Server_Side_TLS
 
 More secure [[SSH]] Connections: http://www.linuxjournal.com/content/more-secure-ssh-connections
 
+How to set up two-factor authentication for SSH login on [[Linux]]: http://xmodulo.com/2014/07/two-factor-authentication-ssh-login-linux.html
+
 === SELinux ===
 Your visual how-to guide for SELinux policy enforcement: http://opensource.com/business/13/11/selinux-policy-guide. See also the coloring book: https://github.com/mairin/selinux-coloring-book.
 
