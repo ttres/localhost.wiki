@@ -88,3 +88,7 @@ George Bernard Shaw
 > An expert is not someone that gives you the answer, it is someone that asks you the right question.
 
 Eli Goldratt
+
+> When you're in a big hurry, that's exactly the time to slow down and work very, very carefully. You don't have time for mistakes.
+
+[John Arundel](http://twitter.com/bitfield)
