@@ -31,19 +31,6 @@ O Maven pode ser facilmente integrado com as IDEs do [[Eclipse]] e do [[Netbeans
 
 Para instalação do m2 no eclipse inclua um update site com a seguinte URL: http://m2eclipse.sonatype.org/sites/m2e
 
-= Download =
-A versão atualmente em uso é a 2.1.0, que pode ser baixada [http://maven.apache.org/download.html aqui].
-
-= Instalação =
-A instalação pode ser feita seguindo os passos abaixo, extraídos e resumidos [http://maven.apache.org/download.html#Installation daqui]:
-
-#Descompacte o arquivo baixado, por exemplo em C:\ (evite espaços em branco no caminho do executável, como utilizar as pastas "Arquivos de Programas" ou "Program Files")
-#Adicione a variável de ambiente ''M2_HOME'' para a pasta raíz (por exemplo, C:\apache-maven-2.1.0)
-#Adicione a variável de ambiente ''M2'' para ''%M2_HOME%\bin''
-#'''Opcional''': adicione a variável de ambiente ''MAVEN_OPTS'' com parâmetros para a [[JVM]] (por exemplo <tt>-Xms64m -Xmx512m</tt>)
-#Atualize a variável ''PATH'' adicionando a recém criada ''M2''
-#Abra um novo prompt de comando e teste a instalação digitando ''mvn --version''
-
 = Uso =
 Abaixo estão alguns comandos muito úteis para se trabalhar com o Maven. Todos devem ser executados na linha de comando, a partir da pasta raiz do projeto (pasta onde se encontra o arquivo pom.xml).
 
@@ -198,6 +185,8 @@ The [[Maven]] Way: http://developer-blog.cloudbees.com/2013/04/the-maven-way.htm
 [[Git]] Flow Comes to [[Java]]: [[Git]] Flow [[Java]] API to support a [[Maven]] release plug-in; http://blogs.atlassian.com/2013/04/git-flow-comes-to-java/
 
 Automating [[JMeter]] tests with [[Maven]] and [[Jenkins]]: https://blog.codecentric.de/en/2014/01/automating-jmeter-tests-maven-jenkins/
+
+[[Maven]] Sonatype Release: tips about the release of an artifact. http://nicholaspaulsmith.com/maven-sonatype-release/
 
 == Tools ==
 Artifact Listener: sign-in, choose which artifacts you want be notified when a new version became available. https://www.artifact-listener.org/
