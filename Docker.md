@@ -38,3 +38,5 @@ Building [[Puppet]]-Based Applications Inside [[Docker]]: http://puppetlabs.com/
 Integration testing with [[Maven]] and [[Docker]]: http://www.javacodegeeks.com/2014/03/integration-testing-with-maven-and-docker.html
 
 [[Docker]] Misconceptions: https://devopsu.com/blog/docker-misconceptions/
+
+[[Docker]] & [[Puppet]] for Application Management — and Sanity: http://puppetlabs.com/blog/docker-and-puppet-for-application-management
