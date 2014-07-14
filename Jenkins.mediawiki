@@ -8,4 +8,4 @@ Backing up your [[Jenkins]] configuration: http://www.holisticqa.com/?p=61
 Automating [[JMeter]] tests with [[Maven]] and [[Jenkins]]: https://blog.codecentric.de/en/2014/01/automating-jmeter-tests-maven-jenkins/
 
 == Plugins ==
-[http://en.wikipedia.org/wiki/Literate_programming Literate] builds: the build configuration is read from a [[Markdown]] file (like README.md). http://developer.cloudbees.com/bin/view/DEV/LiterateBuilds
+[http://en.wikipedia.org/wiki/Literate_programming Literate] builds: the build configuration is read from a [[Markdown]] file (like README.md). http://developer.cloudbees.com/bin/view/DEV/LiterateBuilds and http://jenkins-ci.org/content/literate-builds-wtf
