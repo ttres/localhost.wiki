@@ -57,6 +57,8 @@ Truecrypt: http://www.truecrypt.org/
 
 storm: storm is a command line tool to manage your ssh connections. http://emre.github.io/storm/
 
+Three Useful Password Generators for [[Linux]]: http://www.maketecheasier.com/password-generators-for-linux/
+
 == Shell ==
 Why ''zsh'' is cooler than your shell: presentation about zsh. http://www.slideshare.net/jaguardesignstudio/why-zsh-is-cooler-than-your-shell-16194692
 
@@ -114,3 +116,5 @@ Markdown en Kate y [[Gedit]]: http://www.muylinux.com/2013/09/23/markdown-en-kat
 Sysadmin Casts: simple bite sized sysadmin screencasts. http://sysadmincasts.com/
 
 Server names schemes: for those not naming cattle, but pets. http://namingschemes.com/
+
+16 commands to check hardware information on [[Linux]]: http://www.binarytides.com/linux-commands-hardware-info/
