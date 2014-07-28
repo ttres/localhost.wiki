@@ -39,6 +39,8 @@ Evolving Java-based APIs: http://wiki.eclipse.org/Evolving_Java-based_APIs_2
 == Security ==
 Safeguard your code: 17 security tips for developers: Test inputs rigorously; Store what you need, and not one bit more; Avoid trusting passwords more than necessary; Negotiate requirements; Add delays to your code; Use encryption more often than you think you should; Build walls; Tested libraries -- use them; Use internal APIs; Bring in outside auditors to critique your code; Code analyzers are your friend; Limit privilege; Model your threat; Trust goes both ways; Keep apprised of the latest threats; Deep research can pay off; Educate yourself. [http://www.javaworld.com/cgi-bin/mailto/x_java.cgi?pagetosend=/export/home/httpd/javaworld/javaworld/jw-02-2013/130204-code-security-tips-for-developers.html&pagename=/javaworld/jw-02-2013/130204-code-security-tips-for-developers.html&pageurl=http://www.javaworld.com/javaworld/jw-02-2013/130204-code-security-tips-for-developers.html&site=jw_core printer version]
 
+Vict.ms: Victims is an open source known vulnerability database for [[Java]] components. Can be used as a extension to [[Maven]] Enforce plugin. http://victi.ms/
+
 == Tricks ==
 Determining What Classes are Loaded by ClassLoaders: how do I determine what classes are currently loaded by the ClassLoader when an application is loaded and running. http://javaevangelist.blogspot.com.br/2013/04/determining-what-classes-are-loaded-by.html
 
