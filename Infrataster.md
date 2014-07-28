@@ -2,7 +2,7 @@
 Infrastructure Behavior Testing Framework.
 
 # External References
-Home page: http://ryotarai.github.io/infrataster/
+Home page: http://infrataster.net/
 
 Source code: https://github.com/ryotarai/infrataster
 
