@@ -20,3 +20,5 @@ Introductory: https://speakerdeck.com/mizzy/serverspec-the-simplest-server-testi
 [[Serverspec]], [[Guard]] and Test Kitchen: Testing Servers Like a Boss. https://micgo.net/serverspec-guard-and-test-kitchen-testing-servers-like-a-boss/
 
 Testing infrastructure with [[serverspec]]: http://vincent.bernat.im/en/blog/2014-serverspec-test-infrastructure.html
+
+Security tests mit [[Serverspec]] (de_DE): http://www.infrabricks.de/blog/2014/06/12/security-tests-mit-serverspec/
