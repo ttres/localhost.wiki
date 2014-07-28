@@ -190,3 +190,5 @@ Automating [[JMeter]] tests with [[Maven]] and [[Jenkins]]: https://blog.codecen
 
 == Tools ==
 Artifact Listener: sign-in, choose which artifacts you want be notified when a new version became available. https://www.artifact-listener.org/
+
+Vict.ms: Victims is an open source known vulnerability database for [[Java]] components. Can be used as a extension to [[Maven]] Enforce plugin. http://victi.ms/
