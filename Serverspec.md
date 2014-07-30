@@ -13,6 +13,8 @@ JSON report example: https://github.com/vincentbernat/serverspec-example
 
 [[serverspec]] examples: https://github.com/sho-h/serverspec-examples
 
+Magnum: a tool for rapid, consistent, and best practice [[Puppet]] module development. Generates a complete module structure with puppet-lint, rspec-puppet, [[Serverspec]] and [[Vagrant]] integration. https://github.com/tehmaspc/magnum
+
 ## Presentations
 Introductory: https://speakerdeck.com/mizzy/serverspec-the-simplest-server-testing-tool-ever
 
