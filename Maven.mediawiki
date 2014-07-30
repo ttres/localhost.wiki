@@ -188,6 +188,8 @@ Automating [[JMeter]] tests with [[Maven]] and [[Jenkins]]: https://blog.codecen
 
 [[Maven]] Sonatype Release: tips about the release of an artifact. http://nicholaspaulsmith.com/maven-sonatype-release/
 
+Provisioning [[Maven]] artifacts with [[Puppet]]: This blog post presents a Puppet module to download Maven artifacts from a Nexus repository. http://blog.akquinet.de/2011/11/01/provisioning-maven-artifacts-with-puppet/
+
 == Tools ==
 Artifact Listener: sign-in, choose which artifacts you want be notified when a new version became available. https://www.artifact-listener.org/
 
