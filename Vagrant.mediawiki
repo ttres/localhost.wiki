@@ -80,9 +80,12 @@ To install plugins [http://stackoverflow.com/questions/3877055/how-to-use-bundle
 [[Vagrant]]: Up and Running. http://shop.oreilly.com/product/0636920026358.do
 == Twitter ==
 
-@mitchellh: criador do [[Vagrant]] 
+@mitchellh: [[Vagrant]] co-creator and main developer
 
-@vagrantup: conta oficial 
+@vagrantup: official acount
+
+== Tools ==
+Magnum: a tool for rapid, consistent, and best practice [[Puppet]] module development. Generates a complete module structure with puppet-lint, rspec-puppet, [[Serverspec]] and [[Vagrant]] integration. https://github.com/tehmaspc/magnum
 
 == Posts ==
 
