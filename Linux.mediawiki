@@ -86,8 +86,10 @@ DocOpt: command-line interface description language. http://docopt.org/
 
 Bandit: [[Linux]] game to learn the basic while playing. http://overthewire.org/wargames/bandit/
 
-=== Shell alias ===
+=== Shell alias and functions ===
 [http://www.commandlinefu.com/commands/view/1122/unix-alias-for-date-command-that-lets-you-create-timestamps-in-iso-8601-format Generating timestamps in ISO-8601 format]: <pre>alias timestamp='date "+%Y%m%dT%H%M%S"'</pre>
+
+[http://www.commandlinefu.com/commands/view/7590/rtfm-function RTFM function]: <pre>rtfm() { help $@ || info $@ || man $@ || $BROWSER "http://www.google.com/search?q=$@"; }</pre>
 === Shell coloring ===
 SHML: is a shell framework for working with ANSI colors, special characters and more. https://github.com/odb/shml
 
