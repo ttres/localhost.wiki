@@ -64,6 +64,10 @@ Leslie Lamport
 
 John Woods
 
+> A user interface is like a joke. If you have to explain it, it’s not that good.
+
+[Martin LeBlanc](https://twitter.com/leblancstartup)
+
 ## General
 > Productivity reaches zero when we spend 100% of our time fixing things that should not be broken.
 
