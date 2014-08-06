@@ -94,6 +94,8 @@ Bandit: [[Linux]] game to learn the basic while playing. http://overthewire.org/
 Show global variables (constants) used in Puppet modules (by @CoolSWEng):
 <pre>fgrep -roH -f<(sed 's/#.*//' manifests/nodes.pp|egrep -o '\$\w+') modules|sort -t: -k2 |uniq</pre>
 
+Roll a digital 6 sided die (by @marissa_rae): <pre>alias dice='echo $(($RANDOM % 6 + 1))'
+
 === Shell coloring ===
 SHML: is a shell framework for working with ANSI colors, special characters and more. https://github.com/odb/shml
 
