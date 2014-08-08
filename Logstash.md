@@ -11,7 +11,10 @@ Collect & visualize your logs with [[Logstash]], [[Elasticsearch]] & [[Redis]]: 
 
 Using [[Elasticsearch]], [[Logstash]] and [[Kibana]] to create realtime dashboards: https://speakerdeck.com/elasticsearch/using-elasticsearch-logstash-and-kibana-to-create-realtime-dashboards
 
-[[Tomcat]] log management with [[Logstash]] and [[Graylog2]]: https://developer.s24.com/blog/05-21-2014/tomcat-log-management-with-logstash-and-graylog2.html
+## Other tools configuration
+* [[Tomcat]]: https://developer.s24.com/blog/05-21-2014/tomcat-log-management-with-logstash-and-graylog2.html
+* [[Apache]]: http://untergeek.com/2013/09/11/getting-apache-to-output-json-for-logstash-1-2-x/
+* rsyslog: http://untergeek.com/2012/10/11/using-rsyslog-to-send-pre-formatted-json-to-logstash/
 
 ## Tools
 Grok Constructor: http://grokconstructor.appspot.com/
