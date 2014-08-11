@@ -42,3 +42,5 @@ Integration testing with [[Maven]] and [[Docker]]: http://www.javacodegeeks.com/
 [[Docker]] Misconceptions: https://devopsu.com/blog/docker-misconceptions/
 
 [[Docker]] & [[Puppet]] for Application Management — and Sanity: http://puppetlabs.com/blog/docker-and-puppet-for-application-management
+
+How to Set Up TravisCI-like [[Continuous Integration]] with [[Docker]] and [[Jenkins]]: "(...) we wanted our tests to run whenever a pull request is opened and whenever a new commit is added to an open pull request." https://zapier.com/engineering/continuous-integration-jenkins-docker-github/
