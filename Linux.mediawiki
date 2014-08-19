@@ -30,6 +30,8 @@ Improve power usage/battery life in [[Linux]] with TLP: http://www.webupd8.org/2
 
 15 Command Line Tools to Monitor [[Linux]] Performance: http://www.tecmint.com/command-line-tools-to-monitor-linux-performance/
 
+[[Linux]] Performance: http://www.brendangregg.com/linuxperf.html
+
 USE Method: [[Linux]] Performance Checklist. http://www.brendangregg.com/USEmethod/use-linux.html
 
 == Multimedia ==
