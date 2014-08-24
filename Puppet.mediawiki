@@ -42,7 +42,7 @@ How to Become [[Puppet]] Certified: https://puppetlabs.com/services/certificatio
 
 [[Geppetto]]: um plug-in para o Eclipse que facilita a escrita de módulos/classes/manifestos [[Puppet]].
 
-[https://github.com/rodjek/puppet-lint puppet-lint]: para verificar a aderência do código de um módulo ao [http://docs.puppetlabs.com/guides/style_guide.html estilo recomendado].
+[http://puppet-lint.com puppet-lint]: to check if [[Puppet]] code conform to  [http://docs.puppetlabs.com/guides/style_guide.html style]. Allow [http://puppet-lint.com/plugins/ plugins].
 
 [http://serverbishop.com/ ServerBishop]: ''site'' que serve de biblioteca para configurações de provisionamento de servidores. Apresenta visualmente código [[Puppet]].
 
