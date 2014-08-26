@@ -52,6 +52,8 @@ Allow MS Windows as guest (???): https://github.com/BIAINC/vagrant-windows (or h
 
 Proxy Configuration: configures the virtual machine to use specified proxies. https://github.com/tmatilai/vagrant-proxyconf
 
+[http://digitalocean.com Digital Ocean] provider: allow to create and manage Digital Ocean droplets. https://github.com/smdahlen/vagrant-digitalocean
+
 == Gists ==
 ''Script'' for updating [[Puppet]] master data: https://gist.github.com/mitchellh/3792312
 
