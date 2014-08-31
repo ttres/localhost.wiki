@@ -96,7 +96,7 @@ Bandit: [[Linux]] game to learn the basic while playing. http://overthewire.org/
 Show global variables (constants) used in Puppet modules (by @CoolSWEng):
 <pre>fgrep -roH -f<(sed 's/#.*//' manifests/nodes.pp|egrep -o '\$\w+') modules|sort -t: -k2 |uniq</pre>
 
-Roll a digital 6 sided die (by @marissa_rae): <pre>alias dice='echo $(($RANDOM % 6 + 1))'
+Roll a digital 6 sided die (by @marissa_rae): <pre>alias dice='echo $(($RANDOM % 6 + 1))'</pre>
 
 === Shell coloring ===
 SHML: is a shell framework for working with ANSI colors, special characters and more. https://github.com/odb/shml
@@ -117,6 +117,9 @@ Using the <tt>/proc</tt> Filesystem to Examine Your [[Linux]] Inner Working: htt
 
 == Training and Certifications ==
 Learn Linux, 101: A roadmap for LPIC-1: http://www.ibm.com/developerworks/linux/library/l-lpic1-v3-map/index.html
+
+== Tricks and Tips ==
+To avoid <tt>rm -rf *</tt> in critical locations, just create an empty file called <tt>-@</tt>: <pre>> -@</pre>
 
 == Misc ==
 15 Greatest Open Source Terminal Applications Of 2012: http://www.cyberciti.biz/open-source/best-terminal-applications-for-linux-unix-macosx/
