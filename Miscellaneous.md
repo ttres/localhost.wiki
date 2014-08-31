@@ -31,6 +31,8 @@ The Twelve-Factor App: methodology to build software-as-a-service apps. http://1
 ## System administration
 Awesome Sysadmin: A curated list of amazingly awesome open source sysadmin resources. https://github.com/kahun/awesome-sysadmin
 
+Sysadmin Casts: small sysadmin screencasts. https://sysadmincasts.com/
+
 The Operations Report Card: http://opsreportcard.com/
 
 ## Security
