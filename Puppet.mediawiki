@@ -275,6 +275,8 @@ Do’s & Don’ts of your [[Puppet]] Labs environment: http://shadow-soft.com/do
 
 Provisioning [[Maven]] artifacts with [[Puppet]]: This blog post presents a Puppet module to download Maven artifacts from a Nexus repository. http://blog.akquinet.de/2011/11/01/provisioning-maven-artifacts-with-puppet/
 
+How To Install [[Puppet]] To Manage Your Server Infrastructure: how to configure [[Puppet]] in the DigitalOcean infrastructure. https://www.digitalocean.com/community/tutorials/how-to-install-puppet-to-manage-your-server-infrastructure
+
 === Troubleshooting ===
 Official troubleshooting: http://docs.puppetlabs.com/guides/troubleshooting.html
 
