@@ -20,27 +20,9 @@ Shipyard: a web-UI for [[Docker]]. [Main page](http://shipyard-project.com/), [G
 
 [[MCollective]] [[Docker]] agent: https://github.com/aschmidt75/mcollective-docker-agent
 
+Dock: is a shell script to help you easily bootstrap databases and other tools that you need for development purposes ([[Docker]] upper layer). https://github.com/bripkens/dock
+
 ## Articles and posts
 Can Containers and Configuration Management Co-exist? http://puppetlabs.com/blog/can-containers-and-configuration-management-co-exist
 
-Building [[Puppet]]-based applications inside [[Docker]]: http://www.kartar.net/2013/12/building-puppet-apps-inside-docker/
-
-[[Continuous Delivery]] with [[Docker]] and [[Jenkins]]: [part 1](http://blog.howareyou.com/post/62157486858/continuous-delivery-with-docker-and-jenkins-part-i)
-
-[[Continuous Integration]] Using [[Docker]]: http://www.activestate.com/blog/2014/01/using-docker-run-ruby-rspec-ci-jenkins
-
-[[Docker]] support into [[Packer]]: https://news.ycombinator.com/item?id=7067648
-
-Building [[Puppet]]-Based Applications Inside [[Docker]]: http://puppetlabs.com/blog/building-puppet-based-applications-inside-docker
-
-[[Docker]] Log Management Using Fluentd: http://jasonwilder.com/blog/2014/03/17/docker-log-management-using-fluentd/
-
-[[Docker]] ecosystem mapped out: http://allthingsplatforms.com/platforms/docker-ecosystem-mapped-out/
-
-Integration testing with [[Maven]] and [[Docker]]: http://www.javacodegeeks.com/2014/03/integration-testing-with-maven-and-docker.html
-
-[[Docker]] Misconceptions: https://devopsu.com/blog/docker-misconceptions/
-
-[[Docker]] & [[Puppet]] for Application Management — and Sanity: http://puppetlabs.com/blog/docker-and-puppet-for-application-management
-
-How to Set Up TravisCI-like [[Continuous Integration]] with [[Docker]] and [[Jenkins]]: "(...) we wanted our tests to run whenever a pull request is opened and whenever a new commit is added to an open pull request." https://zapier.com/engineering/continuous-integration-jenkins-docker-github/
+Build
