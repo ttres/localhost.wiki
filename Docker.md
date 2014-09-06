@@ -9,6 +9,8 @@ Home Page: http://www.docker.io/
 ## Images repository
 Docker Index: https://index.docker.io/
 
+Dock: is a shell script to help you easily bootstrap databases and other tools that you need for development purposes. https://github.com/bripkens/dock
+
 ## Tools
 [Boot2Docker](https://github.com/steeve/boot2docker) [[Vagrant]] box: If you work solely with [[Docker]], this box lets you keep your [[Vagrant]] workflow and work in the most minimal [[Docker]] environment possible. https://github.com/mitchellh/boot2docker-vagrant-box
 
