@@ -125,6 +125,7 @@ Learn Linux, 101: A roadmap for LPIC-1: http://www.ibm.com/developerworks/linux/
 == Tricks and Tips ==
 To avoid <tt>rm -rf *</tt> in critical locations, just create an empty file called <tt>-@</tt>: <pre>> -@</pre>
 
+<pre>script shellsession.log </pre># script is a nice program that allows you to record your interactive shell session. Great for logging upgrades.
 == Misc ==
 15 Greatest Open Source Terminal Applications Of 2012: http://www.cyberciti.biz/open-source/best-terminal-applications-for-linux-unix-macosx/
 
