@@ -126,8 +126,9 @@ Learn Linux, 101: A roadmap for LPIC-1: http://www.ibm.com/developerworks/linux/
 
 == Tricks and Tips ==
 To avoid <tt>rm -rf *</tt> in critical locations, just create an empty file called <tt>-@</tt>: <pre>> -@</pre>
-
+----
 <pre>script shellsession.log </pre># script is a nice program that allows you to record your interactive shell session. Great for logging upgrades.
+----
 == Misc ==
 15 Greatest Open Source Terminal Applications Of 2012: http://www.cyberciti.biz/open-source/best-terminal-applications-for-linux-unix-macosx/
 
@@ -140,3 +141,5 @@ Sysadmin Casts: simple bite sized sysadmin screencasts. http://sysadmincasts.com
 Server names schemes: for those not naming cattle, but pets. http://namingschemes.com/
 
 16 commands to check hardware information on [[Linux]]: http://www.binarytides.com/linux-commands-hardware-info/
+
+.bashrc PS1 generator: Generate your <tt>.bashrc</tt> PS1 prompt easily with a drag and drop interface. http://bashrcgenerator.com/
