@@ -100,6 +100,8 @@ Show global variables (constants) used in Puppet modules (by @CoolSWEng):
 
 Roll a digital 6 sided die (by @marissa_rae): <pre>alias dice='echo $(($RANDOM % 6 + 1))'</pre>
 
+Re-run the same command but with 'sudo' prefix (by [https://twitter.com/liamosaur/status/506975850596536320/photo/1 @liamosaur]): <pre>alias fuck='sudo $(history -p \!\!)'</pre>
+
 Quickly navigate your filesystem from the command-line: http://jeroenjanssens.com/2013/08/16/quickly-navigate-your-filesystem-from-the-command-line.html
 
 === Shell coloring ===
