@@ -36,6 +36,23 @@ LPIC Level 1 = LPI 101 + LPI 102
 
 ## System Architecture (Topic 101.1)
 ### Objective 1: Determine and Configure Hardware Settings
+* BIOS must configure
+    * Date and time
+    * Disks and boot devices
+
+`cat /proc/interrupts` to check how resources are used
+
+Reporting your hardware
+* _lsmod_: displays all the information available about currently loaded modules;
+* _lsdev_: displays information about your system's hardware (interrupt addresses, I/O ports);
+* _lspci_: displays information about your system's PCI buses and installed devices.
+
+## On the Exam
+> p. 28: should be familiar with the general configuration requirements and layout of the BIOS configuration screens for a typical PC.
+
+> p. 30: should know how to examine a running Linux system's resources assignments using the `/proc` filesystem.
+
+Answer: `cat /proc/{interrupts,dma,ioports}`
 
 ----
-Book last page viewed: 27 (ch. 3)
+Book last page viewed: 36 (ch. 3)
