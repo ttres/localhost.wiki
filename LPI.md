@@ -47,6 +47,19 @@ Reporting your hardware
 * _lsdev_: displays information about your system's hardware (interrupt addresses, I/O ports);
 * _lspci_: displays information about your system's PCI buses and installed devices.
 
+Manipulating modules
+* _lsmod_: for each kernel module loaded, display its name, size, use count, and a list of other referring modules;
+* _insmod_: insert a module into the running kernel;
+* _rmmod_: remove modules from the running kernel;
+* _modinfo_: display information about a module;
+* _modprobe_: wrapper around _insmod_ (load modules along with their prerequisites) and _rmmod_);
+
+Device management definitions
+* _sysfs_: RAM-based filesystem; exports kernel data structures to user space;
+* _udev_: a process that uses _sysfs_ to get info about the hardware and creates dynamic device files;
+* D-Bus: application that uses _sysfs_ to implement a message bus daemon;
+* _hald_: a daemon process that maintains a database of connected devices to the system.
+
 ## On the Exam
 > p. 28: should be familiar with the general configuration requirements and layout of the BIOS configuration screens for a typical PC.
 
@@ -55,4 +68,4 @@ Reporting your hardware
 Answer: `cat /proc/{interrupts,dma,ioports}`
 
 ----
-Book last page viewed: 36 (ch. 3)
+Book last page viewed: 41 (ch. 4)
