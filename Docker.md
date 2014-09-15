@@ -48,3 +48,5 @@ Integration testing with [[Maven]] and [[Docker]]: http://www.javacodegeeks.com/
 How to Set Up TravisCI-like [[Continuous Integration]] with [[Docker]] and [[Jenkins]]: "(...) we wanted our tests to run whenever a pull request is opened and whenever a new commit is added to an open pull request." https://zapier.com/engineering/continuous-integration-jenkins-docker-github/
 
 Squashing [[Docker]] Images: A common problem when building docker images is that they can get big quickly. A base image can be a tens to hundreds of MB in size. Installing a few packages and running a build can easily create a image that is a 1GB or larger. If you build an application in your container, build artifacts can stick around and end up getting deployed. http://jasonwilder.com/blog/2014/08/19/squashing-docker-images/
+
+Understanding the key differences between [[LXC]] and [[Docker]]: http://www.flockport.com/lxc-vs-docker/
