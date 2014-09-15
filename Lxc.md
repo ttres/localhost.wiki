@@ -9,3 +9,5 @@ Source code: https://github.com/lxc
 
 ## Posts and Articles
 [[LXC]] 1.0 blog post series: https://www.stgraber.org/2013/12/20/lxc-1-0-blog-post-series/
+
+Understanding the key differences between [[LXC]] and [[Docker]]: http://www.flockport.com/lxc-vs-docker/
