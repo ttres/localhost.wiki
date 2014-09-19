@@ -37,3 +37,6 @@ The Operations Report Card: http://opsreportcard.com/
 
 ## Security
 [[SANS]] Critical Security Controls: http://www.sans.org/critical-security-controls/
+
+## Processing Donation
+Folding@Home: [my project performance](http://folding.extremeoverclocking.com/user_summary.php?s=&u=517481).
