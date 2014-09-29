@@ -7,7 +7,7 @@ O '''Eclipse''' nasceu dentro dos laboratórios de uma empresa chamada OTI, que 
 O '''Eclipse''' é o substituto do [[VisualAge]], que era a [[IDE]] oficial da [[IBM]] para programação [[Java]]. 
 
 = Most used plugins =
-ShellEd is a superb shell script editor for [[Eclipse]]. The benefits of this plugin are the integration of man page information for content assist/hover help and the ability to run your project's shell scripts without leaving [[Eclipse]]. http://sourceforge.net/projects/shelled/
+ShellEd is a superb shell script editor for [[Eclipse]]. The benefits of this plugin are the integration of man page information for content assist/hover help and the ability to run your project's shell scripts without leaving [[Eclipse]]. Dependencies should be downloaded from Eclipse Update Site for the release train (DLTK, I'm looking at you!). http://sourceforge.net/projects/shelled/
 
 [[Geppetto]] is an integrated set of tools aimed to simplify the process of developing and consuming [[Puppet]] modules and manifests. http://puppetlabs.github.io/geppetto/. Update site: [http://geppetto-updates.puppetlabs.com/4.x 4.x]
 
