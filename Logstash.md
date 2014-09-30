@@ -11,6 +11,8 @@ Collect & visualize your logs with [[Logstash]], [[Elasticsearch]] & [[Redis]]: 
 
 Using [[Elasticsearch]], [[Logstash]] and [[Kibana]] to create realtime dashboards: https://speakerdeck.com/elasticsearch/using-elasticsearch-logstash-and-kibana-to-create-realtime-dashboards
 
+How to write a [[Logstash]] input plugin: http://www.elasticsearch.org/blog/write-logstash-input-plugin/
+
 ## Other tools configuration
 * [[Tomcat]]: https://developer.s24.com/blog/05-21-2014/tomcat-log-management-with-logstash-and-graylog2.html
 * [[Apache]]: http://untergeek.com/2013/09/11/getting-apache-to-output-json-for-logstash-1-2-x/
