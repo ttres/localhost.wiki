@@ -50,6 +50,8 @@ HotSpot [[JVM]] garbage collection options cheat sheet: http://blog.ragozin.info
 
 When to mock: http://blog.8thlight.com/uncle-bob/2014/05/10/WhenToMock.html
 
+5 error tracking tools [[Java]] developers should know: http://www.takipiblog.com/5-error-tracking-tools-java-developers-should-know/
+
 == Utilitaries APIs ==
 
 AssertJ: Fluent assertions for [[Java]]. http://joel-costigliola.github.io/assertj/index.html
