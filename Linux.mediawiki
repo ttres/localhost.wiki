@@ -124,6 +124,8 @@ Using the <tt>/proc</tt> Filesystem to Examine Your [[Linux]] Inner Working: htt
 == Training and Certifications ==
 Learn Linux, 101: A roadmap for LPIC-1: http://www.ibm.com/developerworks/linux/library/l-lpic1-v3-map/index.html
 
+[[Linux]] Essentials [pt_BR]: http://lcnsqr.com/curso-linux-essentials
+
 == Tricks and Tips ==
 To avoid <tt>rm -rf *</tt> in critical locations, just create an empty file called <tt>-@</tt>: <pre>> -@</pre>
 ----
