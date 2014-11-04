@@ -277,6 +277,8 @@ Provisioning [[Maven]] artifacts with [[Puppet]]: This blog post presents a Pupp
 
 How To Install [[Puppet]] To Manage Your Server Infrastructure: how to configure [[Puppet]] in the DigitalOcean infrastructure. https://www.digitalocean.com/community/tutorials/how-to-install-puppet-to-manage-your-server-infrastructure
 
+Simple and powerful reusability features every module should have: http://www.example42.com/2014/10/29/reusability-features-every-module-should-have/
+
 === Troubleshooting ===
 Official troubleshooting: http://docs.puppetlabs.com/guides/troubleshooting.html
 
