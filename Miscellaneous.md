@@ -28,6 +28,8 @@ Why [[Android]] SSL was downgraded from AES256-SHA to RC4-MD5 in late 2010: http
 ## Methodology
 The Twelve-Factor App: methodology to build software-as-a-service apps. http://12factor.net/
 
+[[Chef]] cookbook development process: (should be ajusted to [[Puppet]] modules) http://devopslove.blogspot.co.uk/2014/04/cookbook-development-process.html
+
 ## System administration
 Awesome Sysadmin: A curated list of amazingly awesome open source sysadmin resources. https://github.com/kahun/awesome-sysadmin
 
