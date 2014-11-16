@@ -22,6 +22,8 @@ Shipyard: a web-UI for [[Docker]]. [Main page](http://shipyard-project.com/), [G
 
 [[MCollective]] [[Docker]] agent: https://github.com/aschmidt75/mcollective-docker-agent
 
+[[Docker]]-[[Vagrant]]-images: all the necessary ingredients to build a [[Docker]] image for use with [[Vagrant]]. https://github.com/BashtonLtd/docker-vagrant-images
+
 ## Articles and posts
 Can Containers and Configuration Management Co-exist? http://puppetlabs.com/blog/can-containers-and-configuration-management-co-exist
 
