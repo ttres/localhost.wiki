@@ -89,6 +89,8 @@ To install plugins [http://stackoverflow.com/questions/3877055/how-to-use-bundle
 == Tools ==
 Magnum: a tool for rapid, consistent, and best practice [[Puppet]] module development. Generates a complete module structure with puppet-lint, rspec-puppet, [[Serverspec]] and [[Vagrant]] integration. https://github.com/tehmaspc/magnum
 
+[[Docker]]-[[Vagrant]]-images: all the necessary ingredients to build a [[Docker]] image for use with [[Vagrant]]. https://github.com/BashtonLtd/docker-vagrant-images
+
 == Posts ==
 
 The Hardest, Most Rewarding Job I’ve Ever Had: http://mitchellhashimoto.com/post/18870472135/hardest-and-most-rewarding-job 
