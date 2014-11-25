@@ -145,3 +145,5 @@ Server names schemes: for those not naming cattle, but pets. http://namingscheme
 16 commands to check hardware information on [[Linux]]: http://www.binarytides.com/linux-commands-hardware-info/
 
 .bashrc PS1 generator: Generate your <tt>.bashrc</tt> PS1 prompt easily with a drag and drop interface. http://bashrcgenerator.com/
+
+Common [[Unix]] commands: table with same commands on different OS: Solaris, RedHat, Debian/Ubuntu, HP-UX and AIX. http://www.datadisk.co.uk/html_docs/misc/unix_commands.htm
