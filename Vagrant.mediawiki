@@ -78,6 +78,8 @@ To install plugins [http://stackoverflow.com/questions/3877055/how-to-use-bundle
 
 [https://github.com/steeve/boot2docker Boot2Docker] [[Vagrant]] box: If you work solely with [[Docker]], this box lets you keep your [[Vagrant]] workflow and work in the most minimal [[Docker]] environment possible. https://github.com/mitchellh/boot2docker-vagrant-box
 
+[[Bash]] auto-completion: https://github.com/kura/vagrant-bash-completion
+
 == Books ==
 [[Vagrant]]: Up and Running. http://shop.oreilly.com/product/0636920026358.do
 == Twitter ==
