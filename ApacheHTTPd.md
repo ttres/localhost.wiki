@@ -6,3 +6,6 @@ Home page: http://httpd.apache.org/
 
 ## Security
 Stronger cyphers: high level security configuration snippet. https://cipherli.st/
+
+## IBM HTTPd Server (IHS)
+Performance tuning: http://publib.boulder.ibm.com/httpserv/ihsdiag/ihs_performance.html
