@@ -7,5 +7,7 @@ Home page: http://httpd.apache.org/
 ## Security
 Stronger cyphers: high level security configuration snippet. https://cipherli.st/
 
+SSL Server Test: online test to check a website SSL security level. https://www.ssllabs.com/ssltest/
+
 ## IBM HTTPd Server (IHS)
 Performance tuning: http://publib.boulder.ibm.com/httpserv/ihsdiag/ihs_performance.html
