@@ -129,6 +129,7 @@ Partition layout
 * restore: `sfdisk /dev/hda < partition_backup.txt`
 
 ### Objective 2: install a boot manager
+
 Starting Linux consists of the following two basic phases:
 1. run the boot loader from the boot device
 1. launch the Linux kernel and start processes
