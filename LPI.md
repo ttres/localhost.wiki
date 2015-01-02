@@ -78,5 +78,31 @@ Kernel parameters list: https://www.kernel.org/doc/Documentation/kernel-paramete
 Kernel options/parameters can be passed on the kernel command line; module options are specified in `/etc/modules.conf`. Messages and logs are displayed on the system console, and can be viewed using the `dmesg` command. _Syslog_ messages can be found in `/var/log/messages`.
 
 ## Objective 3: Change the runlevels and shut down or reboot system
+The _init_ process starts all other processes and place the system in the correct runlevel.
+
+Typical runlevels:
+* 0: halt;
+* 1,s,S: single-user (or maintenance) mode; network, web servers and file sharing are not started;
+* 2: multiuser mode; default runlevel on Debian-based systems; without NFS or X Window on RedHat-based systems;
+* 3: multiuser mode; default runlevel on RedHat-based systems, without X Window; not used on Debian-based systems;
+* 4: unused
+* 5: multiuser mode; full multiuser on RedHat-based systems, with GUI login; not used on Debian-based systems;
+* 6: reboot;
+
+Single-User mode
+* in GRUB, add '1' or 'single' to the end of the line that boots the kernel
+* `init 1` (side effect: it gives no warning to logged-in users)
+
+Overview of the `/etc` directory tree and the _init_ process
+* `/etc`
+    * `/rc.sysinit`: system initialization script for RedHat-based systems; changes to this file are lost on system upgrade
+    * `/init.d/rcS`: system initialization script for Debian-based systems
+    * `/rc.local`: script called after all other _init_ scripts (only on RedHat-based systems); changes on this file are *not* lost in an upgrade
+    * `/rc`: script used to change between runlevels (only on RedHat-based systems)
+    * `/init.d`: contain individual startup/shutdown scripts for each service on the system
+    * `/rc0.d` through `/rc6.d`: contains symbolic/soft links to the scripts in the `/etc/init.d` directory
+
+Setting the default runlevel
+
 ----
-Book last page viewed: 44 (ch. 4)
+Book last page viewed: 48 (ch. 4)
