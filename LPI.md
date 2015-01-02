@@ -128,5 +128,37 @@ Partition layout
 * backup: `sfdisk -d /dev/hda > partition_backup.txt`
 * restore: `sfdisk /dev/hda < partition_backup.txt`
 
+### Objective 2: install a boot manager
+Starting Linux consists of the following two basic phases:
+1. run the boot loader from the boot device
+1. launch the Linux kernel and start processes
+
+LILO: load the Linux kernel into memory an start it
+* the boot loader: program intended to find and load a kernel
+* the lilo command: install and configure the LILO boot loader
+
+Booting GRUB: a certain sequence of commands are expected
+
+2. `root` _device_
+2. `kernel` _filename [options]_
+2. `initrd` _filename_
+2. `boot`
+
+For example, the following sequence would boot a stock Red Hat 8.0 system with _/boot_ on _/dev/hda1_ and _/_ on _/dev/hda2_:
+
+1. grub> **root (hd0,0)**
+1. grub> **kernel /vmlinuz-2.4.18-14 ro root=/dev/hda2**
+1. grub> **initrd /initrd-2.4.18-14.img**
+1. grub> **boot**
+
+### Objective 3: manage shared libraries
+The `ldd` command could be used to display shared libraries required by a program.
+
+The `LD_LIBRARY_PATH` environment variable can be used to set paths where shared libraries are available.
+
+The `ld.so.conf` file contains libraries paths to include in the `/etc/ld.so.cache` index. The command `ldconfig` is used to manage this index.
+
+### Objective 4: use Debian package management
+
 ----
-Book last page viewed: 55 (ch. 4)
+Book last page viewed: 66 (ch. 4)
