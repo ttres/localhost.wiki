@@ -77,7 +77,7 @@ Kernel parameters list: https://www.kernel.org/doc/Documentation/kernel-paramete
 
 Kernel options/parameters can be passed on the kernel command line; module options are specified in `/etc/modules.conf`. Messages and logs are displayed on the system console, and can be viewed using the `dmesg` command. _Syslog_ messages can be found in `/var/log/messages`.
 
-## Objective 3: Change the runlevels and shut down or reboot system
+### Objective 3: Change the runlevels and shut down or reboot system
 The _init_ process starts all other processes and place the system in the correct runlevel.
 
 Typical runlevels:
@@ -102,7 +102,31 @@ Overview of the `/etc` directory tree and the _init_ process
     * `/init.d`: contain individual startup/shutdown scripts for each service on the system
     * `/rc0.d` through `/rc6.d`: contains symbolic/soft links to the scripts in the `/etc/init.d` directory
 
-Setting the default runlevel
+Setting the default runlevel: _init_ reads the `/etc/inittab` config file
+
+Determining your system's runlevel: use the `runlevel` command
+
+Changing runlevels with `init` and `telinit`: `init n`, where 'n' is the desired runlevel
+
+## Linux installation and package management (topic 102)
+### Objective 1: design a hard disk layout
+Factors that influence the choice of a disk layout plan:
+* the amount of disk space
+* the size of the system
+* what the system will be used for
+* how and where backups will be performed
+
+Mount point: a directory where the filesystem partition will hook; should exist;
+
+Superblock: a block on each filesystem that contains metadata information about the filesystem layout (type, size, and status); equivalent to [[Microsoft]] FAT;
+
+MBR (master boot record): a small program that contains information about your hard disk partitions and loads the OS
+* backup: `dd if=/dev/hda of=~/mbr.txt count=1 bs=512`
+* restore: `dd if=~/mbr.txt of=/dev/hda count=1 bs=512`
+
+Partition layout
+* backup: `sfdisk -d /dev/hda > partition_backup.txt`
+* restore: `sfdisk /dev/hda < partition_backup.txt`
 
 ----
-Book last page viewed: 48 (ch. 4)
+Book last page viewed: 55 (ch. 4)
