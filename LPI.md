@@ -34,7 +34,7 @@ LPIC Level 1 = LPI 101 + LPI 102
         1. create and change hard and symbolic links (__2__)
         1. find system files and place files in the correct location (__2__)
 
-## System Architecture (Topic 101.1)
+## System architecture (topic 101.1)
 ### Objective 1: Determine and Configure Hardware Settings
 * BIOS must configure
     * Date and time
@@ -67,5 +67,16 @@ Device management definitions
 
 Answer: `cat /proc/{interrupts,dma,ioports}`
 
+## Change runlevels and shut down or reboot system (topic 101.2 and 101.3)
+### Objective 2: Boot the system
+Boot loaders:
+* LILO
+* GRUB
+
+Kernel parameters list: https://www.kernel.org/doc/Documentation/kernel-parameters.txt
+
+Kernel options/parameters can be passed on the kernel command line; module options are specified in `/etc/modules.conf`. Messages and logs are displayed on the system console, and can be viewed using the `dmesg` command. _Syslog_ messages can be found in `/var/log/messages`.
+
+## Objective 3: Change the runlevels and shut down or reboot system
 ----
-Book last page viewed: 41 (ch. 4)
+Book last page viewed: 44 (ch. 4)
