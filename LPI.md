@@ -160,6 +160,19 @@ The `LD_LIBRARY_PATH` environment variable can be used to set paths where shared
 The `ld.so.conf` file contains libraries paths to include in the `/etc/ld.so.cache` index. The command `ldconfig` is used to manage this index.
 
 ### Objective 4: use Debian package management
+Debian package names have three common elements:
+* package name: short and descritive, multiple words are separated by hyphens
+* version number: numeric, most in the form _major.minor.patchlevel_
+* file extension: by default, _.deb_
+
+`dpkg` is the original package management tool, and operates on _.deb_ files; `apt-get` uses packages names, obtaining them from a predefined source; `dselect` offers an interactive menu that allows admins to select from a list of available packages; `alien` allows the use of non-Debian packages, such as RPM format.
+
+`dpkg`
+* `-i package_file`: install the package contained in _package_file_
+* `-l [pattern]`: display info for installed package names that match _pattern_
+* `-r package`: remove everything for _package_
+* `-s package`: report status for _package_
+* `-S pattern`: search for filename matching _pattern_ from installed packages
 
 ----
-Book last page viewed: 66 (ch. 4)
+Book last page viewed: 68 (ch. 4)
