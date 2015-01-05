@@ -209,6 +209,28 @@ RPM packages have four common elements:
 * `search`
 
 ## GNU and Unix commands (topic 103)
+### Objective 1: work on the command line
+Shell variable basics
+* `PS1` (prompt string 1): it is the content of the command prompt when _bash_ is ready to accept commands
+* `PATH`: the list of all directories that hold commands or other programs to execute
+
+Entering commands sequences: use the _command separator_ (';')
+
+#### Command history and editing
+Command history expansion designators:
+* `!!` (bang-bang): refers to the most recent command
+* `!n`: refers to command _n_ from the history
+* `^string1^string2`: repeat the last command, replacing the first occurence of _string1_ with _string2_
+
+Command substitution: use `$(command)` or _\`command\`_
+
+### Objective 2: process text stream using filters
+### Objective 3: perform basic file management
+### Objective 4: use streams, pipes, and redirects
+### Objective 5: create, monitor, and kill processes
+### Objective 6: modify process execution priorities
+### Objective 7: search text files using regular expressions
+### Objective 8: perform basic file editing operations using _vi_
 
 ----
-Book last page viewed: 83 (ch. 4)
+Book last page viewed: 94 (ch. 4)
