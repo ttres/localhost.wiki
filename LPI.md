@@ -185,5 +185,30 @@ Debian package names have three common elements:
     * `update`: fetch a list of currently available packages
     * `upgrade`: upgrade a system's complete set of packages to current versions safely
 
+### Objective 5: use RedHat package manager (RPM)
+RPM packages have four common elements:
+* name: short and descritive, multiple words are separated by hyphens
+* version number: numeric, most in the form _major.minor.patchlevel_
+* revision: a simple release number for the package
+* architecture: one of _i386_, _i586_, _i686_, _athlon_, _alpha_, _ia64_, _ppc_, _sparc_, _noarch_
+
+`rpm`
+* modes
+    * `-i`: install
+    * `-U`: upgrade
+    * `-e`: uninstall (erase)
+    * `-q`: query
+    * `-V`: verify
+
+`yum` (Yellowdog Updater Modified)
+* `install`
+* `erase`
+* `update`
+* `list`
+* `info`
+* `search`
+
+## GNU and Unix commands (topic 103)
+
 ----
-Book last page viewed: 68 (ch. 4)
+Book last page viewed: 83 (ch. 4)
