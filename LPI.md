@@ -174,5 +174,16 @@ Debian package names have three common elements:
 * `-s package`: report status for _package_
 * `-S pattern`: search for filename matching _pattern_ from installed packages
 
+`apt-get`
+* options
+    * `-d`: download, but do not install
+    * `-s`: simulate a package change
+    * `-y`: respond _yes_ to all prompts
+* commands
+    * `install`: install or upgrade packages by name
+    * `remove`: remove specified packages
+    * `update`: fetch a list of currently available packages
+    * `upgrade`: upgrade a system's complete set of packages to current versions safely
+
 ----
 Book last page viewed: 68 (ch. 4)
