@@ -224,7 +224,19 @@ Command history expansion designators:
 
 Command substitution: use `$(command)` or _\`command\`_
 
+Manpages:
+* 1: user programs
+* 2: system calls
+* 3: library calls
+* 4: special files (usually found in _/dev_)
+* 5: file formats
+* 6: games
+* 7: miscellaneous
+* 8: system administration
+
 ### Objective 2: process text stream using filters
+`cat`, `cut` (print just a column of a file, separeted by TAB), `expand` (convert TAB to SPACE), `fmt` (format text to a specified width), `head`, `join` (join two files), `nl` (number the lines of files), `od` (dump files in octal and other formats), `paste` (paste together corresponding lines; similar to _join_), `pr` (.....)
+
 ### Objective 3: perform basic file management
 ### Objective 4: use streams, pipes, and redirects
 ### Objective 5: create, monitor, and kill processes
@@ -233,4 +245,4 @@ Command substitution: use `$(command)` or _\`command\`_
 ### Objective 8: perform basic file editing operations using _vi_
 
 ----
-Book last page viewed: 94 (ch. 4)
+Book last page viewed: 104 (ch. 6)
