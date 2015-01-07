@@ -238,7 +238,16 @@ Manpages:
 `cat`, `cut` (print just a column of a file, separeted by TAB), `expand` (convert TAB to SPACE), `fmt` (format text to a specified width), `head`, `join` (join two files), `nl` (number the lines of files), `od` (dump files in octal and other formats), `paste` (paste together corresponding lines; similar to _join_), `pr` (convert text file into a paginated, columnar version, with headers and page fills), `sort`, `split`, `tac` (opposite of `cat`, prints text in reverse order), `tail`, `tr` (translate chars from one string to another), `unexpand` (convert SPACE to TAB), `uniq`, `wc`.
 
 ### Objective 3: perform basic file management
+`bzip2`/`bunzip2` (compress and uncompress files), `cp`, `cpio` (create and extract archives), `dd` (convert and copies files; operates on block devices), `file` (determine the kind of file being queried), `find`, `gzip`/`gunzip`, `mkdir`, `mv`, `rm`, `rmdir`, `touch`.
 
+File-naming wildcards (file globbing):
+* *: match zero or more characters
+* ?: match one character
+* [characters]: match any single character listed
+* [!characters]: match any single character other than listed
+* [a-z]: match any single character from among the range listed
+* [!a-z]: match any single character from among the characters not in the range listed
+* {f1,f2,f3}, f{1,2,3}: create strings _f1_, _f2_ and _f3_
 
 ### Objective 4: use streams, pipes, and redirects
 ### Objective 5: create, monitor, and kill processes
@@ -247,4 +256,4 @@ Manpages:
 ### Objective 8: perform basic file editing operations using _vi_
 
 ----
-Book last page viewed: 111 (ch. 6)
+Book last page viewed: 122 (ch. 6)
