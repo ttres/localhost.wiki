@@ -235,9 +235,11 @@ Manpages:
 * 8: system administration
 
 ### Objective 2: process text stream using filters
-`cat`, `cut` (print just a column of a file, separeted by TAB), `expand` (convert TAB to SPACE), `fmt` (format text to a specified width), `head`, `join` (join two files), `nl` (number the lines of files), `od` (dump files in octal and other formats), `paste` (paste together corresponding lines; similar to _join_), `pr` (.....)
+`cat`, `cut` (print just a column of a file, separeted by TAB), `expand` (convert TAB to SPACE), `fmt` (format text to a specified width), `head`, `join` (join two files), `nl` (number the lines of files), `od` (dump files in octal and other formats), `paste` (paste together corresponding lines; similar to _join_), `pr` (convert text file into a paginated, columnar version, with headers and page fills), `sort`, `split`, `tac` (opposite of `cat`, prints text in reverse order), `tail`, `tr` (translate chars from one string to another), `unexpand` (convert SPACE to TAB), `uniq`, `wc`.
 
 ### Objective 3: perform basic file management
+
+
 ### Objective 4: use streams, pipes, and redirects
 ### Objective 5: create, monitor, and kill processes
 ### Objective 6: modify process execution priorities
@@ -245,4 +247,4 @@ Manpages:
 ### Objective 8: perform basic file editing operations using _vi_
 
 ----
-Book last page viewed: 104 (ch. 6)
+Book last page viewed: 111 (ch. 6)
