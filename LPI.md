@@ -1,7 +1,5 @@
 # Definition
-TODO write about
-# Study material
-TODO write about
+This page contains a summary for the LPI 101 and 102 study materials. It was created and updated during my exam preparation term.
 # Study résumé
 LPIC Level 1 = LPI 101 + LPI 102
 
@@ -250,10 +248,31 @@ File-naming wildcards (file globbing):
 * {f1,f2,f3}, f{1,2,3}: create strings _f1_, _f2_ and _f3_
 
 ### Objective 4: use streams, pipes, and redirects
+Standard I/O and default file descriptors:
+* stdin: text input stream, attached to the keyboard, a.k.a _file descriptor 0_
+* stdout: text output stream for normal program output, attached to the terminal, a.k.a _file descriptor 1_
+* stderr: text output stream for errors or other information unrelated to the successful results, attached to the terminal, a.k.a _file descriptor 2_
+
+Redirections
+* `cmd > file` or `cmd 1> file`: send _stdout_ to _file_
+* `cmd 2> file`: send _stderr_ to _file_
+* `cmd > file 2>&1`: send _stdout_ and _stderr_ to _file_
+* `cmd > file1 2> file2`: send _stdout_ to _file1_ and _stderr_ to _file2_
+* `cmd < file`: receive _stdin_ from _file_
+* `cmd >> file` or `cmd 1>> file`: append _stdout_ to _file_
+* `cmd 2>> file`: append _stderr_ to _file_
+* `cmd >> file 2>&1`: append _stdout_ and _stderr_ to _file_
+* `cmd1 | cmd2`: pipe _stdout_ from _cmd1_ to _cmd2_
+* `cmd1 2>&1 | cmd2`: pipe _stdout_ and _stderr_ from _cmd1_ to _cmd2_
+
+`tee`: read from standard input and write both to one or more _files_ and to standard output
+
+`xargs`: execute a command multiple times, appending the arguments found in the standard input
+
 ### Objective 5: create, monitor, and kill processes
 ### Objective 6: modify process execution priorities
 ### Objective 7: search text files using regular expressions
 ### Objective 8: perform basic file editing operations using _vi_
 
 ----
-Book last page viewed: 122 (ch. 6)
+Book last page viewed: 127 (ch. 6)
