@@ -270,9 +270,26 @@ Redirections
 `xargs`: execute a command multiple times, appending the arguments found in the standard input
 
 ### Objective 5: create, monitor, and kill processes
+Processes: have PID, UID, GID, PPID (parent PID) and environment; _init_ has PID 1;
+
+Process monitoring
+`ps`, `pstree` (display a hierarchical list of processes in a tree format), `top`, `free`, `uptime`.
+
+Signaling active processes
+* SIGHUP (1): hang up
+* SIGINT (2): interrupt; stop running; Ctrl-C
+* SIGKILL (9): kill; stop unconditionally and immediately
+* SIGTERM (15): terminate, nicely if possible
+* SIGTSTP (20): stop executing, ready to continue; Ctrl-Z
+* SIGCONT (18): continue execution; used with `fg` or `bg` commands after stopping a process with Ctrl-Z
+
+`kill` (sends a specific signal to processes), `bg` (place a process in the background), `fg` (place a process in the foreground), `jobs` (list the active jobs), `nohup` (run a command immune to hangups).
+
 ### Objective 6: modify process execution priorities
+
+
 ### Objective 7: search text files using regular expressions
 ### Objective 8: perform basic file editing operations using _vi_
 
 ----
-Book last page viewed: 127 (ch. 6)
+Book last page viewed: 140 (ch. 6)
