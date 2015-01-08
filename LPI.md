@@ -273,6 +273,7 @@ Redirections
 Processes: have PID, UID, GID, PPID (parent PID) and environment; _init_ has PID 1;
 
 Process monitoring
+
 `ps`, `pstree` (display a hierarchical list of processes in a tree format), `top`, `free`, `uptime`.
 
 Signaling active processes
@@ -286,10 +287,50 @@ Signaling active processes
 `kill` (sends a specific signal to processes), `bg` (place a process in the background), `fg` (place a process in the foreground), `jobs` (list the active jobs), `nohup` (run a command immune to hangups).
 
 ### Objective 6: modify process execution priorities
+Nice:
+* `nice`: from -20 to +19, the lower the number the higher the priority; only _root_ can raise the priority
+* `renice`: same as `nice`, but for already running processes
 
+With `nice`, a leading dash can indicate a nice number (e.g., -10), including a negative one with a second dash (e.g., --10). On the other hand, `renice` does not need the dash.
 
 ### Objective 7: search text files using regular expressions
+Regular expression position anchors:
+* ^: match at the beginning of a line
+* $: match at the end of a line
+* \<\>: match word boundaries
+
+Regular expression POSIX character classes:
+* [:alnum:]: alphanumeric [a-zA-Z0-9]
+* [:alpha:]: alphabetic [a-zA-Z]
+* [:blank:]: spaces or tabs
+* [:cntrl:]: control characters
+* [:digit:]: numeric digits [0-9]
+* [:graph:]: any visible character
+* [:lower:]: lowercase [a-z]
+* [:print:]: noncontrol characters
+* [:punct:]: punctuation characters
+* [:space:]: whitespace
+* [:upper:]: uppercase [A-Z]
+* [:xdigit:]: hex digits [0-9a-fA-F]
+
+Regular expression character sets:
+* [abc]: single-character group, match any single character
+* [a-z]: range, match any single character from among the range
+* [^abc]: inverse match, match any single character not among the enclosed
+* [^a-z]: inverse match, match any single character not among in the range
+* . (dot): match any single character except a newline
+
+Regular expression modifiers (for `grep` and `egrep`):
+* * (asterisk): match zero or more of the single character that precedes it
+* \?, ?: match zero or one instance of the preceding _regex_
+* \+, +: match one or more instances of the preceding _regex_
+* \{n,m\}, {n,m}: match a range of occurrences of the single character or _regex_ that precedes this construct; _{n}_ matches _n_ occurrences, _{n,}_ matches least _n_ occurrences, and _{n,m}_ matches any number of occurrences from _n_ to _m_, inclusively
+* \|, |: alternation; match either the _regex_ specified before or after the vertical bar
+* \(regex\), (regex): grouping; matches _regex_, but it can be modified as a whole and used in back references
+
+`grep`, `sed`.
+
 ### Objective 8: perform basic file editing operations using _vi_
 
 ----
-Book last page viewed: 140 (ch. 6)
+Book last page viewed: 155 (ch. 6)
