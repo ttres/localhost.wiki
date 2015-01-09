@@ -331,6 +331,18 @@ Regular expression modifiers (for `grep` and `egrep`):
 `grep`, `sed`.
 
 ### Objective 8: perform basic file editing operations using _vi_
+Vim reference: http://www.vim.org/
+
+Identify command an insert modes, how to switch between them, and how to perform basic navigation and editing tasks.
+
+## Devices, Linux filesystems, and the Filesystem Hierarchy Standard (Topic 104)
+### Objective 1: create partitions and filesystems
+### Objective 2: maintain the integrity of filesystems
+### Objective 3: control filesystem mounting and unmounting
+### Objective 4: set and view disk quotas
+### Objective 5: manage file permissions and ownership
+### Objective 6: create and change hard and symbolic links
+### Objective 7: find system files and place files in the correct location
 
 ----
-Book last page viewed: 155 (ch. 6)
+Book last page viewed: 160 (ch. 7)
