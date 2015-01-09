@@ -354,13 +354,6 @@ Disk partitions:
 * extended: up to 12 _logical partitions_, cannot contain a filesystem, only one may exist on a single physical disk;
 * logical: exist _within_ the extended partition, numbered from 5 to 16.
 
-### Objective 2: maintain the integrity of filesystems
-### Objective 3: control filesystem mounting and unmounting
-### Objective 4: set and view disk quotas
-### Objective 5: manage file permissions and ownership
-### Objective 6: create and change hard and symbolic links
-### Objective 7: find system files and place files in the correct location
-
 The root filesystem and mount points:
 * _/_
     * _/bin_ and _/sbin_: required system binary programs; must be part of the _/_ partition
@@ -372,6 +365,13 @@ The root filesystem and mount points:
     * _/tmp_: temporary files
     * _/var_: log and variables files
     * _/usr_: user commands, source code and documentation
+
+### Objective 2: maintain the integrity of filesystems
+### Objective 3: control filesystem mounting and unmounting
+### Objective 4: set and view disk quotas
+### Objective 5: manage file permissions and ownership
+### Objective 6: create and change hard and symbolic links
+### Objective 7: find system files and place files in the correct location
 
 ----
 Book last page viewed: 165 (ch. 7)
