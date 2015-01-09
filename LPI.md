@@ -337,6 +337,23 @@ Identify command an insert modes, how to switch between them, and how to perform
 
 ## Devices, Linux filesystems, and the Filesystem Hierarchy Standard (Topic 104)
 ### Objective 1: create partitions and filesystems
+_Filesystem_ definitions:
+* the way files and directories are physically structured on a disk or other storage medium;
+* the structure and contents of some storage medium.
+
+Hard disk devices:
+* _/dev/hda_: primary master IDE
+* _/dev/hdb_: primary slave IDE
+* _/dev/hdc_: secondary master IDE
+* _/dev/hdd_: secondary slave IDE
+* _/dev/sda_: first SCSI drive
+* _/dev/sdb_: second SCSI drive (and so on)
+
+Disk partitions:
+* primary: limited to 4 partitions, one can be replaced with an _extended partition_, one may be marked _active_ so BIOS can select it for boot;
+* extended: up to 12 _logical partitions_, cannot contain a filesystem, only one may exist on a single physical disk;
+* logical: exist _within_ the extended partition, numbered from 5 to 16.
+
 ### Objective 2: maintain the integrity of filesystems
 ### Objective 3: control filesystem mounting and unmounting
 ### Objective 4: set and view disk quotas
@@ -344,5 +361,17 @@ Identify command an insert modes, how to switch between them, and how to perform
 ### Objective 6: create and change hard and symbolic links
 ### Objective 7: find system files and place files in the correct location
 
+The root filesystem and mount points:
+* _/_
+    * _/bin_ and _/sbin_: required system binary programs; must be part of the _/_ partition
+    * _/dev_: device files; must be part of the _/_ partition
+    * _/etc_: configuration information used on boot; must be part of the _/_ partition
+    * _/lib_: shared libraries; must be part of the _/_ partition
+    * _/boot_: static files used by the boot loader
+    * _/home_: user files
+    * _/tmp_: temporary files
+    * _/var_: log and variables files
+    * _/usr_: user commands, source code and documentation
+
 ----
-Book last page viewed: 160 (ch. 7)
+Book last page viewed: 165 (ch. 7)
