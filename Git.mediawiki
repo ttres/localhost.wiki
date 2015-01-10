@@ -69,6 +69,9 @@ oh-my-[[git]]: an opinionated [[bash]]-prompt. https://github.com/arialdomartini
 sexy-[[bash]]-prompt: [[bash]] prompt with colors, [[git]] statuses, and [[git]] branches. https://github.com/twolfson/sexy-bash-prompt
 
 .gitignore.io: create useful .gitignore for your project. http://gitignore.io/
+
+A game to learn [[Git]]: https://github.com/hgarc014/git-game
+
 == Books ==
 Pro [[Git]]: http://progit.org/ 
 
