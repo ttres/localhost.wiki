@@ -366,7 +366,27 @@ The root filesystem and mount points:
     * _/var_: log and variables files
     * _/usr_: user commands, source code and documentation
 
+Managing partitions:
+* `fdisk`: manipulate or display the partition table
+
+Creating filesystems:
+* `mkfs`: make a new filesystem
+
+Creating swap partitions
+* `mkswap`: prepare a partition for use as swap space
+
 ### Objective 2: maintain the integrity of filesystems
+Monitoring free disk space and inodes:
+* `df`: display overall disk utilization
+    * `-h`: enable human readable format
+    * `-i`: remaining inodes rather than the default disk space
+
+Monitoring disk usage:
+* `du`: display disk utilization information
+
+Modifying a filesystem:
+* `tune2fs`: modify tunable parameters on _ext2_ or _ext3_ filesystem
+
 ### Objective 3: control filesystem mounting and unmounting
 ### Objective 4: set and view disk quotas
 ### Objective 5: manage file permissions and ownership
@@ -374,4 +394,4 @@ The root filesystem and mount points:
 ### Objective 7: find system files and place files in the correct location
 
 ----
-Book last page viewed: 165 (ch. 7)
+Book last page viewed: 171 (ch. 7)
