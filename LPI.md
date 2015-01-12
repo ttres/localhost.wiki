@@ -396,7 +396,20 @@ Checking and repairing filesystems:
 * `xfs_metadump`: debugging tool that copies the metadata from an XFS filesystem to a file
 
 ### Objective 3: control filesystem mounting and unmounting
+Manage the filesystem table:
+* `/dev/fstab`: keeps mount points information, like
+    * device: name, UUID or label
+    * mount point: directory on which the filesystem is to be mounted
+    * filesystem type: _ext{2-4}_, _swap_, _nfs_, _iso9660_, ...
+    * mount options: comma-separated list of options
+    * dump frequency: how often to dump each filesystem; usually set to __1__ for native, and __0__ for others
+    * pass number for _fsck_
+        * 1: for the root filesystem, check first
+        * 2: to check afte those with a __1__
+        * 0: not to check
 
+Mount filesystems:
+* `mount`: to mount filesystems into the filesystem hierarchy
 
 ### Objective 4: set and view disk quotas
 ### Objective 5: manage file permissions and ownership
@@ -404,4 +417,4 @@ Checking and repairing filesystems:
 ### Objective 7: find system files and place files in the correct location
 
 ----
-Book last page viewed: 181 (ch. 7)
+Book last page viewed: 184 (ch. 7)
