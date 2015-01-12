@@ -386,12 +386,22 @@ Monitoring disk usage:
 
 Modifying a filesystem:
 * `tune2fs`: modify tunable parameters on _ext2_ or _ext3_ filesystem
+* `xfs_info`: print out information about XFS partitions
+
+Checking and repairing filesystems:
+* `fsck`: check filesystem for errors and optionally correct them
+    * `e2image`: save critical _ext2_ filesystem data to a file (http://linux.about.com/library/cmd/blcmdl8_e2image.htm)
+    * `dumpe2fs`: prints _ext2_ superblock and blocks group information for a filesystem (http://linux.about.com/library/cmd/blcmdl8_dumpe2fs.htm)
+    * `debugfs`: iterative _ext2_ filesystem debugger (http://linux.about.com/library/cmd/blcmdl8_debugfs.htm)
+* `xfs_metadump`: debugging tool that copies the metadata from an XFS filesystem to a file
 
 ### Objective 3: control filesystem mounting and unmounting
+
+
 ### Objective 4: set and view disk quotas
 ### Objective 5: manage file permissions and ownership
 ### Objective 6: create and change hard and symbolic links
 ### Objective 7: find system files and place files in the correct location
 
 ----
-Book last page viewed: 171 (ch. 7)
+Book last page viewed: 181 (ch. 7)
