@@ -72,6 +72,8 @@ sexy-[[bash]]-prompt: [[bash]] prompt with colors, [[git]] statuses, and [[git]]
 
 A game to learn [[Git]]: https://github.com/hgarc014/git-game
 
+git-extras: repo summary, repl, changelog population, author commit percentages and more . https://github.com/tj/git-extras
+
 == Books ==
 Pro [[Git]]: http://progit.org/ 
 
@@ -138,6 +140,8 @@ Setting up the Perfect [[Git]] Command Line Environment on [[Windows]]: http://w
 How to handle big repositories with [[git]]: https://blogs.atlassian.com/2014/05/handle-big-repositories-git/
 
 [[Git]] + [[Gerrit]] workflow: http://www.bsiag.com/scout/git-gerrit-workflow/
+
+[[Git]] best practices: best practices vary from environment to environment, and there is no One True Answer, but still, this represents a consensus from [[Git]] and in some cases helps you frame the discussion for the generation of your very own best practices. https://sethrobertson.github.io/GitBestPractices/
 
 == Funny ==
 [[Git]] debbuging flowchart: http://t.co/WFGPDefaKy
