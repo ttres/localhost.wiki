@@ -110,6 +110,9 @@ StdLib: [http://puppetlabs.com/blog/module-of-the-week-puppetlabsstdlib-puppet-l
 [http://puppetlabs.com/blog/module-of-the-week-benoitcattienginx-basic-nginx-configuration/ BenoitCattie/nginx]: configurando o servidor web Nginx; 
 
 [http://projects.puppetlabs.com/projects/hiera/ Hiera]: ''A simple pluggable Hierarchical Database''
+
+Hardening Framework: apply security measures to OS, SSH, MySql, PostgreSQL, Apache, nginx configs. https://telekomlabs.github.io
+
 === Virtual Machines to use Puppet ===
 Official [[Puppet]] Labs repository: http://puppet-vagrant-boxes.puppetlabs.com/
 
