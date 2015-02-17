@@ -37,6 +37,8 @@ Sysadmin Casts: small sysadmin screencasts. https://sysadmincasts.com/
 
 The Operations Report Card: http://opsreportcard.com/
 
+[[AWS]] tips I wish I'd known before I started: collection of tips about using [[AWS]]. https://wblinks.com/notes/aws-tips-i-wish-id-known-before-i-started/
+
 ## Security
 [[SANS]] Critical Security Controls: http://www.sans.org/critical-security-controls/
 
