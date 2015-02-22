@@ -121,6 +121,10 @@ First 5 Minutes Troubleshooting A Server: http://devo.ps/blog/2013/03/06/trouble
 
 Using the <tt>/proc</tt> Filesystem to Examine Your [[Linux]] Inner Working: http://www.maketecheasier.com/proc-filesystem-examine-linux-inner-working
 
+See Bandwidth Usage Per Process With Nethogs Tool: http://www.cyberciti.biz/faq/linux-find-out-what-process-is-using-bandwidth/
+
+20 Linux System Monitoring Tools Every SysAdmin Should Know: http://www.cyberciti.biz/tips/top-linux-monitoring-tools.html
+
 == Training and Certifications ==
 Learn Linux, 101: A roadmap for LPIC-1: http://www.ibm.com/developerworks/linux/library/l-lpic1-v3-map/index.html
 
