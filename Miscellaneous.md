@@ -39,6 +39,9 @@ The Operations Report Card: http://opsreportcard.com/
 
 [[AWS]] tips I wish I'd known before I started: collection of tips about using [[AWS]]. https://wblinks.com/notes/aws-tips-i-wish-id-known-before-i-started/
 
+### Repository Management
+Managing Repositories with [[Pulp]]: http://sysadvent.blogspot.co.uk/2014/12/day-13-managing-repositories-with-pulp.html
+
 ## Security
 [[SANS]] Critical Security Controls: http://www.sans.org/critical-security-controls/
 
