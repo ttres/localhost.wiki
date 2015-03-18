@@ -48,5 +48,10 @@ Managing Repositories with [[Pulp]]: http://sysadvent.blogspot.co.uk/2014/12/day
 ## Documentation
 Write the docs: is a place where the art and science of documentation can be practiced and appreciated. http://docs.writethedocs.org/
 
+## P2P
+Optimizing [[Transmission]] client for speed: http://www.techsupportalert.com/content/optimizing-transmission-bittorrent-client-speed.htm
+
+What is the best block list for [[Transmission]]? https://giuliomac.wordpress.com/2014/02/19/best-blocklist-for-transmission/
+
 ## Processing Donation
 Folding@Home: [my project performance](http://folding.extremeoverclocking.com/user_summary.php?s=&u=517481).
