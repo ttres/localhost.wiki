@@ -20,3 +20,5 @@ Top Performance Mistakes when moving from Test to Production: Excessive [[Loggin
 The 10 Commandments of [[Logging]]: http://www.masterzen.fr/2013/01/13/the-10-commandments-of-logging/
 
 The Log: What every software engineer should know about real-time data's unifying abstraction. http://engineering.linkedin.com/distributed-systems/log-what-every-software-engineer-should-know-about-real-time-datas-unifying
+
+WebSphere 8.5 log interpretation: http://www-01.ibm.com/support/knowledgecenter/SSEQTP_8.5.5/com.ibm.websphere.base.doc/ae/rtrb_readmsglogs.html
