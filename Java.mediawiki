@@ -41,6 +41,8 @@ Safeguard your code: 17 security tips for developers: Test inputs rigorously; St
 
 Vict.ms: Victims is an open source known vulnerability database for [[Java]] components. Can be used as a extension to [[Maven]] Enforce plugin. http://victi.ms/
 
+[[Java]] security tools: [http://docs.oracle.com/javase/7/docs/technotes/tools/#security JavaSE 7], [http://docs.oracle.com/javase/8/docs/technotes/tools/#security JavaSE 8].
+
 == Tricks ==
 Determining What Classes are Loaded by ClassLoaders: how do I determine what classes are currently loaded by the ClassLoader when an application is loaded and running. http://javaevangelist.blogspot.com.br/2013/04/determining-what-classes-are-loaded-by.html
 
