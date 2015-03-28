@@ -7,7 +7,9 @@ Home Page: http://www.docker.io/
 [[JBoss]] page: http://www.jboss.org/docker/
 
 ## Images repository
-Docker Index: https://index.docker.io/
+[[Docker]] Hub: https://hub.docker.com/account/signup/
+
+[[Docker]] Index: https://index.docker.io/
 
 Dock: is a shell script to help you easily bootstrap databases and other tools that you need for development purposes. https://github.com/bripkens/dock
 
@@ -52,3 +54,5 @@ How to Set Up TravisCI-like [[Continuous Integration]] with [[Docker]] and [[Jen
 Squashing [[Docker]] Images: A common problem when building docker images is that they can get big quickly. A base image can be a tens to hundreds of MB in size. Installing a few packages and running a build can easily create a image that is a 1GB or larger. If you build an application in your container, build artifacts can stick around and end up getting deployed. http://jasonwilder.com/blog/2014/08/19/squashing-docker-images/
 
 Understanding the key differences between [[LXC]] and [[Docker]]: http://www.flockport.com/lxc-vs-docker/
+
+Why I love [[Docker]]... and why you'll love it too: http://blog.docker.com/2015/03/why-i-love-docker-and-why-youll-love-it-too/
