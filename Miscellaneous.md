@@ -55,3 +55,6 @@ What is the best block list for [[Transmission]]? https://giuliomac.wordpress.co
 
 ## Processing Donation
 Folding@Home: [my project performance](http://folding.extremeoverclocking.com/user_summary.php?s=&u=517481).
+
+## Lego
+Building Instructions: http://lego.brickinstructions.com/
