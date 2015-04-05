@@ -45,6 +45,8 @@ Managing Repositories with [[Pulp]]: http://sysadvent.blogspot.co.uk/2014/12/day
 ## Security
 [[SANS]] Critical Security Controls: http://www.sans.org/critical-security-controls/
 
+7 security measures to protect your server: good tips to automate with [[Puppet]] and verify with [[ServerSpec]]. https://www.digitalocean.com/community/tutorials/7-security-measures-to-protect-your-servers
+
 ## Documentation
 Write the docs: is a place where the art and science of documentation can be practiced and appreciated. http://docs.writethedocs.org/
 
