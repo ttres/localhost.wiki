@@ -1,7 +1,7 @@
-Puppet Certified Professional
-=============================
+Puppet Certified Professional 2014
+==================================
 
-This is the study résumé I have created to prepare myself for Puppet Certified Professional exam.
+This is the study résumé I have created to prepare myself for Puppet Certified Professional 2014 exam.
 
 #Installation and configuration
 ## Describe installation and configuration of PE, Master and Agent
