@@ -13,10 +13,24 @@ Indentation, not using conditionals inside type declarations, always use quotes 
 ##Demonstrate knowledge of classes and defines
 
 # Modules
+## Describe how to use modules from the Forge
+Installing: puppet module install <module_name>
 
-##Describe how to use modules from the Forge
-##Demonstrate knowledge of module structure
-##Identify module authoring best practices
+## [Demonstrate knowledge of module structure](http://docs.puppetlabs.com/puppet/3.7/reference/modules_fundamentals.html#module-layout)
+* `module_name/`: name should adhere to `[a-z][a-z0-9_]*` regex
+    * `manifests/`: contains all the module manifests
+        * `init.pp`: contains the `module_name` class definition
+        * `other_class.pp`: contains the `module_name::other_class` definition
+    * `files/`: contains static files, which managed nodes can download
+        * `service.conf`: `source => puppet:///modules/module_name/service.conf` or `content => file('module_name/service.conf')`
+    * `templates/`: contains templates, which module's manifests can use like `template => template('module_name/template_name.erb')`
+    * `lib/`: contains plugins, like custom facts and custom resource types
+    * `facts.d/`: contains external facts
+    * `tests/`: contains examples showing how to declare the module's classes and defined types
+    * `spec/`: contains spec tests for any plugins in `lib` directory
+
+## Identify module authoring best practices
+To create a new module: `puppet module generate <USERNAME>-<MODULE NAME>`
 
 # Using Puppet
 
