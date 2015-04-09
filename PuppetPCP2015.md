@@ -13,8 +13,13 @@ Indentation, not using conditionals inside type declarations, always use quotes 
 ##Demonstrate knowledge of classes and defines
 
 # Modules
-## Describe how to use modules from the Forge
-Installing: puppet module install <module_name>
+## [Describe how to use modules from the Forge](http://docs.puppetlabs.com/puppet/3.7/reference/modules_installing.html)
+Commands:
+* installing a module from the Forge: `puppet module install module_name [--version x.y.z] [--environment name] [--modulepath path]`
+* listing installed modules: `puppet module list [--tree]`
+* searching modules from Forge: `puppet module search`
+* uninstalling a module: `puppet module uninstall module_name [--force]`
+* upgrading: `puppet module upgrade module_name --version x.y.z`
 
 ## [Demonstrate knowledge of module structure](http://docs.puppetlabs.com/puppet/3.7/reference/modules_fundamentals.html#module-layout)
 * `module_name/`: name should adhere to `[a-z][a-z0-9_]*` regex
