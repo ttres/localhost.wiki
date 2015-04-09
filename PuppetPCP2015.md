@@ -5,7 +5,9 @@ This is the study résumé I have created to prepare myself for Puppet Certified
 
 # Language
 
-##Identify Style Guide recommendations
+##[Identify Style Guide recommendations](https://docs.puppetlabs.com/guides/style_guide.html)
+Indentation, not using conditionals inside type declarations, always use quotes (except where variables are alone).
+
 ##Describe language features
 ##Identify the core resource types
 ##Demonstrate knowledge of classes and defines
