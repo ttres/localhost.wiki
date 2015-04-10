@@ -34,8 +34,11 @@ Commands:
     * `tests/`: contains examples showing how to declare the module's classes and defined types
     * `spec/`: contains spec tests for any plugins in `lib` directory
 
-## Identify module authoring best practices
-To create a new module: `puppet module generate <USERNAME>-<MODULE NAME>`
+## [Identify module authoring best practices](http://docs.puppetlabs.com/puppet/3.7/reference/modules_documentation.html)
+* To create a new module: `puppet module generate <USERNAME>-<MODULE NAME>`.
+* A `metadata.json` file is obligatory.
+* Always use [Semantic Versioning](semver.org).
+* Follow the [README template](http://docs.puppetlabs.com/puppet/3.7/reference/READMEtemplate.txt)
 
 # Using Puppet
 
