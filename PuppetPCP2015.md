@@ -9,7 +9,15 @@ This is the study résumé I have created to prepare myself for Puppet Certified
 Indentation, not using conditionals inside type declarations, always use quotes (except where variables are alone).
 
 ##Describe language features
-##Identify the core resource types
+## [Identify the core resource types](https://docs.puppetlabs.com/references/latest/type.html)
+* cron
+* exec
+* file
+* group
+* package
+* service
+* user
+
 ##Demonstrate knowledge of classes and defines
 
 # Modules
