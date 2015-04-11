@@ -12,7 +12,7 @@ Indentation, not using conditionals inside type declarations, always use quotes 
 * resource types: `file`, `user`, `service`, (see next item for more examples)
 * resource declaration: resources must be declared before use, like `file {'ntp.conf': ...}`
 * functions: usually returns a value, useful for `templates` and file `contents`; they can have arguments, like the template or the file name
-* relationship metaparameters: `before`, `subscribe`, `notify`, `after`; same as chaining arrows `->` and `<-`, `~>` and `<~`
+* relationship metaparameters: `before`, `after`, `subscribe`, `notify`; same as chaining arrows `->` and `<-`, `~>` and `<~`
 * arrays: like `$package_list = ['ntp', 'apache2', 'vim-nox', 'wget']`
 * class definition: the content of `.pp` file, inside a module, starting with `class ntp {`
 * class declaration: `include ntp`, `require ntp` or `class {'ntp':}`
@@ -39,7 +39,20 @@ Indentation, not using conditionals inside type declarations, always use quotes 
 * service
 * user
 
-##Demonstrate knowledge of classes and defines
+## Demonstrate knowledge of [classes](http://docs.puppetlabs.com/puppet/3.7/reference/lang_classes.html) and [defines](http://docs.puppetlabs.com/puppet/3.7/reference/lang_defined_types.html)
+* classes
+    * names must match `[a-z][a-z0-9_]*`
+    * must be defined before declaration
+    * can have parameters, with defaults in the code or read from external source (hiera)
+    * can be declared with `include`, `require` or like resources (less recommended)
+* defined types
+    * names must match `[a-z][a-z0-9_]*`
+    * must be defined before declaration of instances
+    * can have parameters, with defaults in the code or read from external source (hiera)
+    * should be declared like resources
+    * parameters without default must be specified
+    * `$title` and `$name` are always parameters; the former one is preferred
+    * every resource in the definition will be different in every instance
 
 # Modules
 ## [Describe how to use modules from the Forge](http://docs.puppetlabs.com/puppet/3.7/reference/modules_installing.html)
