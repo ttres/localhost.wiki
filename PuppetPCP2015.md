@@ -8,7 +8,28 @@ This is the study résumé I have created to prepare myself for Puppet Certified
 ##[Identify Style Guide recommendations](https://docs.puppetlabs.com/guides/style_guide.html)
 Indentation, not using conditionals inside type declarations, always use quotes (except where variables are alone).
 
-##Describe language features
+## [Describe language features](http://docs.puppetlabs.com/puppet/3.7/reference/lang_visual_index.html)
+* resource types: `file`, `user`, `service`, (see next item for more examples)
+* resource declaration: resources must be declared before use, like `file {'ntp.conf': ...}`
+* functions: usually returns a value, useful for `templates` and file `contents`; they can have arguments, like the template or the file name
+* relationship metaparameters: `before`, `subscribe`, `notify`, `after`; same as chaining arrows `->` and `<-`, `~>` and `<~`
+* arrays: like `$package_list = ['ntp', 'apache2', 'vim-nox', 'wget']`
+* class definition: the content of `.pp` file, inside a module, starting with `class ntp {`
+* class declaration: `include ntp`, `require ntp` or `class {'ntp':}`
+* defined type: makes a new resource type available
+* defined resource declaration: `apache::vhost {'homepage': ...`
+* resource reference: capitalized namespace segment `Apache::Vhost['homepage']`
+* node definition: `node 'www1.example.com' {...`
+* comments: `# comment` (code style choice) or `/* comment */
+* conditional statement: `if-elsif-else {}`
+* choice statement: `case $operatingsystem { '':{} default:{} }`
+* selector statement: `$rootgroup = $osfamily ? { ... => ..., default => '', }`
+* resource collector (or spaceship operator): `User <| groups == 'admin' |>`; operators can be `==`, `!=`, `and` or `or`
+* exported resource collector: same as resource collector, excepts it uses double angle brackets, `<<|` and `|>>`
+* resource default: sets the attribute default for every instance, `File { owner => 'root' }`
+* virtual resource: a resource declared with `@`, like `@user {'deploy': ...}`
+* exported resource: a resource declared with `@@`, like `@@nagios_service { ... `
+
 ## [Identify the core resource types](https://docs.puppetlabs.com/references/latest/type.html)
 * cron
 * exec
