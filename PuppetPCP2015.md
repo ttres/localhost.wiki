@@ -94,9 +94,16 @@ Commands:
 ## Describe the purpose of types and providers
 ## Describe Puppet’s use of SSL certificates
 
-#Classification
+# [Classification](https://docs.puppetlabs.com/pe/latest/console_classes_groups_getting_started.html)
 
 ## Describe classification
+* classification is the configuration of nodes by assigning classes and variables to them
+* main steps to dynamically classify nodes:
+    1. create node groups
+    1. create rules to dynamically add/remove nodes from node groups
+    1. assign classes to node groups
+* nodes can match the rules of many node groups
+* logical approach: start with high-level node groups that reflects the business requirements
 
 #Console
 
