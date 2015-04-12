@@ -106,7 +106,12 @@ Commands:
 
 #Puppet Internals
 
-## Describe the purpose of types and providers
+## Describe the purpose of [types](https://docs.puppetlabs.com/references/glossary.html#type) and [providers](https://docs.puppetlabs.com/references/glossary.html#provider)
+* types (interface): manageable resource; it has a set of attributes to be used
+    * defined: a.k.a. defined resource type or define; group of other resources
+    * native: written in Ruby; have lower-level access to the target system
+* providers (implementation): implement resource types on a specific system; usually simple Ruby wrappers around shell commands
+
 ## [Describe Puppet’s use of SSL certificates](https://docs.puppetlabs.com/puppet/3.7/reference/config_ssl_external_ca.html)
 * all communication is secure
 * every node must have a cert for itself
