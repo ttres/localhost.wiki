@@ -20,7 +20,7 @@ Indentation, not using conditionals inside type declarations, always use quotes 
 * defined resource declaration: `apache::vhost {'homepage': ...`
 * resource reference: capitalized namespace segment `Apache::Vhost['homepage']`
 * node definition: `node 'www1.example.com' {...`
-* comments: `# comment` (code style choice) or `/* comment */
+* comments: `# comment`
 * conditional statement: `if-elsif-else {}`
 * choice statement: `case $operatingsystem { '':{} default:{} }`
 * selector statement: `$rootgroup = $osfamily ? { ... => ..., default => '', }`
@@ -84,7 +84,22 @@ Commands:
 
 # Using Puppet
 
-## Describe environments in Puppet
+## [Describe environments in Puppet](https://docs.puppetlabs.com/puppet/latest/reference/environments.html)
+* isolated groups of agent nodes
+* Puppet Master (Server???) can use different main manifests and module paths
+* name must match `[a-z0-9_]+`, except for `main`, `master`, `agent` and `user`, which are forbidden.
+* set up
+    * directory environments: easier to use, will replace config files; `environmentpath` variable must be set (`$confdir/environments` is the default)
+    * config file environments
+* assigning nodes to environments
+    * agent config file
+    * external node classifier (ENC)
+* the `$environment` variable exposes the correct value
+* suggestions of use
+    * permanent test environment: stable group of test nodes belongs to a permanent test environment
+    * temporary test environment: temporary, short-lived environments are created for specific purpose, deleted as soon as the test ends
+    * divided infrastructure: different teams manage parts of infrastructure without coordination, each part is an environment
+
 ## Describe the lifecycle of a Puppet run
 ## Describe Puppet ecosystem component usage
 ## Describe how to configure a Puppet master
