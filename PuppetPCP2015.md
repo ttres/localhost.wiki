@@ -101,7 +101,27 @@ Commands:
     * divided infrastructure: different teams manage parts of infrastructure without coordination, each part is an environment
 
 ## Describe the lifecycle of a Puppet run
-## Describe Puppet ecosystem component usage
+## [Describe Puppet ecosystem component usage](http://docs.puppetlabs.com/pe/3.7/install_basic.html#about-puppet-enterprise-components)
+* agent: installed in every node
+    * run the daemon, which receives and applies configurations from the master/server
+    * listen for orchestration messages and invoke orchestrations actions
+    * send data to the master for use by PuppetDB
+* master: at least one node
+    * compile and serve configuration catalogs to agents
+    * route orchestration messages
+    * issue valid orchestration commands
+* PuppetDB: the data warehouse for PE
+    * stores the most recent facts from every node
+    * stores the most recent catalogs for every node
+    * store event reports for every node
+* Console
+    * serve the console web interface
+    * collect reports from and serve node information to master/server
+* Cloud provisioner
+    * create new virtual machines instances
+    * install PE on any virtual or physical system
+    * add newly provisioned nodes to a group in the console
+
 ## Describe how to configure a Puppet master
 
 #Puppet Internals
