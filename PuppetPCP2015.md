@@ -158,8 +158,18 @@ Commands:
 
 #Console
 
-## Describe Node Manager
-## Describe RBAC
+## [Describe Node Manager](http://docs.puppetlabs.com/pe/3.7/console_classes_groups.html)
+* PE console allows to classify nodes within groups
+* the _default_ group includes all nodes
+* classes should be added to groups to be applied
+* nodes should be included in groups (dynamically or statically) to inherit configuration
+
+## [Describe RBAC](http://docs.puppetlabs.com/pe/3.7/rbac_intro.html)
+* allows to manage user permissions in PE
+* permissions are managed through _user roles_; users should be assigned to one or more user roles
+* there is a [list of permissions](http://docs.puppetlabs.com/pe/3.7/rbac_permissions.html)
+* PE can connect to external LDAP (OpenLDAP or Active Directory) directories, to import users and groups
+
 ## Demonstrate knowledge of how to troubleshoot PE Console
 ## Describe reporting capabilities in PE Console
 
