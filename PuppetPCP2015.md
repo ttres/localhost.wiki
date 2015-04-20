@@ -187,7 +187,10 @@ Commands:
 * there is a [list of permissions](http://docs.puppetlabs.com/pe/3.7/rbac_permissions.html)
 * PE can connect to external LDAP (OpenLDAP or Active Directory) directories, to import users and groups
 
-## Demonstrate knowledge of how to troubleshoot PE Console
+## [Demonstrate knowledge of how to troubleshoot PE Console](https://docs.puppetlabs.com/pe/latest/trouble_console-db.html)
+* classification
+* [maintenance](https://docs.puppetlabs.com/pe/latest/maintain_console-db.html) should also be made
+
 ## [Describe reporting capabilities in PE Console](https://docs.puppetlabs.com/pe/latest/console_reports.html)
 * node states
     * unresponsive: the node hasn't reported recently; the cutoff default to one hour, but can be configured via `no_longer_reporting_cutoff` setting in `settings.yaml` configuration file
