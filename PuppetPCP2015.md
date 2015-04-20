@@ -188,7 +188,7 @@ Commands:
 * PE can connect to external LDAP (OpenLDAP or Active Directory) directories, to import users and groups
 
 ## Demonstrate knowledge of how to troubleshoot PE Console
-## Describe reporting capabilities in PE Console
+## [Describe reporting capabilities in PE Console](https://docs.puppetlabs.com/pe/latest/console_reports.html)
 * node states
     * unresponsive: the node hasn't reported recently; the cutoff default to one hour, but can be configured via `no_longer_reporting_cutoff` setting in `settings.yaml` configuration file
     * failed: last run has failed
