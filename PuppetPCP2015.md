@@ -189,6 +189,19 @@ Commands:
 
 ## Demonstrate knowledge of how to troubleshoot PE Console
 ## Describe reporting capabilities in PE Console
+* node states
+    * unresponsive: the node hasn't reported recently; the cutoff default to one hour, but can be configured via `no_longer_reporting_cutoff` setting in `settings.yaml` configuration file
+    * failed: last run has failed
+    * no-op: last run was with `--noop`
+    * changed: last run was successful and changes were made
+    * unchanged: last run was successful and it was full compliant
+    * unreported: the node never reported
+* console handles reporting using background tasks
+* there are two types of reports:
+    * graphs
+    * reports: shows metrics, logs and events
+* inventory data: show nodes facts
+* reports can be exported as CSV files
 
 #Ecosystem
 
