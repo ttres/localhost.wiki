@@ -60,10 +60,11 @@ Proxy Configuration: configures the virtual machine to use specified proxies. ht
 == Tricks ==
 To change the [[VirtualBox]] instance name:
 <pre>c.vm.define :web do |vm|
-  vm.customize ["modify", :id, "--name", "web"]
+  vm.customize ["modifyvm", :id, "--name", "web"]
 end
 </pre>
 ---
+
 To group [[VirtualBox]] instances ([https://www.virtualbox.org/manual/ch08.html manual] and [http://blog.kennyrasschaert.be/blog/2013/05/07/grouping-vagrant-machines-in-virtualbox/ article]):
 <pre>
 c.vm.define :web do |vb|
@@ -71,6 +72,7 @@ c.vm.define :web do |vb|
 end
 </pre>
 ----
+
 To install plugins [http://stackoverflow.com/questions/3877055/how-to-use-bundler-behind-a-proxy behind proxy] execute this before:
 
 [[Windows]]
