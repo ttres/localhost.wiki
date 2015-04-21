@@ -139,7 +139,15 @@ Commands:
     * install PE on any virtual or physical system
     * add newly provisioned nodes to a group in the console
 
-## Describe how to configure a Puppet master
+## [Describe how to configure a Puppet master/server](https://docs.puppetlabs.com/pe/latest/config_intro.html)
+* [server](https://docs.puppetlabs.com/pe/latest/config_puppetserver.html)
+    * JRuby max instances: `puppet_enterprise::master::puppetserver::jruby_max_active_instances: <number of instances>`
+    * max threads: `puppet_enterprise::master::puppetserver::tk_jetty_max_threads: <number of max threads>`
+    * ulimit for `pe-puppet` user: on `/etc/security/limits.conf` write `pe-puppet hard	nofile      65535`
+* [console](https://docs.puppetlabs.com/pe/latest/console_config.html)
+    * access control: add new file to `/etc/puppetlabs/console-services/conf.d` directory
+    * PostgreSQL buffer pool size
+* [JVM](https://docs.puppetlabs.com/pe/latest/config_java_args.html)
 
 #Puppet Internals
 
