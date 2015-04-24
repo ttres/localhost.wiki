@@ -234,6 +234,8 @@ Commands:
 ## [Demonstrate knowledge of Facter](http://docs.puppetlabs.com/facter/2.2/)
 * cross-plataform system profiling library
 * discovers and reports per-node facts
+
 ----
 ####Resources
 [PuppetLabs documentation](https://docs.puppetlabs.com/pe/3.7/index.html)
+[Puppet Glossary](https://docs.puppetlabs.com/references/glossary.html)
