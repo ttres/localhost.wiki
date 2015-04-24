@@ -1,4 +1,4 @@
-Puppet Certified Professional 2015
+[Puppet Certified Professional 2015](https://puppetlabs.com/services/certification/puppet-professional/2015)
 ==================================
 
 This is the study résumé I have created to prepare myself for Puppet Certified Professional 2015 exam.
@@ -234,3 +234,6 @@ Commands:
 ## [Demonstrate knowledge of Facter](http://docs.puppetlabs.com/facter/2.2/)
 * cross-plataform system profiling library
 * discovers and reports per-node facts
+----
+####Resources
+[PuppetLabs documentation](https://docs.puppetlabs.com/pe/3.7/index.html)
