@@ -238,4 +238,9 @@ Commands:
 ----
 ####Resources
 [PuppetLabs documentation](https://docs.puppetlabs.com/pe/3.7/index.html)
+
 [Puppet Glossary](https://docs.puppetlabs.com/references/glossary.html)
+
+----
+###Result
+Approved!!
