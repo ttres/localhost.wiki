@@ -24,3 +24,5 @@ Introductory: https://speakerdeck.com/mizzy/serverspec-the-simplest-server-testi
 Testing infrastructure with [[serverspec]]: http://vincent.bernat.im/en/blog/2014-serverspec-test-infrastructure.html
 
 Security tests mit [[Serverspec]] (de_DE): http://www.infrabricks.de/blog/2014/06/12/security-tests-mit-serverspec/
+
+Automated server testing with [[Serverspec]], output for [[Logstash]], results in [[Kibana]]: [part 1](http://annaken.blogspot.co.uk/2015/07/automated-serverspec-logstash-kibana-part1.html) and [part 2](http://annaken.blogspot.co.uk/2015/07/automated-serverspec-logstash-kibana-part2.html)
