@@ -7,3 +7,5 @@ Testing vs. Checking: why automated ''tests'' should be called ''**checks**''; w
 Testing infrastructure with [[Serverspec]]: http://vincent.bernat.im/en/blog/2014-serverspec-test-infrastructure.html
 
 Testing [[Packer]] Created Images With [[Serverspec]]: http://www.morethanseven.net/2014/01/01/testing-packer-created-images-with-serverspec/
+
+4 Creative Ways to Test Your Code in Production: http://blog.takipi.com/4-creative-ways-to-test-your-code-in-production/
