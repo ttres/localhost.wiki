@@ -56,3 +56,5 @@ Squashing [[Docker]] Images: A common problem when building docker images is tha
 Understanding the key differences between [[LXC]] and [[Docker]]: http://www.flockport.com/lxc-vs-docker/
 
 Why I love [[Docker]]... and why you'll love it too: http://blog.docker.com/2015/03/why-i-love-docker-and-why-youll-love-it-too/
+
+Eight [[Docker]] Development Patterns: http://hokstad.com/docker/patterns
