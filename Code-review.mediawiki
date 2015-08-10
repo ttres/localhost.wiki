@@ -2,3 +2,5 @@
 
 = External References =
 On [[Code Review]]: http://vocamus.net/dave/?p=1569
+
+What to look for in a [[Code Review]]: Tests: http://blog.jetbrains.com/upsource/2015/08/03/what-to-look-for-in-a-code-review-tests/
