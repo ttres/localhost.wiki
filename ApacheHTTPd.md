@@ -4,6 +4,9 @@
 # External Resources
 Home page: http://httpd.apache.org/
 
+## HTTP Tests
+HTTP Stats: super simple service for generating different HTTP codes. It's useful for testing how your own scripts deal with varying responses. http://httpstat.us/
+
 ## Security
 Stronger cyphers: high level security configuration snippet. https://cipherli.st/
 
