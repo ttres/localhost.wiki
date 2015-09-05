@@ -96,6 +96,8 @@ Unofficial Bash Strict Mode: http://redsymbol.net/articles/unofficial-bash-stric
     IFS=$'\n\t'
 </pre>
 
+Shellcheck: automatic detects [http://www.shellcheck.net/about.html problems] with _sh/bash_ scripts and commands. http://www.shellcheck.net/
+
 === Shell alias and functions ===
 [http://www.commandlinefu.com/commands/view/1122/unix-alias-for-date-command-that-lets-you-create-timestamps-in-iso-8601-format Generating timestamps in ISO-8601 format]: <pre>alias timestamp='date "+%Y%m%dT%H%M%S"'</pre>
 
