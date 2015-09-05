@@ -20,3 +20,5 @@ Technical Excellence: Why you should [[TDD]]!: http://www.lagerweij.com/2012/01/
 Towards A More Empirical Understanding of The Effects of [[TDD]] (That Really Matter): http://codemanship.co.uk/parlezuml/blog/?postid=1103 
 
 12 things you can do to get developers writing more unit tests: http://www.kahneraja.com/12-things-you-can-do-to-get-developers-writing-more-unit-tests/
+
+Testing Asynchronous Applications with [[Java]] and [[Awaitility]]: http://www.hascode.com/2015/08/testing-asynchronous-applications-with-java-and-awaitility/
