@@ -47,6 +47,8 @@ Managing Repositories with [[Pulp]]: http://sysadvent.blogspot.co.uk/2014/12/day
 
 7 security measures to protect your server: good tips to automate with [[Puppet]] and verify with [[ServerSpec]]. https://www.digitalocean.com/community/tutorials/7-security-measures-to-protect-your-servers
 
+[pkictl](https://github.com/brianclements/pkictl): a command line wrapper to OpenSSL for PKI implementation.
+
 ## Documentation
 Write the docs: is a place where the art and science of documentation can be practiced and appreciated. http://docs.writethedocs.org/
 
