@@ -13,6 +13,8 @@ Using [[Elasticsearch]], [[Logstash]] and [[Kibana]] to create realtime dashboar
 
 How to write a [[Logstash]] input plugin: http://www.elasticsearch.org/blog/write-logstash-input-plugin/
 
+[[Logstash]] configuration tuning: The goal of this blog post is to provide a methodology to optimise your configuration and allow [[Logstash]] to get the most out of your hardware. https://www.elastic.co/blog/logstash-configuration-tuning
+
 ## Other tools configuration
 * [[Tomcat]]: https://developer.s24.com/blog/05-21-2014/tomcat-log-management-with-logstash-and-graylog2.html
 * [[Apache]]: http://untergeek.com/2013/09/11/getting-apache-to-output-json-for-logstash-1-2-x/
