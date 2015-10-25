@@ -143,6 +143,7 @@ To avoid <tt>rm -rf *</tt> in critical locations, just create an empty file call
 ----
 <pre>script shellsession.log </pre># script is a nice program that allows you to record your interactive shell session. Great for logging upgrades.
 ----
+docopt: command-line interface description language; It helps you define interface for your command-line app and automatically generate parser for it. http://docopt.org/
 == Misc ==
 15 Greatest Open Source Terminal Applications Of 2012: http://www.cyberciti.biz/open-source/best-terminal-applications-for-linux-unix-macosx/
 
