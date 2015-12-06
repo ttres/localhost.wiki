@@ -8,7 +8,7 @@ Home page: http://code.google.com/p/gerrit/
 [[Gerrit]] code review - Tutorial: http://www.vogella.com/articles/Gerrit/article.html
 
 ## Tools
-Gertty: a console based interface to [[Gerrit]]. https://pypi.python.org/pypi/gertty
+Gertty: a console based interface to [[Gerrit]]. https://pypi.python.org/pypi/gertty ([source code](https://github.com/openstack/gertty))
 
 ## Posts
 The Art of the [[Git]]/[[Gerrit]] Commit at [[Eclipse]]: http://waynebeaton.wordpress.com/2013/10/31/the-art-of-the-gitgerrit-commit-at-eclipse/
