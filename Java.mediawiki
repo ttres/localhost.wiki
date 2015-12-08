@@ -60,5 +60,7 @@ AssertJ: Fluent assertions for [[Java]]. http://joel-costigliola.github.io/asser
 
 Feature Flipping 4 [[Java]]: http://ff4j.org/
 
+JCommander: library to parse command line. http://www.oraclejavamagazine-digital.com/javamagazine_twitter/20151112?pg=14#pg14
+
 == Funny ==
 Explanations of common [[Java]] exceptions: http://rymden.nu/exceptions.html
