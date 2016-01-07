@@ -60,3 +60,5 @@ Why I love [[Docker]]... and why you'll love it too: http://blog.docker.com/2015
 Eight [[Docker]] Development Patterns: http://hokstad.com/docker/patterns
 
 Create cognitive plugins for [[Minecraft]] with [[Bluemix]], [[Docker]], and [[Watson]]: learn how to use Docker, Eclipse, and Bluemix to develop, extend, and host your own Minecraft servers. [Part 1](http://www.ibm.com/developerworks/cloud/library/cl-bluemix-minecraft-docker-trs-1/index.html), [part 2](http://www.ibm.com/developerworks/cloud/library/cl-bluemix-minecraft-plugins-trs-2/index.html), [part 3](http://www.ibm.com/developerworks/cloud/library/cl-bluemix-minecraft-spigot-trs-3/index.html) and [part 4](http://www.ibm.com/developerworks/cloud/library/cl-bluemix-minecraft-watson-trs-4/index.html).
+
+Securing [[Docker]] with TLS certificates: create SSL certificates to connect [[docker]] engine and his API. http://tech.paulcz.net/2016/01/secure-docker-with-tls/
