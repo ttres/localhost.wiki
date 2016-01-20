@@ -160,3 +160,5 @@ Server names schemes: for those not naming cattle, but pets. http://namingscheme
 .bashrc PS1 generator: Generate your <tt>.bashrc</tt> PS1 prompt easily with a drag and drop interface. http://bashrcgenerator.com/
 
 Common [[Unix]] commands: table with same commands on different OS: Solaris, RedHat, Debian/Ubuntu, HP-UX and AIX. http://www.datadisk.co.uk/html_docs/misc/unix_commands.htm
+
+How to parse JSON string via command line on [[Linux]]: https://stedolan.github.io/jq/, http://xmodulo.com/how-to-parse-json-string-via-command-line-on-linux.html
