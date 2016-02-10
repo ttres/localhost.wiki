@@ -286,6 +286,8 @@ How To Install [[Puppet]] To Manage Your Server Infrastructure: how to configure
 
 Simple and powerful reusability features every module should have: http://www.example42.com/2014/10/29/reusability-features-every-module-should-have/
 
+Community curated list of plugins and tools: https://voxpupuli.org/plugins/
+
 === Troubleshooting ===
 Official troubleshooting: http://docs.puppetlabs.com/guides/troubleshooting.html
 
