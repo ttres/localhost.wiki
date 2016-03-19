@@ -98,6 +98,8 @@ Unofficial Bash Strict Mode: http://redsymbol.net/articles/unofficial-bash-stric
 
 shpec: test your shell scripts! https://github.com/rylnd/shpec
 
+Sensible Bash: small and opinionated selection of Bash configurations for an improved command-line user experience. http://mrzool.cc/writing/sensible-bash/
+
 === Shell alias and functions ===
 [http://www.commandlinefu.com/commands/view/1122/unix-alias-for-date-command-that-lets-you-create-timestamps-in-iso-8601-format Generating timestamps in ISO-8601 format]: <pre>alias timestamp='date "+%Y%m%dT%H%M%S"'</pre>
 
