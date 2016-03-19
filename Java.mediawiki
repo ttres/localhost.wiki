@@ -26,6 +26,8 @@ Calculating the size of [[Java]] Collections: This post is a simple case study d
 
 The Exceptional Performance of Lil' Exception: http://shipilev.net/blog/2014/exceptional-performance/
 
+Analyzing [[Java]] memory usage in a [[Docker]] container: enable [http://hirt.se/blog/?p=401 Native Memory Tracking] (NMT) to analyse memory consumption in runtime. http://trustmeiamadeveloper.com/2016/03/18/where-is-my-memory-java/
+
 == Charsets ==
 The Policeman’s Horror: Default Locales, Default Charsets, and Default Timezones: http://blog.thetaphi.de/2012/07/default-locales-default-charsets-and.html ([https://code.google.com/p/forbidden-apis/ tool])
 
