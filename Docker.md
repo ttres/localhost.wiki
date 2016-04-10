@@ -63,4 +63,6 @@ Create cognitive plugins for [[Minecraft]] with [[Bluemix]], [[Docker]], and [[W
 
 Securing [[Docker]] with TLS certificates: create SSL certificates to connect [[docker]] engine and his API. http://tech.paulcz.net/2016/01/secure-docker-with-tls/
 
-An Orchestrated [[Puppet]] Infrastucture with [[Docker]] and [[Rancher]]: Puppet infrastructure on top of Docker, with the help of the Rancher orchestrator. http://www.camptocamp.com/en/actualite/an-orchestrated-puppet-infrastucture-with-docker-and-rancher/
+An Orchestrated [[Puppet]] Infrastructure with [[Docker]] and [[Rancher]]: Puppet infrastructure on top of Docker, with the help of the Rancher orchestrator. http://www.camptocamp.com/en/actualite/an-orchestrated-puppet-infrastucture-with-docker-and-rancher/
+
+9 Critical Decisions for Running [[Docker]] in Production: Transitioning to a Docker production environment isn't quite as easy as it sounds. There's more to it than just shipping your locally built container image into a production environment. http://blog.cloud66.com/9-crtitical-decisions-needed-to-run-docker-in-production/
