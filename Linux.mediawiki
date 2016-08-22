@@ -114,6 +114,12 @@ Re-run the same command but with 'sudo' prefix (by [https://twitter.com/liamosau
 
 Quickly navigate your filesystem from the command-line: http://jeroenjanssens.com/2013/08/16/quickly-navigate-your-filesystem-from-the-command-line.html
 
+To get the script name:
+<pre>SCRIPT_NAME=$(basename "$0")</pre>
+
+To get the script base directory:
+<pre>SCRIPT_DIR=$(dirname "$0")</pre>
+
 === Shell coloring ===
 SHML: is a shell framework for working with ANSI colors, special characters and more. https://github.com/odb/shml
 
