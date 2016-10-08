@@ -1,0 +1,244 @@
+[Puppet Certified Professional 2016](https://puppet.com/support-services/certification/professional-overview)
+==================================
+
+This is the study résumé I have created to prepare myself for Puppet Certified Professional 2016 exam.
+
+# Language
+
+##[Identify Style Guide recommendations](https://docs.puppetlabs.com/guides/style_guide.html)
+Indentation, not using conditionals inside type declarations, always use quotes (except where variables are alone).
+
+## [Describe language features](http://docs.puppetlabs.com/puppet/3.7/reference/lang_visual_index.html)
+* resource types: `file`, `user`, `service`, (see next item for more examples)
+* resource declaration: resources must be declared before use, like `file {'ntp.conf': ...}`
+* functions: usually returns a value, useful for `templates` and file `contents`; they can have arguments, like the template or the file name
+* relationship metaparameters: `before`, `after`, `subscribe`, `notify`; same as chaining arrows `->` and `<-`, `~>` and `<~`
+* arrays: like `$package_list = ['ntp', 'apache2', 'vim-nox', 'wget']`
+* class definition: the content of `.pp` file, inside a module, starting with `class ntp {`
+* class declaration: `include ntp`, `require ntp` or `class {'ntp':}`
+* defined type: makes a new resource type available
+* defined resource declaration: `apache::vhost {'homepage': ...`
+* resource reference: capitalized namespace segment `Apache::Vhost['homepage']`
+* node definition: `node 'www1.example.com' {...`
+* comments: `# comment`
+* conditional statement: `if-elsif-else {}`
+* choice statement: `case $operatingsystem { '':{} default:{} }`
+* selector statement: `$rootgroup = $osfamily ? { ... => ..., default => '', }`
+* resource collector (or spaceship operator): `User <| groups == 'admin' |>`; operators can be `==`, `!=`, `and` or `or`
+* exported resource collector: same as resource collector, excepts it uses double angle brackets, `<<|` and `|>>`
+* resource default: sets the attribute default for every instance, `File { owner => 'root' }`
+* virtual resource: a resource declared with `@`, like `@user {'deploy': ...}`
+* exported resource: a resource declared with `@@`, like `@@nagios_service { ... `
+
+## [Identify the core resource types](https://docs.puppetlabs.com/references/latest/type.html)
+* cron
+* exec
+* file
+* group
+* package
+* service
+* user
+
+## Demonstrate knowledge of [classes](http://docs.puppetlabs.com/puppet/3.7/reference/lang_classes.html) and [defines](http://docs.puppetlabs.com/puppet/3.7/reference/lang_defined_types.html)
+* classes
+    * names must match `[a-z][a-z0-9_]*`
+    * must be defined before declaration
+    * can have parameters, with defaults in the code or read from external source (hiera)
+    * can be declared with `include`, `require` or like resources (less recommended)
+* defined types
+    * names must match `[a-z][a-z0-9_]*`
+    * must be defined before declaration of instances
+    * can have parameters, with defaults in the code or read from external source (hiera)
+    * should be declared like resources
+    * parameters without default must be specified
+    * `$title` and `$name` are always parameters; the former one is preferred
+    * every resource in the definition will be different in every instance
+
+# Modules
+## [Describe how to use modules from the Forge](http://docs.puppetlabs.com/puppet/3.7/reference/modules_installing.html)
+Commands:
+* installing a module from the Forge: `puppet module install module_name [--version x.y.z] [--environment name] [--modulepath path]`
+* listing installed modules: `puppet module list [--tree]`
+* searching modules from Forge: `puppet module search`
+* uninstalling a module: `puppet module uninstall module_name [--force]`
+* upgrading: `puppet module upgrade module_name --version x.y.z`
+
+## [Demonstrate knowledge of module structure](http://docs.puppetlabs.com/puppet/3.7/reference/modules_fundamentals.html#module-layout)
+* `module_name/`: name should adhere to `[a-z][a-z0-9_]*` regex
+    * `manifests/`: contains all the module manifests
+        * `init.pp`: contains the `module_name` class definition
+        * `other_class.pp`: contains the `module_name::other_class` definition
+    * `files/`: contains static files, which managed nodes can download
+        * `service.conf`: `source => puppet:///modules/module_name/service.conf` or `content => file('module_name/service.conf')`
+    * `templates/`: contains templates, which module's manifests can use like `template => template('module_name/template_name.erb')`
+    * `lib/`: contains plugins, like custom facts and custom resource types
+    * `facts.d/`: contains external facts
+    * `tests/`: contains examples showing how to declare the module's classes and defined types
+    * `spec/`: contains spec tests for any plugins in `lib` directory
+
+## [Identify module authoring best practices](http://docs.puppetlabs.com/puppet/3.7/reference/modules_documentation.html)
+* To create a new module: `puppet module generate <USERNAME>-<MODULE NAME>`.
+* A `metadata.json` file is obligatory.
+* Always use [Semantic Versioning](semver.org).
+* Follow the [README template](http://docs.puppetlabs.com/puppet/3.7/reference/READMEtemplate.txt)
+
+# Using Puppet
+
+## [Describe environments in Puppet](https://docs.puppetlabs.com/puppet/latest/reference/environments.html)
+* isolated groups of agent nodes
+* Puppet Master (Server???) can use different main manifests and module paths
+* name must match `[a-z0-9_]+`, except for `main`, `master`, `agent` and `user`, which are forbidden.
+* set up
+    * directory environments: easier to use, will replace config files; `environmentpath` variable must be set (`$confdir/environments` is the default)
+    * config file environments
+* assigning nodes to environments
+    * agent config file
+    * external node classifier (ENC)
+* the `$environment` variable exposes the correct value
+* suggestions of use
+    * permanent test environment: stable group of test nodes belongs to a permanent test environment
+    * temporary test environment: temporary, short-lived environments are created for specific purpose, deleted as soon as the test ends
+    * divided infrastructure: different teams manage parts of infrastructure without coordination, each part is an environment
+
+## Describe the lifecycle of a Puppet run
+* agent asks for node facts to facter
+* agent sends to master/server:
+    * the node name
+    * the node certificate
+    * the node facts
+    * the requested environment
+* master/server saves facts and compile the node catalog; catalog contains the desired state for each resource that should be managed; compilation uses:
+    * agent-provided data (listed above)
+    * external data
+        * data from an ENC (classes, top-scoped variables and an environment)
+        * data from other sources (exported resources from PuppetDB, results of functions)
+    * puppet manifests (and templates and file sources)
+        * main manifest
+        * modules (downloaded and internally written)
+* master/server sends catalog back to node
+* agent applies catalog
+
+## [Describe Puppet ecosystem component usage](http://docs.puppetlabs.com/pe/3.7/install_basic.html#about-puppet-enterprise-components)
+* agent: installed in every node
+    * run the daemon, which receives and applies configurations from the master/server
+    * listen for orchestration messages and invoke orchestrations actions
+    * send data to the master for use by PuppetDB
+* master: at least one node
+    * compile and serve configuration catalogs to agents
+    * route orchestration messages
+    * issue valid orchestration commands
+* PuppetDB: the data warehouse for PE
+    * stores the most recent facts from every node
+    * stores the most recent catalogs for every node
+    * store event reports for every node
+* Console
+    * serve the console web interface
+    * collect reports from and serve node information to master/server
+* Cloud provisioner
+    * create new virtual machines instances
+    * install PE on any virtual or physical system
+    * add newly provisioned nodes to a group in the console
+
+## [Describe how to configure a Puppet master/server](https://docs.puppetlabs.com/pe/latest/config_intro.html)
+* [server](https://docs.puppetlabs.com/pe/latest/config_puppetserver.html)
+    * JRuby max instances: `puppet_enterprise::master::puppetserver::jruby_max_active_instances: <number of instances>`
+    * max threads: `puppet_enterprise::master::puppetserver::tk_jetty_max_threads: <number of max threads>`
+    * ulimit for `pe-puppet` user: on `/etc/security/limits.conf` write `pe-puppet hard	nofile      65535`
+* [console](https://docs.puppetlabs.com/pe/latest/console_config.html)
+    * access control: add new file to `/etc/puppetlabs/console-services/conf.d` directory
+    * PostgreSQL buffer pool size
+* [JVM](https://docs.puppetlabs.com/pe/latest/config_java_args.html)
+
+#Puppet Internals
+
+## Describe the purpose of [types](https://docs.puppetlabs.com/references/glossary.html#type) and [providers](https://docs.puppetlabs.com/references/glossary.html#provider)
+* types (interface): manageable resource; it has a set of attributes to be used
+    * defined: a.k.a. defined resource type or define; group of other resources
+    * native: written in Ruby; have lower-level access to the target system
+* providers (implementation): implement resource types on a specific system; usually simple Ruby wrappers around shell commands
+
+## [Describe Puppet’s use of SSL certificates](https://docs.puppetlabs.com/puppet/3.7/reference/config_ssl_external_ca.html)
+* all communication is secure
+* every node must have a cert for itself
+* four possible scenarios for CA
+    * an internal CA for all certificates (default, the easiest)
+        * master/server emits new certs for every node
+    * an external CA for all certificates
+        * master/server do nothing; all nodes must have external credentials configured, generated by root CA
+    * sigle intermediate CA
+        * master/server do nothing; all nodes must have external credentials configured, generated by intermediate CA
+    * two intermediate CAs, one for master, another for nodes
+        * master/server do nothing; all nodes must have external credentials configured, generated by two different intermediate CA, one for master/server nodes, and one for agent nodes
+
+# [Classification](https://docs.puppetlabs.com/pe/latest/console_classes_groups_getting_started.html)
+
+## Describe classification
+* classification is the configuration of nodes by assigning classes and variables to them
+* main steps to dynamically classify nodes:
+    1. create node groups
+    1. create rules to dynamically add/remove nodes from node groups
+    1. assign classes to node groups
+* nodes can match the rules of many node groups
+* logical approach: start with high-level node groups that reflects the business requirements
+
+#Console
+
+## [Describe Node Manager](http://docs.puppetlabs.com/pe/3.7/console_classes_groups.html)
+* PE console allows to classify nodes within groups
+* the _default_ group includes all nodes
+* classes should be added to groups to be applied
+* nodes should be included in groups (dynamically or statically) to inherit configuration
+
+## [Describe RBAC](http://docs.puppetlabs.com/pe/3.7/rbac_intro.html)
+* allows to manage user permissions in PE
+* permissions are managed through _user roles_; users should be assigned to one or more user roles
+* there is a [list of permissions](http://docs.puppetlabs.com/pe/3.7/rbac_permissions.html)
+* PE can connect to external LDAP (OpenLDAP or Active Directory) directories, to import users and groups
+
+## [Describe reporting capabilities in PE Console](https://docs.puppetlabs.com/pe/latest/console_reports.html)
+* node states
+    * unresponsive: the node hasn't reported recently; the cutoff default to one hour, but can be configured via `no_longer_reporting_cutoff` setting in `settings.yaml` configuration file
+    * failed: last run has failed
+    * no-op: last run was with `--noop`
+    * changed: last run was successful and changes were made
+    * unchanged: last run was successful and it was full compliant
+    * unreported: the node never reported
+* console handles reporting using background tasks
+* there are two types of reports:
+    * graphs
+    * reports: shows metrics, logs and events
+* inventory data: show nodes facts
+* reports can be exported as CSV files
+
+#Ecosystem
+
+## [Describe the purpose of PuppetDB](http://docs.puppetlabs.com/puppetdb/2.2/)
+* collects data generated by [[Puppet]]
+    * every node facts
+    * every node catalog
+    * event reports
+* enables exported resources
+
+## [Demonstrate knowledge of Hiera](http://docs.puppetlabs.com/hiera/1/)
+* key/value lookup tool
+* data is keep in a hierarchy
+
+## [Describe the usage of MCollective](http://docs.puppetlabs.com/mcollective/)
+* framework for server orchestration
+* parallel job execution
+
+## [Demonstrate knowledge of Facter](http://docs.puppetlabs.com/facter/2.2/)
+* cross-plataform system profiling library
+* discovers and reports per-node facts
+
+## Describe the pourpose of Code Manager
+
+----
+####Resources
+[PuppetLabs documentation](https://docs.puppetlabs.com/pe/3.7/index.html)
+
+[Puppet Glossary](https://docs.puppetlabs.com/references/glossary.html)
+
+----
+###Result
+???
