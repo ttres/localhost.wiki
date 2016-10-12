@@ -39,7 +39,7 @@ Indentation (two soft tabs), not using conditionals inside type declarations, al
 * service
 * user
 
-## Demonstrate knowledge of [classes](http://docs.puppetlabs.com/puppet/3.7/reference/lang_classes.html) and [defines](http://docs.puppetlabs.com/puppet/3.7/reference/lang_defined_types.html)
+## Demonstrate knowledge of [classes](https://docs.puppet.com/puppet/4.5/reference/lang_classes.html) and [defines](https://docs.puppet.com/puppet/4.5/reference/lang_defined_types.html)
 * classes
     * names must match `[a-z][a-z0-9_]*`
     * must be defined before declaration
