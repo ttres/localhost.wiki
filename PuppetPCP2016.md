@@ -41,7 +41,7 @@ Indentation (two soft tabs), not using conditionals inside type declarations, al
 
 ## Demonstrate knowledge of [classes](https://docs.puppet.com/puppet/4.5/reference/lang_classes.html) and [defines](https://docs.puppet.com/puppet/4.5/reference/lang_defined_types.html)
 * classes
-    * names must match `[a-z][a-z0-9_]*`
+    * names must match `\A[a-z][a-z0-9_]*\Z` (single namespace segment) or `\A([a-z][a-z0-9_]*)?(::[a-z][a-z0-9_]*)*\Z` (multiple namespaces) [regex](http://www.rubular.com/)
     * must be defined before declaration
     * can have parameters, with defaults in the code or read from external source (hiera)
     * can be declared with:
@@ -51,7 +51,7 @@ Indentation (two soft tabs), not using conditionals inside type declarations, al
         * `hiera_include`: function that requests a list of classes and then declares all of them; multiple declarations are OK, relies on external data for parameters, always an array
         * resources-like declarations (less recommended): multiple declarations prohibited, relies on external data for parameters but they can be override at compile time, can use a single name or a comma-separated list
 * defined types
-    * names must match `[a-z][a-z0-9_]*`
+    * names must match `[a-z][a-z0-9_]*` [regex](http://www.rubular.com/)
     * must be defined before declaration of instances
     * can have parameters, with defaults in the code or read from external source (hiera)
     * should be declared like resources
@@ -68,31 +68,31 @@ Commands:
 * uninstalling a module: `puppet module uninstall <user_name>-<module_name> [--force]`
 * upgrading: `puppet module upgrade <user_name>-<module_name> --version x.y.z`
 
-## [Demonstrate knowledge of module structure](http://docs.puppetlabs.com/puppet/3.7/reference/modules_fundamentals.html#module-layout)
-* `module_name/`: name should adhere to `[a-z][a-z0-9_]*` regex
+## [Demonstrate knowledge of module structure](https://docs.puppet.com/puppet/4.5/reference/modules_fundamentals.html#module-layout)
+* `module_name/`: name should adhere to `\A[a-z][a-z0-9_]*\Z` [regex](http://www.rubular.com/)
     * `manifests/`: contains all the module manifests
         * `init.pp`: contains the `module_name` class definition
         * `other_class.pp`: contains the `module_name::other_class` definition
     * `files/`: contains static files, which managed nodes can download
         * `service.conf`: `source => puppet:///modules/module_name/service.conf` or `content => file('module_name/service.conf')`
-    * `templates/`: contains templates, which module's manifests can use like `template => template('module_name/template_name.erb')`
+    * `templates/`: contains templates, which module's manifests can use like `content => template('module_name/ruby_template_name.erb')` or like `content => epp('module_name/puppet_template_name.epp')`
     * `lib/`: contains plugins, like custom facts and custom resource types
     * `facts.d/`: contains external facts
-    * `tests/`: contains examples showing how to declare the module's classes and defined types
+    * `examples/`: contains examples showing how to declare the module's classes and defined types
     * `spec/`: contains spec tests for any plugins in `lib` directory
 
-## [Identify module authoring best practices](http://docs.puppetlabs.com/puppet/3.7/reference/modules_documentation.html)
-* To create a new module: `puppet module generate <USERNAME>-<MODULE NAME>`.
+## [Identify module authoring best practices](https://docs.puppet.com/puppet/4.5/reference/modules_documentation.html)
+* To create a new module: `puppet module generate <user_name>-<module_name>`.
 * A `metadata.json` file is obligatory.
 * Always use [Semantic Versioning](semver.org).
-* Follow the [README template](http://docs.puppetlabs.com/puppet/3.7/reference/READMEtemplate.txt)
+* Follow the [README template](https://docs.puppet.com/puppet/4.5/reference/READMEtemplate.txt)
 
 # Using Puppet
 
 ## [Describe environments in Puppet](https://docs.puppetlabs.com/puppet/latest/reference/environments.html)
 * isolated groups of agent nodes
 * Puppet Master (Server???) can use different main manifests and module paths
-* name must match `[a-z0-9_]+`, except for `main`, `master`, `agent` and `user`, which are forbidden.
+* name must match `[a-z0-9_]+` [regex](http://www.rubular.com/), except for `main`, `master`, `agent` and `user`, which are forbidden.
 * set up
     * directory environments: easier to use, will replace config files; `environmentpath` variable must be set (`$confdir/environments` is the default)
     * config file environments
