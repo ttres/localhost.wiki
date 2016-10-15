@@ -44,7 +44,12 @@ Indentation (two soft tabs), not using conditionals inside type declarations, al
     * names must match `[a-z][a-z0-9_]*`
     * must be defined before declaration
     * can have parameters, with defaults in the code or read from external source (hiera)
-    * can be declared with `include`, `require` or like resources (less recommended)
+    * can be declared with:
+        * `include`: simple declare; multiple declarations are OK, relies on external data for parameters, can use a single name, an array, or a comma-separated list
+        * `require`: every resource in the required class is applied before; multiple declarations are OK, relies on external data for parameters, can use a single name, an array, or a comma-separated list
+        * `contain`: the resources in the contained class are applied together when `before` or `require` relationships are used; multiple declarations are OK, relies on external data for parameters, can use a single name, an array, or a comma-separated list
+        * `hiera_include`: function that requests a list of classes and then declares all of them; multiple declarations are OK, relies on external data for parameters, always an array
+        * resources-like declarations (less recommended): multiple declarations prohibited, relies on external data for parameters but they can be override at compile time, can use a single name or a comma-separated list
 * defined types
     * names must match `[a-z][a-z0-9_]*`
     * must be defined before declaration of instances
@@ -55,13 +60,13 @@ Indentation (two soft tabs), not using conditionals inside type declarations, al
     * every resource in the definition will be different in every instance
 
 # Modules
-## [Describe how to use modules from the Forge](http://docs.puppetlabs.com/puppet/3.7/reference/modules_installing.html)
+## [Describe how to use modules from the Forge](https://docs.puppet.com/puppet/4.5/reference/modules_installing.html)
 Commands:
-* installing a module from the Forge: `puppet module install module_name [--version x.y.z] [--environment name] [--modulepath path]`
+* installing a module from the Forge: `puppet module install <user_name>-<module_name> [--version x.y.z] [--environment name] [--modulepath path] [--ignore-dependencies]`
 * listing installed modules: `puppet module list [--tree]`
-* searching modules from Forge: `puppet module search`
-* uninstalling a module: `puppet module uninstall module_name [--force]`
-* upgrading: `puppet module upgrade module_name --version x.y.z`
+* searching modules from Forge: `puppet module search <search_argument>`
+* uninstalling a module: `puppet module uninstall <user_name>-<module_name> [--force]`
+* upgrading: `puppet module upgrade <user_name>-<module_name> --version x.y.z`
 
 ## [Demonstrate knowledge of module structure](http://docs.puppetlabs.com/puppet/3.7/reference/modules_fundamentals.html#module-layout)
 * `module_name/`: name should adhere to `[a-z][a-z0-9_]*` regex
