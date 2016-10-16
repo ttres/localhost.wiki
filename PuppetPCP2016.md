@@ -112,13 +112,13 @@ Commands:
     * divided infrastructure: different teams manage parts of infrastructure without coordination, each part is an environment
 
 ## Describe the lifecycle of a Puppet run
-* agent asks for node facts to facter
-* agent sends to master/server:
-    * the node name
-    * the node certificate
-    * the node facts
-    * the requested environment
-* master/server saves facts and compile the node catalog; catalog contains the desired state for each resource that should be managed; compilation uses:
+1. agent asks for node facts to facter
+1. agent sends to master/server:
+     * the node name
+     * the node certificate
+     * the node facts
+     * the requested environment
+1. master/server saves facts and compile the node catalog; catalog contains the desired state for each resource that should be managed; compilation uses:
     * agent-provided data (listed above)
     * external data
         * data from an ENC (classes, top-scoped variables and an environment)
@@ -126,10 +126,11 @@ Commands:
     * puppet manifests (and templates and file sources)
         * main manifest
         * modules (downloaded and internally written)
-* master/server sends catalog back to node
-* agent applies catalog
+1. master/server sends catalog back to node
+1. agent applies catalog
+1. agent submits a report to its master
 
-## [Describe Puppet ecosystem component usage](http://docs.puppetlabs.com/pe/3.7/install_basic.html#about-puppet-enterprise-components)
+## [Describe Puppet ecosystem component usage](https://docs.puppet.com/pe/2016.2/install_basic.html#about-puppet-enterprise-components) ([arch](https://docs.puppet.com/pe/2016.2/pe_architecture_overview.html))
 * agent: installed in every node
     * run the daemon, which receives and applies configurations from the master/server
     * listen for orchestration messages and invoke orchestrations actions
