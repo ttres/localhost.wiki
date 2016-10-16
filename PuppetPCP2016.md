@@ -1,7 +1,7 @@
 [Puppet Certified Professional 2016](https://puppet.com/support-services/certification/professional-overview)
 ==================================
 
-This is the study résumé I have created to prepare myself for Puppet Certified Professional 2016 exam.
+This is the study résumé I have created to prepare myself for Puppet Certified Professional 2016 exam. The exam uses Puppet 4.5 and Puppet Enterprise 2016.2 as base, so all the references are to these versions.
 
 # Language
 
@@ -89,16 +89,22 @@ Commands:
 
 # Using Puppet
 
-## [Describe environments in Puppet](https://docs.puppetlabs.com/puppet/latest/reference/environments.html)
+## [Describe environments in Puppet](https://docs.puppet.com/puppet/4.5/reference/environments.html)
 * isolated groups of agent nodes
-* Puppet Master (Server???) can use different main manifests and module paths
-* name must match `[a-z0-9_]+` [regex](http://www.rubular.com/), except for `main`, `master`, `agent` and `user`, which are forbidden.
-* set up
-    * directory environments: easier to use, will replace config files; `environmentpath` variable must be set (`$confdir/environments` is the default)
-    * config file environments
+* Puppet Master Server can use different main manifests and module paths
+* name must match `\A[a-z0-9_]+\Z` [regex](http://www.rubular.com/), except for `main`, `master`, `agent` and `user`, which are forbidden.
+* an environment skeleton
+    * `<environment_name>`
+        * `modules`: directory with environment exclusive modules; have precedence
+        * `manifests`: directory with the default manifests
+        * `environment.conf`: configuration file to override default settings
+* setting up an environment
+    * directory environments: `environmentpath` variable must be set (`$codedir/environments` is the default); multiple directories can be used as `$codedir/temporary:$codedir/environments`
+    * `basemodulepath` contains modules accessible by all the environments, usually `$codedir/modules:/opt/puppetlabs/puppet/modules`
+    * `environment_timeout` should be `0` (no cache at all) or `unlimited` (cache doesn't change)
 * assigning nodes to environments
-    * agent config file
-    * external node classifier (ENC)
+    * in the agent config file
+    * external node classifier (ENC); have precedence
 * the `$environment` variable exposes the correct value
 * suggestions of use
     * permanent test environment: stable group of test nodes belongs to a permanent test environment
