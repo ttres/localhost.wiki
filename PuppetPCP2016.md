@@ -146,20 +146,24 @@ Commands:
 * Console
     * serve the console web interface
     * collect reports from and serve node information to master/server
-* Cloud provisioner
-    * create new virtual machines instances
-    * install PE on any virtual or physical system
-    * add newly provisioned nodes to a group in the console
+* PostgreSQL
+    * pe-activity: activity data from orchestrator
+    * pe-classifier: classification data
+    * pe-puppetdb: exported resources, catalogs, facts and reports
+    * pe-rbac: users, permissions
+    * pe-orchestrator: job runs, users, nodes
 
-## [Describe how to configure a Puppet master/server](https://docs.puppetlabs.com/pe/latest/config_intro.html)
-* [server](https://docs.puppetlabs.com/pe/latest/config_puppetserver.html)
+## [Describe how to configure a Puppet master/server](https://docs.puppet.com/pe/2016.2/config_intro.html)
+* [server](https://docs.puppet.com/pe/2016.2/config_puppetserver.html)
     * JRuby max instances: `puppet_enterprise::master::puppetserver::jruby_max_active_instances: <number of instances>`
     * max threads: `puppet_enterprise::master::puppetserver::tk_jetty_max_threads: <number of max threads>`
     * ulimit for `pe-puppet` user: on `/etc/security/limits.conf` write `pe-puppet hard	nofile      65535`
-* [console](https://docs.puppetlabs.com/pe/latest/console_config.html)
+* [PuppetDB](https://docs.puppet.com/pe/2016.2/config_puppetdb.html)
+* [console](https://docs.puppet.com/pe/2016.2/console_config.html)
     * access control: add new file to `/etc/puppetlabs/console-services/conf.d` directory
     * PostgreSQL buffer pool size
-* [JVM](https://docs.puppetlabs.com/pe/latest/config_java_args.html)
+* [Orchestration](https://docs.puppet.com/pe/2016.2/config_orchestration.html)
+* [JVM](https://docs.puppet.com/pe/2016.2/config_java_args.html)
 
 #Puppet Internals
 
