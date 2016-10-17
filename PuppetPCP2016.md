@@ -159,8 +159,21 @@ Commands:
     * max threads: `puppet_enterprise::master::puppetserver::tk_jetty_max_threads: <number of max threads>`
     * ulimit for `pe-puppet` user: on `/etc/security/limits.conf` write `pe-puppet hard	nofile      65535`
 * [PuppetDB](https://docs.puppet.com/pe/2016.2/config_puppetdb.html)
+    * JVM args
+    * increasing the `ulimit` for pe-puppetdb
+    * command processing threads
+    * broker memory
+    * report processors
 * [console](https://docs.puppet.com/pe/2016.2/console_config.html)
-    * access control: add new file to `/etc/puppetlabs/console-services/conf.d` directory
+    * session duration
+    * JVM arguments
+    * increasing the `ulimit` for pe-console-services
+    * classifier synchronization period
+    * SSL port
+    * nginx listen address
+    * disable update checking
+    * pruning the node classifier database
+    * changing the unresponsive node timeframe
     * PostgreSQL buffer pool size
 * [Orchestration](https://docs.puppet.com/pe/2016.2/config_orchestration.html)
 * [JVM](https://docs.puppet.com/pe/2016.2/config_java_args.html)
