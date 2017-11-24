@@ -306,4 +306,4 @@ Commands:
 
 #### Result
 
-Unknow until November 24th, 2017.
+Approved, with 77% hit score, on November 24th, 2017.
